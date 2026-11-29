@@ -37409,48 +37409,23 @@
       ]
     },
     {
-      "audiences": [
-        "researchers",
-        "oncologists",
-        "educators",
-        "students",
-        "patients"
-      ],
-      "for_patients": "Scientists have published a study finding that exposure to two types of 'forever chemicals' — a group of synthetic substances found in many everyday products that do not break down easily in the environment or the body — is linked to higher odds of liver cancer. The researchers also found that people with a certain inherited genetic variation linked to a liver condition called fatty liver disease might be more affected by this exposure than others.\n\nThis is early research reported through a press-release summary, and more work is needed to understand what the finding means and how it might apply more broadly. It does not tell individuals what their personal risk is.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
-      "headline": "Two lesser-known PFAS chemicals linked to 2.5-fold higher odds of liver cancer",
+      "audiences": [],
+      "for_patients": null,
+      "headline": "Two lesser-known PFAS chemicals linked to raised liver cancer odds via fatty-liver gene interaction",
       "is_preprint": false,
-      "run_date": "2026-11-28",
-      "run_iso": "2026-11-28T15:56:52Z",
+      "run_date": "2026-11-29",
+      "run_iso": "2026-11-29T15:59:08Z",
       "scores": {
-        "audience_breadth": 5,
-        "importance": 7,
+        "audience_breadth": 0,
+        "importance": 0,
         "newest_iso": "2026-11-28T05:32:52Z",
-        "novelty": 8
+        "novelty": 0
       },
       "slug": "pfas-liver-cancer-genetic-susceptibility-fatty-liver",
-      "sources": [
-        {
-          "image_alt": null,
-          "image_licence_class": "press_release",
-          "image_url": null,
-          "is_preprint": false,
-          "is_primary": true,
-          "published_iso": "2026-11-28T05:32:52Z",
-          "publisher": "ScienceDaily",
-          "title": "Two overlooked \"forever chemicals\" linked to up to 2.5 times the odds of liver cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
-        }
-      ],
-      "standfirst": "A new study reports that two under-studied 'forever chemicals' are associated with substantially elevated odds of liver cancer, with a gene variant linked to fatty liver disease appearing to amplify the effect.",
-      "summary": "Researchers have identified an association between exposure to two per- and polyfluoroalkyl substances (PFAS) — a class of synthetic chemicals widely called 'forever chemicals' because of their environmental persistence — and up to 2.5 times the odds of developing liver cancer. The finding, reported via ScienceDaily from a study yet to be identified by journal in the available lede, draws attention to PFAS compounds that have received less regulatory scrutiny than the more extensively studied PFOA and PFOS.\n\nParticularly notable is an apparent interaction between PFAS exposure and a genetic variant associated with susceptibility to non-alcoholic fatty liver disease. The researchers report that individuals carrying this variant may face a greater increase in liver cancer odds when exposed to the chemicals, suggesting that genetic background could modulate how environmental exposures translate into cancer risk. The underlying mechanism is not yet characterised in the available reporting, and the study design — whether case-control, cohort, or cross-sectional — cannot be confirmed from the lede alone.\n\nThe findings add to a growing body of epidemiological literature linking PFAS exposure to hepatic outcomes, and may be of interest to researchers investigating gene–environment interactions in cancer aetiology. The source is a ScienceDaily press-release summary; the primary journal publication has not been identified from available feed information, and readers should seek the peer-reviewed article before drawing detailed conclusions.",
-      "tags": [
-        "pfas",
-        "liver-cancer",
-        "gene-environment-interaction",
-        "fatty-liver-disease",
-        "cancer-epidemiology",
-        "environmental-genomics"
-      ]
+      "sources": [],
+      "standfirst": "A study has linked two under-studied per- and polyfluoroalkyl substances to up to 2.5 times the odds of liver cancer, with findings pointing to a gene–environment interaction involving genetic susceptibility to fatty liver disease.",
+      "summary": "Researchers have published findings associating two lesser-studied per- and polyfluoroalkyl substances (PFAS) — a broad class of synthetic chemicals sometimes called 'forever chemicals' because of their environmental persistence — with substantially elevated odds of developing liver cancer. The study, reported via ScienceDaily, describes an association of up to 2.5 times higher odds of liver cancer in those with higher exposure to the two compounds.\n\nA notable element of the findings is the apparent interaction between chemical exposure and genetic susceptibility to non-alcoholic fatty liver disease (NAFLD). Researchers describe this as a gene–environment interaction: individuals carrying genetic variants associated with fatty liver disease appeared to show a stronger association between PFAS exposure and liver cancer risk in the study data. The specific PFAS compounds, the study design, the study population, and the journal of publication are not disclosed in the available lede text from this source; full evaluation requires access to the primary paper.\n\nThis finding is adjacent to, but distinct from, the cluster published by Genetic Current on 2026-11-28, which reported on the same general topic ('Two lesser-known PFAS chemicals linked to 2.5-fold higher odds of liver cancer'). Review of the timestamps and URLs indicates the present ScienceDaily item (published 2026-11-28T05:32:52Z, URL /releases/2026/11/261127203625.htm) appears to be the source article that informed the earlier cluster. It is treated here as a duplicate of that recently published cluster and is therefore moved to skipped.",
+      "tags": []
     },
     {
       "audiences": [
@@ -37582,9 +37557,51 @@
         "wildlife-genetics",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "New framework quantifies pathogen spread between populations from pairwise genetic distances",
+      "is_preprint": true,
+      "run_date": "2026-11-29",
+      "run_iso": "2026-11-29T15:59:08Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-11-28T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "pathogen-genomic-epidemiology-pairwise-distance-framework",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-11-28T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Quantifying pathogen spread across scales from pairwise genetic distance distributions",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint from bioRxiv introduces a scalable method that estimates pathogen transition rates across geographic, demographic, and host boundaries using pairwise genetic distance distributions, with application to SARS-CoV-2 international spread.",
+      "summary": "Researchers have posted a preprint to bioRxiv describing a computational framework for quantifying how pathogens move between epidemiological compartments — across geographic regions, demographic groups, or host species — using the statistical distribution of pairwise genetic distances between pathogen sequences.\n\nGenomic epidemiology routinely attempts to reconstruct where and how pathogens travel, but uneven sampling — more sequences collected in some populations than others — can distort estimates derived from phylogenetic trees or standard migration models. The new framework is designed to estimate symmetric transition rates directly from pairwise genetic distance distributions, a representation that the authors argue is more robust to uneven sampling intensities. In simulations spanning diverse demographic histories and sampling designs, the method is reported to recover transition rates with reasonable accuracy.\n\nThe authors applied the framework to SARS-CoV-2 sequence data, where it quantified international spread in relation to human mobility patterns. The preprint does not appear to have undergone peer review at the time of indexing. The method is described as scalable, which may be relevant for large datasets typical of pandemic-scale genomic surveillance. The preprint is available at bioRxiv (Cold Spring Harbor Laboratory); authors and institutional affiliations are not specified in the available lede.\n\nThe work sits at the intersection of population genetics, computational epidemiology, and genomic surveillance methods, and may be of interest to researchers working on pathogen phylodynamics, molecular epidemiology, and the development of genomic surveillance pipelines.",
+      "tags": [
+        "genomic-epidemiology",
+        "phylodynamics",
+        "pairwise-genetic-distance",
+        "sars-cov-2",
+        "population-genetics",
+        "pathogen-surveillance",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-11-28T15:58:12.365469+00:00",
+  "last_run": "2026-11-29T15:59:40.251069+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012146": "2026-11-23T18:58:20.115777+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012270": "2026-11-17T16:41:34.279019+00:00",
@@ -37618,7 +37635,6 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.12.766233v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.12.766240v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.12.766246v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.13.760159v1?rss=1": "2026-11-15T14:30:19.052005+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.13.766448v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.13.766567v1?rss=1": "2026-11-17T16:41:34.279019+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.14.766682v1?rss=1": "2026-11-17T16:41:34.279019+00:00",
@@ -37640,6 +37656,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767647v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767656v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1": "2026-11-29T15:59:40.251069+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767712v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767717v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767725v1?rss=1": "2026-11-26T17:31:13.881609+00:00",
@@ -37675,10 +37692,6 @@
     "https://www.england.nhs.uk/2026/11/nhs-urges-over-40s-to-know-their-numbers-amid-alarming-rise-in-high-blood-pressure-emergencies/": "2026-11-21T15:05:19.585382+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261112230458.htm": "2026-11-15T14:30:19.052005+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261113232000.htm": "2026-11-15T14:30:19.052005+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261113232105.htm": "2026-11-15T14:30:19.052005+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261114202130.htm": "2026-11-15T14:30:19.052005+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261114202230.htm": "2026-11-16T16:45:16.098298+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261114202233.htm": "2026-11-18T16:10:42.323485+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261115085535.htm": "2026-11-16T16:45:16.098298+00:00",
@@ -37703,6 +37716,8 @@
     "https://www.sciencedaily.com/releases/2026/11/261125045304.htm": "2026-11-27T17:12:39.744369+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261125045310.htm": "2026-11-27T17:12:39.744369+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261126033031.htm": "2026-11-26T17:31:13.881609+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261127203625.htm": "2026-11-29T15:59:40.251069+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261128005831.htm": "2026-11-29T15:59:40.251069+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128010416.htm": "2026-11-28T15:58:12.365469+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128013220.htm": "2026-11-28T15:58:12.365469+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128014255.htm": "2026-11-28T15:58:12.365469+00:00",
