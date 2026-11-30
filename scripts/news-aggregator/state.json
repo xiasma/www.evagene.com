@@ -37599,12 +37599,324 @@
         "pathogen-surveillance",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "oncologists",
+        "genetic-counsellors",
+        "gps",
+        "patients",
+        "researchers"
+      ],
+      "for_patients": "NHS England has begun offering a new type of blood test to some cancer patients whose doctors have been unable to identify where in the body the cancer originally started — a situation called 'cancer of unknown primary'. The test looks for tiny fragments of cancer DNA that tumours release into the bloodstream. By analysing these fragments, doctors can sometimes work out which organ the cancer most likely came from and whether certain targeted medicines might help.\n\nThis is a programme being introduced across NHS England. It does not involve any genetic testing of the kind that is passed down through families — it looks only at the cancer's own DNA, not the patient's inherited DNA.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "NHS England launches genomic blood test to identify origin of cancers of unknown primary",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 7,
+        "importance": 8,
+        "newest_iso": "2026-11-30T00:01:03Z",
+        "novelty": 9
+      },
+      "slug": "nhs-ctdna-blood-test-cancer-unknown-primary",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "ogl",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-11-30T00:01:03Z",
+          "publisher": "NHS England",
+          "title": "NHS rolls out world-first blood testing for 'mystery' cancers",
+          "url": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/"
+        }
+      ],
+      "standfirst": "A new cfDNA-based test, deployed across NHS England, analyses tumour-shed DNA to infer the tissue of origin in cancers where conventional diagnostics have failed to find a primary site.",
+      "summary": "NHS England has announced a programme to offer a circulating tumour DNA (ctDNA) blood test to patients diagnosed with cancer of unknown primary (CUP) — a group that accounts for roughly two to five per cent of all cancer diagnoses and historically has very poor outcomes owing to the absence of a site-specific treatment pathway.\n\nThe test analyses cell-free DNA shed by tumour cells into the bloodstream to infer the most likely tissue of origin, and also screens for somatic mutations that may indicate eligibility for targeted therapies or clinical trials. NHS England describes the programme as a world first in terms of systematic national rollout at this scale.\n\nFor oncologists, the practical implication is that some patients previously managed under empirical CUP regimens may gain access to site-specific or biomarker-directed treatment options. For genetic counsellors and clinical geneticists, the initiative is a further signal that liquid biopsy is moving from specialist research settings into mainstream oncology pathways, though the NHS England announcement does not alter germline testing guidance for hereditary cancer syndromes.\n\nThe announcement does not name the specific assay platform or the academic or commercial partners involved; further technical details are expected in forthcoming NHS England implementation documentation. The programme is funded through NHS England and does not at this stage require patient co-payment.",
+      "tags": [
+        "cancer-unknown-primary",
+        "liquid-biopsy",
+        "circulating-tumour-dna",
+        "nhs-england",
+        "oncology",
+        "somatic-genomics",
+        "cancer-genomics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "genetic-counsellors"
+      ],
+      "for_patients": null,
+      "headline": "Shared genetic architecture links childhood liver disease genes to adult liver injury via JAG1–NOTCH signalling",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-11-30T14:00:00Z",
+        "novelty": 8
+      },
+      "slug": "childhood-liver-disease-genes-adult-liver-jag1-notch",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-11-30T14:00:00Z",
+          "publisher": "PLOS Genetics",
+          "title": "Shared genetic architecture links childhood-onset liver disease genes to adult liver injury and JAG1–NOTCH signalling",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391"
+        }
+      ],
+      "standfirst": "A multi-ancestry analysis of 99 monogenic childhood liver disease genes finds that common variants in the same genes influence adult liver injury, converging on the JAG1–NOTCH developmental pathway.",
+      "summary": "Researchers led by Jake P. Mann and collaborators from the University of Birmingham, University of Cambridge, University of Toronto, and several other centres have published a study in PLOS Genetics examining whether common alleles in genes responsible for severe monogenic childhood-onset liver diseases also influence liver injury in adults.\n\nThe team curated 99 genes causally implicated in significant paediatric liver disease and applied both gene-level and variant-level association analyses, integrating data from large adult liver-disease cohorts. They report that common variants in this curated gene set are enriched for association with adult liver-injury phenotypes, with the JAG1–NOTCH signalling pathway emerging as a prominent convergence point. JAG1 mutations cause Alagille syndrome, a developmental liver and bile-duct disorder in children; the finding that common variants in this pathway also modulate adult liver vulnerability extends the clinical relevance of this pathway beyond the paediatric rare-disease context.\n\nThe study uses gene- and variant-level statistical approaches alongside Mendelian randomisation-style reasoning to strengthen causal inference, though the authors note the analyses are observational and further functional validation is required. For researchers in hepatology and rare-disease genetics, the results support a 'shared architecture' model in which rare high-penetrance variants and common lower-effect variants in the same developmental genes collectively contribute to a spectrum of liver disease across the life course. The paper is open access in PLOS Genetics.",
+      "tags": [
+        "jag1",
+        "notch-signalling",
+        "alagille-syndrome",
+        "childhood-liver-disease",
+        "adult-liver-injury",
+        "rare-disease",
+        "hepatology",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Loss of microRNA miR9-2 causes cerebral haemorrhage and hydrocephalus by disrupting neurodevelopmental gene networks",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-11-30T14:00:00Z",
+        "novelty": 7
+      },
+      "slug": "mir9-2-loss-cerebral-haemorrhage-hydrocephalus-brain",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-11-30T14:00:00Z",
+          "publisher": "PLOS Genetics",
+          "title": "Loss of miR9-2 causes cerebral hemorrhage and hydrocephalus by widespread disruption of cell-type-specific neurodevelopmental gene networks",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389"
+        }
+      ],
+      "standfirst": "A new mouse study published in PLOS Genetics shows that deletion of miR9-2 produces cell-type-specific disruption of neural gene expression programmes, with structural brain consequences including haemorrhage and hydrocephalus.",
+      "summary": "Researchers at the University of Washington, led by Timothy J. Cherry and including Santiago P. Fregoso and colleagues, have published findings in PLOS Genetics characterising the role of the microRNA miR9-2 in mammalian brain development.\n\nMicroRNAs are small non-coding RNA molecules that suppress the translation of target messenger RNAs, acting as fine-tuning regulators of gene expression. MiR9 family members are highly expressed in the developing brain, and the miR9-2 locus is disrupted in some individuals with 5q14.3 Microdeletion Syndrome — a rare neurodevelopmental condition. The study used mouse models in which miR9-2 was deleted and combined this with transcriptomic profiling to show that loss of the microRNA causes widespread, cell-type-specific disorganisation of neurodevelopmental gene networks, ultimately resulting in cerebral haemorrhage and hydrocephalus.\n\nThe mechanistic detail is of primary interest to researchers in neural development, RNA biology, and rare neurodevelopmental disorders. The study strengthens the case that miR9-2 contributes to the brain phenotypes observed in 5q14.3 Microdeletion Syndrome, though the authors note further work is required to map the precise regulatory targets responsible for the vascular and ventricular abnormalities observed. The paper is open access in PLOS Genetics.",
+      "tags": [
+        "mir9-2",
+        "microrna",
+        "neurodevelopment",
+        "5q14-microdeletion",
+        "hydrocephalus",
+        "brain-development",
+        "rna-biology",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: plasmalogen biosynthesis genes decline with age across mammalian tissues, with mitochondrial fragmentation in brain",
+      "is_preprint": true,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-11-30T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "plasmalogen-biosynthesis-decline-ageing-brain-mitochondria",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-11-30T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Plasmalogen biosynthesis genes decline with age across mammalian tissues and glia, and plasmalogen deficiency fragments brain mitochondria",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769321v1?rss=1"
+        }
+      ],
+      "standfirst": "A cross-species transcriptomic and proteomic study finds that enzymes of the ether-phospholipid synthesis pathway fall with age in human, macaque, and mouse tissues, and that plasmalogen deficiency fragments brain mitochondria.",
+      "summary": "A preprint posted to bioRxiv examines whether the biosynthesis of plasmalogens — a class of peroxisome-derived ether-linked phospholipids enriched in brain, myelin, and immune cells — is downregulated during normal ageing.\n\nUsing 105 tissue-age models across human, macaque, and mouse datasets, the authors report that transcripts encoding GNPAT and AGPS, two peroxisomal enzymes that commit lipid precursors to the ether-phospholipid route, as well as the fatty-acyl-CoA reductase FAR2, decline with age independently of changes in cellular composition. FAR1, the rate-limiting reductase, did not show consistent transcript decline but its protein levels fell in eight of nine ageing macaque tissues examined, consistent with post-transcriptional regulation. The team then used models of plasmalogen deficiency to show that reduced plasmalogen levels cause mitochondrial fragmentation in brain cells — a structural change associated with impaired mitochondrial function.\n\nThe findings are of interest to researchers studying lipid biology, neurodegeneration, and the biology of ageing, as plasmalogens have been proposed as a factor in age-related cognitive decline and neurodegenerative conditions. The work has not yet been peer-reviewed; this is a preprint and the results should be interpreted accordingly.",
+      "tags": [
+        "plasmalogens",
+        "ether-phospholipids",
+        "ageing",
+        "mitochondria",
+        "neurodegeneration",
+        "gnpat",
+        "agps",
+        "lipid-biology",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: base editing corrects Ashkenazi Jewish WFS1 founder variant and rescues neural and islet dysfunction in Wolfram syndrome models",
+      "is_preprint": true,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 8,
+        "newest_iso": "2026-11-30T00:00:00Z",
+        "novelty": 9
+      },
+      "slug": "base-editing-wfs1-wolfram-syndrome-ashkenazi-founder",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-11-30T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Base editing of the Ashkenazi Jewish WFS1 p.Arg558Cys founder variant rescues neural and islet dysfunction in Wolfram syndrome",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769912v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers at Washington University report that adenine base editing of the WFS1 p.Arg558Cys founder allele restores endoplasmic reticulum function in both neural and pancreatic beta-cell models of Wolfram syndrome.",
+      "summary": "A preprint posted to bioRxiv by researchers at Washington University describes the application of adenine base editing to correct the WFS1 c.1672C>T (p.Arg558Cys) variant — the predominant pathogenic allele of Wolfram syndrome in individuals of Ashkenazi Jewish ancestry.\n\nWolfram syndrome is a rare autosomal recessive condition caused by biallelic pathogenic variants in WFS1, which encodes the endoplasmic reticulum (ER) membrane protein wolframin. Disruption of WFS1 impairs ER calcium handling and stress signalling, causing insulin-dependent diabetes in childhood, optic atrophy, and progressive neurodegeneration. No disease-modifying therapy currently exists. The Washington University International Registry and Clinical Study cohort provided data from 33 individuals homozygous for the founder allele, allowing the team to characterise the natural history with unusual precision for so rare a disorder.\n\nUsing adenine base editing — a form of CRISPR-based editing that chemically converts a target adenine to inosine (read as guanine) without making a double-strand break — the researchers report correction of the pathogenic variant and rescue of ER calcium handling and mitochondrial function in patient-derived neural and islet cell models.\n\nThe work is a preprint and has not yet been peer-reviewed. It is of interest to researchers in rare neurological and metabolic disease, base-editing methodology, and founder-variant genetics. The Wolfram syndrome community and genetic counsellors working with families of Ashkenazi Jewish heritage may also find the natural history data informative as a research resource.",
+      "tags": [
+        "wolfram-syndrome",
+        "wfs1",
+        "base-editing",
+        "ashkenazi-jewish",
+        "founder-variant",
+        "rare-disease",
+        "endoplasmic-reticulum",
+        "crispr",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: azoospermia in ZMM-deficient mice is not rescued by boosting an alternative meiotic crossover pathway",
+      "is_preprint": true,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-11-30T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "azoospermia-zmm-class-i-crossover-deficient-mice",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-11-30T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Azoospermia and meiotic defects in class I crossover-deficient mice are not rescued by increasing an alternate crossover pathway",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1"
+        }
+      ],
+      "standfirst": "A mouse study finds that increasing class II meiotic crossovers cannot compensate for loss of the ZMM-dependent class I pathway, with implications for understanding non-obstructive azoospermia in men with ZMM gene variants.",
+      "summary": "A preprint on bioRxiv investigates whether infertility caused by loss of class I meiotic crossovers — the dominant pathway for ensuring accurate chromosome segregation during the formation of sperm and eggs — can be overcome by upregulating an alternative crossover mechanism.\n\nMeiotic crossovers are obligate events during meiosis: they physically link paired homologous chromosomes and ensure their correct segregation into daughter cells. The majority of crossovers in mammals are formed through the class I pathway, dependent on a set of evolutionarily conserved proteins collectively termed ZMM (which includes SPO16, among others). Biallelic pathogenic variants in ZMM genes are associated with non-obstructive azoospermia — the absence of sperm from ejaculate due to failure of sperm production — and premature ovarian insufficiency in humans.\n\nThe study used mice lacking Spo16, a ZMM component, and introduced genetic manipulations designed to elevate class II crossover frequency. The authors report that even substantially increased class II crossover activity failed to rescue azoospermia or the meiotic arrest phenotype caused by Spo16 loss, suggesting that the two pathways are not interchangeable in terms of their developmental function.\n\nThe work is relevant to researchers studying meiosis, reproductive genetics, and the genetic basis of male infertility. It has not yet been peer-reviewed.",
+      "tags": [
+        "meiosis",
+        "crossover",
+        "zmm-proteins",
+        "spo16",
+        "azoospermia",
+        "male-infertility",
+        "reproductive-genetics",
+        "meiotic-arrest",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Multi-omics study constructs prognostic risk model for pancreatic ductal adenocarcinoma using aryl hydrocarbon receptor gene signatures",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "run_iso": "2026-11-30T19:55:18Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-11-30T14:00:00Z",
+        "novelty": 6
+      },
+      "slug": "pdac-ahr-cell-proliferation-prognosis-mendelian-randomisation",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-11-30T14:00:00Z",
+          "publisher": "PLOS Genetics",
+          "title": "Comprehensive analysis of aryl hydrocarbon receptor and cell proliferation-related gene signatures for prognosis in pancreatic ductal adenocarcinoma: Insights from multi-omics and Mendelian randomization",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315"
+        }
+      ],
+      "standfirst": "Researchers combine differential expression analysis, Mendelian randomisation, and immune microenvironment profiling to build a prognostic model centred on aryl hydrocarbon receptor and cell-proliferation genes in pancreatic cancer.",
+      "summary": "A study published in PLOS Genetics by researchers including Jiangang Li and colleagues describes a multi-omics approach to identify prognostically relevant gene signatures in pancreatic ductal adenocarcinoma (PDAC), one of the most lethal common malignancies.\n\nThe authors focused on the aryl hydrocarbon receptor (AHR), a ligand-activated transcription factor with roles in xenobiotic metabolism, immune regulation, and cell proliferation, which has been proposed as a contributor to PDAC progression. Using public PDAC datasets, the team applied differential expression analysis, univariate Cox regression, and Mendelian randomisation to identify a set of AHR- and cell-proliferation-related genes (ACRGs) associated with patient survival. These were assembled into a risk model and validated in independent cohorts. The analysis also incorporated immune microenvironment characterisation, finding that the high-risk group showed distinct immune cell infiltration patterns.\n\nThe study is primarily of interest to cancer researchers and translational oncology scientists. Mendelian randomisation is used here as a causal inference tool to assess whether AHR-related gene expression is likely to influence PDAC outcomes rather than merely correlate with them, though as with all such analyses, assumptions about instrument validity apply and the findings require prospective validation. The paper is open access in PLOS Genetics.",
+      "tags": [
+        "pancreatic-cancer",
+        "pdac",
+        "aryl-hydrocarbon-receptor",
+        "mendelian-randomisation",
+        "prognosis",
+        "cancer-genomics",
+        "immune-microenvironment",
+        "plos-genetics"
+      ]
     }
   ],
-  "last_run": "2026-11-29T15:59:40.251069+00:00",
+  "last_run": "2026-11-30T19:57:20.689558+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012146": "2026-11-23T18:58:20.115777+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012270": "2026-11-17T16:41:34.279019+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012350": "2026-11-17T16:41:34.279019+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012365": "2026-11-18T16:10:42.323485+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012369": "2026-11-17T16:41:34.279019+00:00",
@@ -37613,11 +37925,12 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012377": "2026-11-17T16:41:34.279019+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012380": "2026-11-18T16:10:42.323485+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012385": "2026-11-25T17:48:27.455191+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012386": "2026-11-30T19:57:20.689558+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012390": "2026-11-24T18:37:09.649277+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012392": "2026-11-20T15:56:17.592598+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012393": "2026-11-26T17:31:13.881609+00:00",
-    "https://news.cancerresearchuk.org/2026/11/16/cancer-waiting-times-latest-updates-and-analysis/": "2026-11-16T16:45:16.098298+00:00",
-    "https://news.cancerresearchuk.org/2026/11/16/capsule-sponge-recommended-for-thousands-more-people-on-the-nhs/": "2026-11-16T16:45:16.098298+00:00",
     "https://news.cancerresearchuk.org/2026/11/17/can-ai-help-spot-early-signs-of-lung-cancer-in-the-blood/": "2026-11-17T16:41:34.279019+00:00",
     "https://news.cancerresearchuk.org/2026/11/17/the-mad-thought-that-changed-millions-of-lives/": "2026-11-17T16:41:34.279019+00:00",
     "https://news.cancerresearchuk.org/2026/11/18/cmb-monaco-and-cancer-research-uk-join-forces-again-for-world-childrens-day/": "2026-11-19T16:17:25.119383+00:00",
@@ -37626,16 +37939,7 @@
     "https://news.cancerresearchuk.org/2026/11/19/scottishpower-strengthens-support-for-pioneering-lung-cancer-research/": "2026-11-19T16:17:25.119383+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/its-all-a-question-of-timing/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/latest-winner-in-our-research-is-beautiful-competition-9/": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.03.764067v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.06.763794v1?rss=1": "2026-11-17T16:41:34.279019+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.10.765400v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.10.765550v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.11.766034v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.12.766091v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.12.766233v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.12.766240v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.12.766246v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.13.766448v1?rss=1": "2026-11-16T16:45:16.098298+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.13.766567v1?rss=1": "2026-11-17T16:41:34.279019+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.14.766682v1?rss=1": "2026-11-17T16:41:34.279019+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.14.766719v1?rss=1": "2026-11-17T16:41:34.279019+00:00",
@@ -37657,6 +37961,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767647v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767656v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1": "2026-11-29T15:59:40.251069+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767712v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767717v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767725v1?rss=1": "2026-11-26T17:31:13.881609+00:00",
@@ -37672,6 +37977,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.20.768204v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.22.768449v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768445v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768548v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768687v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768689v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
@@ -37681,22 +37987,21 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769230v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769255v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.11.25.769321v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.768981v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.769528v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.769574v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.769580v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.769595v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.27.769230v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.769912v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/": "2026-11-23T18:58:20.115777+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/": "2026-11-24T18:37:09.649277+00:00",
+    "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-urges-over-40s-to-know-their-numbers-amid-alarming-rise-in-high-blood-pressure-emergencies/": "2026-11-21T15:05:19.585382+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261114202230.htm": "2026-11-16T16:45:16.098298+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261114202233.htm": "2026-11-18T16:10:42.323485+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261115085535.htm": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261115085550.htm": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261115085552.htm": "2026-11-16T16:45:16.098298+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261117033911.htm": "2026-11-19T16:17:25.119383+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261117033923.htm": "2026-11-19T16:17:25.119383+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261118065512.htm": "2026-11-19T16:17:25.119383+00:00",
@@ -37721,26 +38026,17 @@
     "https://www.sciencedaily.com/releases/2026/11/261128010416.htm": "2026-11-28T15:58:12.365469+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128013220.htm": "2026-11-28T15:58:12.365469+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128014255.htm": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/2026/11/15/fda-rejects-ivonescimab-lung-cancer-treatment-summit-therapeutics/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.statnews.com/2026/11/16/aamc-ceo-david-skorton-qa-challenges-academic-medicine/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.statnews.com/2026/11/16/ai-company-tom-health-fix-primary-care-new-tool/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.statnews.com/2026/11/16/apple-openevidence-launch-health-chat-app-experiment-ai/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.statnews.com/2026/11/16/beone-hengrui-top-list-of-chinas-most-powerful-drugmakers/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261128014301.htm": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261130004230.htm": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261130004236.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/2026/11/16/biotech-news-rebound-isnt-lifting-all-boats-equally/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
-    "https://www.statnews.com/2026/11/16/bladder-cancer-immunotherapy-reduced-tumor-recurrence-cg-oncology/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
     "https://www.statnews.com/2026/11/16/cms-proposes-more-agressive-audits-medicare-advantage-crush/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
-    "https://www.statnews.com/2026/11/16/doctors-self-care-limits-literature-systems/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
     "https://www.statnews.com/2026/11/16/fda-approves-new-roche-breast-cancer-drug/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
     "https://www.statnews.com/2026/11/16/fda-proposes-new-category-supplement-nac/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
-    "https://www.statnews.com/2026/11/16/health-news-democrats-settle-on-medicare-for-more-message/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.statnews.com/2026/11/16/helus-psychedelics-depression-phase-3-trial/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
     "https://www.statnews.com/2026/11/16/john-powers-appointed-niaid-director/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
     "https://www.statnews.com/2026/11/16/judge-rejects-visa-limits-international-researchers-upholds-duration-of-status-policy/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
-    "https://www.statnews.com/2026/11/16/medical-school-step-1-exam-redesign-proposal/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
     "https://www.statnews.com/2026/11/16/providers-sue-employers-to-collect-payment-health-insurance-costs-climb/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
     "https://www.statnews.com/2026/11/16/sellas-blood-cancer-immunotherapy-succeeds-clinical-trial/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
-    "https://www.statnews.com/2026/11/16/stephen-miller-chief-of-staff-boosts-power-of-kennedy-maha/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
-    "https://www.statnews.com/2026/11/16/versant-lilly-put-100-million-behind-new-startup-aimed-at-solving-one-of-gene-therapys-thorniest-issues/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
     "https://www.statnews.com/2026/11/17/biotech-news-flagship-opens-biotech-creation-uk-outpost/?utm_campaign=rss": "2026-11-18T16:10:42.323485+00:00",
     "https://www.statnews.com/2026/11/17/capsida-gene-therapy-trial-death-follow-up-investigation/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
     "https://www.statnews.com/2026/11/17/cms-ai-roadmap-and-news-from-hlth-health-tech/?utm_campaign=rss": "2026-11-18T16:10:42.323485+00:00",
@@ -37848,7 +38144,16 @@
     "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
     "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/16/glp1-use-covid-19-vaccines-return-on-investment/?utm_campaign=rss": "2026-11-16T16:45:16.098298+00:00",
+    "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/pharmalot/2026/11/16/semaglutide-obesity-glp1-access-medicines-low-income-countries/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
     "https://www.statnews.com/pharmalot/2026/11/17/roche-breast-cancer-pill-obesity-drugs-in-children/?utm_campaign=rss": "2026-11-17T16:41:34.279019+00:00",
     "https://www.statnews.com/pharmalot/2026/11/18/heidi-overton-fda-nomination-yanked-merck-cancer-drug-setback/?utm_campaign=rss": "2026-11-18T16:10:42.323485+00:00",
@@ -37866,7 +38171,8 @@
     "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/": "2026-11-24T18:37:09.649277+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00"
+    "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
+    "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00"
   },
   "takedowns": []
 }
