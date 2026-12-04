@@ -38131,10 +38131,402 @@
         "inpatient-psychiatry",
         "translational-psychiatry"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "DeHierTAD algorithm decodes nested chromosomal domain structures from Hi-C data",
+      "is_preprint": false,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-03T14:00:00Z",
+        "novelty": 7
+      },
+      "slug": "dehiertad-algorithm-hierarchical-tad-genome-regulation",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-03T14:00:00Z",
+          "publisher": "PLOS Genetics",
+          "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394"
+        }
+      ],
+      "standfirst": "Researchers have published a hierarchical iterative algorithm that resolves deeply nested topologically associating domains from Hi-C contact matrices in a single analytical run.",
+      "summary": "A team led by Zihan Li and colleagues, writing in PLOS Genetics, has introduced DeHierTAD, a computational algorithm designed to resolve the deeply nested architecture of topologically associating domains (TADs) from Hi-C chromosomal contact data.\n\nTADs are regions of the genome in which DNA sequences interact with each other more frequently than with sequences outside the domain. They are understood to play a role in organising gene regulation by constraining which enhancers can act on which promoters. TADs form hierarchical, nested structures — sub-TADs within TADs — but existing computational tools have struggled to accurately decompose these multi-level architectures in a single pass.\n\nDeHierTAD applies a hierarchical iterative strategy to Hi-C contact matrices, outputting the full TAD hierarchy in one run rather than requiring analysts to run separate tools for each level of the hierarchy. The authors validated the method against simulated and published experimental Hi-C datasets and used it to characterise regulatory relationships associated with the identified domain boundaries.\n\nThe work addresses a methodological gap in three-dimensional genome analysis. Accurate TAD decomposition is relevant to research into how structural variants and regulatory mutations disrupt genome architecture, with downstream implications for understanding developmental disorders and cancer-associated genomic rearrangements. DeHierTAD is published as open-access in PLOS Genetics.",
+      "tags": [
+        "tad",
+        "hi-c",
+        "genome-architecture",
+        "3d-genome",
+        "computational-genomics",
+        "gene-regulation",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Unified framework links genetic control of immune cell composition to autoimmune disease risk",
+      "is_preprint": false,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-03T14:00:00Z",
+        "novelty": 7
+      },
+      "slug": "gwas-immune-cell-proportions-autoimmune-disease-risk",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-03T14:00:00Z",
+          "publisher": "PLOS Genetics",
+          "title": "Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072"
+        }
+      ],
+      "standfirst": "A new analytical framework integrating GWAS and single-cell RNA sequencing data systematically maps how genetic variants shape immune cell proportions and their downstream effects on disease susceptibility.",
+      "summary": "Researchers including Chen Lin, Jiangnan Shen, and Hongyu Zhao, publishing in PLOS Genetics, have presented a unified statistical framework that connects the genetic regulation of immune cell type proportions to the risk of autoimmune diseases.\n\nThe team integrated genome-wide association studies (GWAS) of cell type proportions with cell-type-wide association studies (cWAS), drawing on single-cell RNA sequencing data from the OneK1K cohort — a resource comprising approximately one thousand individuals with matched genotype and peripheral blood single-cell transcriptomic data. The framework aims to characterise how common genetic variants modulate the relative abundance of specific immune cell populations, and to quantify how those compositional changes propagate into disease risk for conditions such as rheumatoid arthritis, multiple sclerosis, and inflammatory bowel disease.\n\nBy combining population-level GWAS signals with cell-type-resolution transcriptomic data, the approach moves beyond identifying which genomic regions are associated with autoimmune disease to characterising which cellular mechanisms may underlie those associations. The authors argue this framework improves the resolution available for post-GWAS interpretation in immunological contexts.\n\nThe work is relevant to researchers studying the immunogenomics of complex disease and to those developing cell-type-specific functional annotations for variant interpretation. It is published open-access in PLOS Genetics.",
+      "tags": [
+        "gwas",
+        "immune-cells",
+        "autoimmune-disease",
+        "single-cell-sequencing",
+        "cell-type-proportions",
+        "post-gwas",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: pleiotropic coupling explains why poorly expressed genomic elements persist across human evolution",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 7,
+        "newest_iso": "2026-12-04T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "pleiotropy-dark-genome-norf-evolutionary-retention",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-04T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Pleiotropic coupling governs evolutionary retention across the human dark genome",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770834v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint combining population-genetic modelling with large-scale Ribo-seq data proposes that noncanonical open reading frames survive genetic drift because they serve multiple regulatory functions simultaneously.",
+      "summary": "A preprint posted to bioRxiv presents a theoretical and empirical analysis of why noncanonical open reading frames (nORFs) — sequences in the human genome that can be translated but fall outside the canonical protein-coding annotation — are retained over evolutionary time despite being expressed only intermittently.\n\nThe authors combine population-genetic diffusion theory with 12,000 forward Wright–Fisher simulations and analyse 28,531 GENCODE Ribo-seq-validated nORFs, supplemented by a 271,000-element union atlas. They integrate variant-effect predictions from AlphaGenome across 5.83 million sites to test whether selective pressure is sufficient to maintain sequences that are rarely transcribed or translated.\n\nThe central finding is that pleiotropic coupling — the simultaneous involvement of a genomic element in multiple regulatory contexts, such as stress response, development, and immune function — substantially elevates the effective selective coefficient of each element, enabling purifying selection to retain sequences that would otherwise be lost to genetic drift in populations with small effective sizes.\n\nThe study is framed as a contribution to understanding the so-called 'dark genome': the large fraction of the human genome whose functional significance remains incompletely characterised. The work has implications for interpreting variant effects in nORF-containing regions and for understanding the evolution of non-coding and near-coding genomic elements. As a preprint, these findings have not yet undergone peer review.",
+      "tags": [
+        "dark-genome",
+        "noncanonical-orfs",
+        "population-genetics",
+        "pleiotropy",
+        "purifying-selection",
+        "ribo-seq",
+        "evolutionary-genomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: late-germline Cas9 promoters enable sex chromosome shredding in Drosophila",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-04T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "cas9-sex-chromosome-shredding-drosophila-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-04T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers report that restricting Cas9 expression to late germline stages substantially improves the efficiency of sex-ratio distortion via chromosome shredding in Drosophila melanogaster.",
+      "summary": "A preprint on bioRxiv describes advances in engineering sex-ratio distortion in the fruit fly Drosophila melanogaster using a CRISPR–Cas9-based sex chromosome shredding strategy.\n\nSex chromosome shredding involves introducing many DNA double-strand breaks on a targeted sex chromosome during meiosis, causing gametes carrying that chromosome to be non-viable and skewing the offspring sex ratio towards the alternate sex. The approach has potential applications in population suppression of insect disease vectors and agricultural pests, and has previously been demonstrated to work efficiently in the malaria mosquito Anopheles gambiae and the Mediterranean fruit fly (medfly). However, effective shredding had not previously been reported in D. melanogaster, which is a primary laboratory model for insect genetics.\n\nThe authors show that restricting Cas9 expression to late germline stages, using promoters active only at that point in development, is key to achieving efficient shredding. Earlier Cas9 activity was associated with somatic toxicity and poor transmission of the drive. With late-germline promoters, the team report substantial skewing of offspring sex ratios in experimental crosses.\n\nThe work advances understanding of the mechanistic requirements for sex chromosome shredding drives and extends the range of species in which the approach can be studied. D. melanogaster's well-characterised genetics may help dissect the molecular requirements for efficient shredding systems. As a preprint, these results have not yet undergone peer review.",
+      "tags": [
+        "crispr",
+        "gene-drive",
+        "sex-chromosome-shredding",
+        "drosophila",
+        "population-suppression",
+        "vector-genetics",
+        "meiosis",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: RAVENs model learns gene-level representations from millions of human genetic variants",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 6,
+        "newest_iso": "2026-12-03T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "ravens-reference-aware-variant-embedding-networks-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-03T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1"
+        }
+      ],
+      "standfirst": "Reference-Aware Variant Embedding Networks use self-supervised learning to generate high-information gene embeddings from SNP and indel data, aiming to bridge sequence variation and phenotype.",
+      "summary": "A preprint on bioRxiv introduces Reference-Aware Variant Embedding Networks (RAVENs), a machine-learning framework designed to generate informative gene-level representations from the approximately five to seven million genetic variants — primarily single nucleotide polymorphisms (SNPs) and short insertions or deletions — that distinguish individual human genomes from the reference sequence.\n\nThe authors argue that existing approaches struggle to capture how sequence-level variation propagates through transcriptomic and proteomic layers to influence phenotype, partly because of the high dimensionality and redundancy of genomic data. RAVENs are trained using a reference-aware encoding strategy that explicitly represents variants relative to the human reference genome, combined with self-supervised learning on large-scale genomic datasets. This allows the model to learn latent gene representations that capture biologically relevant structure without requiring labelled phenotypic data during training.\n\nThe preprint reports that RAVEN embeddings capture heritability signals and show utility in downstream tasks involving gene-level phenotype associations. The authors position the approach as complementary to polygenic scoring and to variant-effect prediction models such as sequence-to-function frameworks.\n\nThe work is relevant to researchers developing computational tools for variant interpretation, population genomics, and the integration of large genomic databases. As a preprint, it has not yet undergone peer review.",
+      "tags": [
+        "machine-learning",
+        "variant-embeddings",
+        "snp",
+        "self-supervised-learning",
+        "computational-genomics",
+        "polygenic-scores",
+        "gene-representation",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: epithelial gene programmes modulate MUC5B-linked lung fibrosis beyond the promoter variant",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 7,
+        "newest_iso": "2026-12-03T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "muc5b-ipf-transcriptomics-diversity-outbred-mice-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-03T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Convergent transcriptomic programs underlying MUC5B protein abundance and lung abnormalities",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770903v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint studying 480 Diversity Outbred mice carrying the MUC5B risk allele finds that additional genetic and epithelial transcriptional factors shape both MUC5B protein abundance and the extent of lung abnormalities after injury.",
+      "summary": "A preprint posted to bioRxiv reports findings from an investigation into why the MUC5B promoter variant rs35705950 — the strongest known genetic risk factor for idiopathic pulmonary fibrosis (IPF) — does not cause fibrotic lung disease in all individuals who carry it, a phenomenon known as incomplete penetrance.\n\nThe authors studied 480 Diversity Outbred (DO) mice, a genetically diverse mouse population in which all founder strains carry the orthologous Muc5b risk variant. By measuring MUC5B protein levels and the extent of radiographic interstitial lung abnormalities ten weeks after bleomycin-induced lung injury, the team could dissect which additional genetic and transcriptional factors influence outcomes beyond the promoter variant itself.\n\nEpithelial gene expression profiling across mouse lung tissue revealed convergent transcriptomic programmes associated with variation in both MUC5B protein abundance and the degree of lung structural abnormality. The study identifies candidate modifier genes and regulatory pathways that may help explain why individuals carrying rs35705950 vary substantially in their fibrotic outcomes.\n\nIPF is a progressive and serious lung condition. Research into the genetic and transcriptional modifiers of MUC5B-associated risk is relevant to researchers studying the molecular pathogenesis of pulmonary fibrosis and to those working on penetrance and expressivity in complex genetic disease. As a preprint, these findings have not yet been peer reviewed.",
+      "tags": [
+        "muc5b",
+        "idiopathic-pulmonary-fibrosis",
+        "incomplete-penetrance",
+        "diversity-outbred-mice",
+        "transcriptomics",
+        "lung-fibrosis",
+        "modifier-genes",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "genealogists"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: 536 haplotype-resolved assemblies reveal structural variant linkage in complex genomic regions",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 8,
+        "newest_iso": "2026-12-03T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "population-scale-haplotype-structural-variation-east-asian-pangenome-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-03T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Population-scale human genome assemblies reveal haplotype structure and natural selection at structurally complex loci",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.769845v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint integrating 320 newly generated East Asian genomes into a T2T-CHM13-based pangenome graph demonstrates that linkage disequilibrium extends into structurally complex loci and shapes natural selection signals there.",
+      "summary": "A preprint on bioRxiv reports findings from a large-scale population genomics study using 536 haplotype-resolved genome assemblies — including 320 newly generated East Asian genomes — integrated into an assembly-native pangenome graph built on the T2T-CHM13 telomere-to-telomere reference sequence.\n\nThe authors investigate haplotype structure at structurally complex genomic loci, regions that are poorly captured by standard short-read sequencing because they contain large structural variants (SVs) such as inversions, copy-number variants, and segmental duplications. By using long-read assembly-based approaches, the team can directly resolve these regions and assess patterns of linkage disequilibrium (LD) between structural variants and surrounding single-nucleotide variants.\n\nKey findings include that more than half of common structural variants in the dataset are in strong LD with flanking sequence, extending the linkage architecture seen at canonical SNP-based loci into previously intractable regions. The authors also characterise signals of natural selection at structurally complex loci across the population sample, with particular attention to how the inclusion of East Asian genomes — historically underrepresented in pangenome resources — alters these inferences.\n\nThe work is relevant to researchers building population genomic reference panels, those studying the functional consequences of structural variation, and those interested in equitable representation of global genetic diversity in pangenome resources. As a preprint, it has not undergone peer review.",
+      "tags": [
+        "pangenome",
+        "structural-variation",
+        "haplotype",
+        "east-asian-genomes",
+        "population-genomics",
+        "t2t-reference",
+        "linkage-disequilibrium",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: divergence in F-like plasmid conjugation machinery shapes antimicrobial resistance spread across Enterobacterales",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-03T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "f-like-plasmid-conjugation-divergence-amr-enterobacterales-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-03T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Conjugation machinery divergence defines F-like plasmid species",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770823v1?rss=1"
+        }
+      ],
+      "standfirst": "Analysis of nearly 1,700 bloodstream infection isolates shows that evolutionary divergence in conjugative type IV secretion systems restricts horizontal transfer of resistance genes between bacterial species.",
+      "summary": "A preprint on bioRxiv presents a phylogenetic and genomic analysis of F-like conjugation machinery in Enterobacterales, the bacterial order that includes Escherichia coli and Klebsiella pneumoniae — two of the most clinically significant sources of antimicrobial resistance (AMR).\n\nConjugation is the primary mechanism by which F-like plasmids — a major vehicle for AMR genes — transfer between bacterial cells. The researchers reconstructed the evolutionary history of F-like type IV secretion systems (T4SSF) in a collection of 1,690 Enterobacterales bloodstream infection isolates, identifying 993 T4SSF across 4,190 plasmids. Phylogenetic reconciliation across 25 conjugative genes revealed that T4SSF has spread from Escherichia to Klebsiella repeatedly during evolution, but also that divergence in conjugation machinery creates barriers that restrict access to the broader plasmid gene pool.\n\nThe findings suggest that the diversity of conjugation systems in clinical isolates is not simply neutral variation: it shapes which resistance genes can spread between species and may help explain patterns of AMR dissemination observed in bloodstream infection surveillance data.\n\nThe work is relevant to researchers studying the molecular epidemiology of AMR, the evolutionary biology of mobile genetic elements, and horizontal gene transfer. It is published as a preprint and has not yet undergone peer review.",
+      "tags": [
+        "antimicrobial-resistance",
+        "plasmid-biology",
+        "horizontal-gene-transfer",
+        "conjugation",
+        "enterobacterales",
+        "type-iv-secretion",
+        "mobile-genetic-elements",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: cryo-EM study identifies a stress-induced alternative form of RNA polymerase II",
+      "is_preprint": true,
+      "run_date": "2026-12-04",
+      "run_iso": "2026-12-04T15:38:23Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 8,
+        "newest_iso": "2026-12-03T00:00:00Z",
+        "novelty": 9
+      },
+      "slug": "pol-iiac-alternative-rna-polymerase-ii-assembly-oxidative-stress-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-03T00:00:00Z",
+          "publisher": "bioRxiv",
+          "title": "Regulated Subunit Exchange Generates an Alternative RNA Polymerase II Assembly",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770962v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers report a previously unrecognised RNA polymerase II assembly — termed Pol IIAC — in which a canonical subunit is replaced by one shared with RNA polymerases I and III, with formation triggered by oxidative stress.",
+      "summary": "A preprint on bioRxiv reports the discovery and structural characterisation of a previously unrecognised form of RNA polymerase II, the enzyme that transcribes most protein-coding genes in eukaryotic cells.\n\nCanonical RNA polymerase II (Pol II) is a twelve-subunit complex with a defined composition. The authors identify an alternative assembly, which they term Pol IIAC, in which the canonical Pol II subunit RPB3 is replaced by RPAC1 — a subunit normally shared between RNA polymerases I and III, the enzymes responsible for transcribing ribosomal and small structural RNAs respectively. Cryo-electron microscopy at high resolution defines the architecture of Pol IIAC and captures it in an elongation complex containing nascent RNA, demonstrating that it is a catalytically active form rather than an assembly intermediate.\n\nGenomic and biochemical analyses indicate that Pol IIAC associates with actively transcribed chromatin. Critically, the authors show that oxidative stress — a form of cellular damage — induces the formation of Pol IIAC, suggesting it may represent a stress-responsive transcriptional mechanism.\n\nThe finding challenges the textbook model of eukaryotic RNA polymerases as machines with invariant subunit compositions, and raises new questions about the regulation of transcription during stress responses. The work is relevant to researchers in transcription biology, structural biology, and cell stress response. As a preprint, it has not yet undergone peer review.",
+      "tags": [
+        "rna-polymerase-ii",
+        "transcription",
+        "cryo-em",
+        "oxidative-stress",
+        "subunit-exchange",
+        "structural-biology",
+        "gene-regulation",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-03T08:39:54.796077+00:00",
+  "last_run": "2026-12-04T15:40:54.376768+00:00",
   "seen_urls": {
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012146": "2026-11-23T18:58:20.115777+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012373": "2026-11-20T15:56:17.592598+00:00",
@@ -38145,16 +38537,11 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012392": "2026-11-20T15:56:17.592598+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012393": "2026-11-26T17:31:13.881609+00:00",
-    "https://news.cancerresearchuk.org/2026/11/18/cmb-monaco-and-cancer-research-uk-join-forces-again-for-world-childrens-day/": "2026-11-19T16:17:25.119383+00:00",
-    "https://news.cancerresearchuk.org/2026/11/19/cachexia-understanding-why-some-people-with-cancer-lose-weight/": "2026-11-19T16:17:25.119383+00:00",
-    "https://news.cancerresearchuk.org/2026/11/19/julias-story-sp/": "2026-11-19T16:17:25.119383+00:00",
-    "https://news.cancerresearchuk.org/2026/11/19/scottishpower-strengthens-support-for-pioneering-lung-cancer-research/": "2026-11-19T16:17:25.119383+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/its-all-a-question-of-timing/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/latest-winner-in-our-research-is-beautiful-competition-9/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.16.767096v1?rss=1": "2026-11-19T16:17:25.119383+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.16.767202v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.17.767052v1?rss=1": "2026-11-19T16:17:25.119383+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767335v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767647v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
@@ -38185,6 +38572,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769110v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769230v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.11.25.769237v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769255v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769321v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.768981v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
@@ -38198,19 +38586,23 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.01.770487v1?rss=1": "2026-12-03T08:39:54.796077+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.01.770596v1?rss=1": "2026-12-03T08:39:54.796077+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.01.770646v1?rss=1": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.769845v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770301v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770823v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770834v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770903v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770962v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/": "2026-11-23T18:58:20.115777+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-urges-over-40s-to-know-their-numbers-amid-alarming-rise-in-high-blood-pressure-emergencies/": "2026-11-21T15:05:19.585382+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
+    "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261117033911.htm": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261117033923.htm": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261118065512.htm": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261118065521.htm": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261118073749.htm": "2026-11-19T16:17:25.119383+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261118073918.htm": "2026-11-20T15:56:17.592598+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261119194538.htm": "2026-11-22T15:02:38.175145+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261120075549.htm": "2026-11-22T15:02:38.175145+00:00",
@@ -38233,6 +38625,7 @@
     "https://www.sciencedaily.com/releases/2026/11/261128014301.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128014310.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128193110.htm": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261128193135.htm": "2026-12-04T15:40:54.376768+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130004230.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130004236.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130220504.htm": "2026-12-03T08:39:54.796077+00:00",
@@ -38240,26 +38633,15 @@
     "https://www.sciencedaily.com/releases/2026/11/261130230713.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201005903.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040211.htm": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.statnews.com/2026/11/18/ai-scribe-market-emerging-winners-losers-ai-prognosis/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/18/epic-defends-competitive-practices-promises-ai-access-to-records/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/18/fda-after-heidi-overton-burning-questions-agency-future/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/18/uspstf-task-force-after-rfk-jr-shakeup-to-meet/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
     "https://www.statnews.com/2026/11/19/biotech-news-lawmakers-want-us-biotech-to-outcompete-china/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/2026/11/19/biotech-news-lawmakers-want-us-biotech-to-outcompete-china/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/19/deprescribing-statins-study-stream-trial-aha-questions/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/19/epic-defends-competitive-practices-promises-ai-access-health-tech/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/19/erasca-kras-targeted-treatment-new-data-pancreatic-cancer/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/19/health-news-sanders-medicare-for-all-plan-accrues-more-support-in-congress/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
     "https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/19/maha-pac-how-it-spent-money-insiders-candidates-nonprofit/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
     "https://www.statnews.com/2026/11/19/maha-pac-midterm-election-spending-fda-questions-after-heidi-overton/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/2026/11/19/malaria-monoclonal-antibody-l9ls-vaccine-r21-infant-study-mali/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/2026/11/19/malaria-monoclonal-antibody-l9ls-vaccine-r21-infant-study-mali/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
     "https://www.statnews.com/2026/11/19/measles-elimination-status-congress-should-prioritize-restoration/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/2026/11/19/measles-elimination-status-congress-should-prioritize-restoration/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/19/merck-isomorphic-labs-partner-to-develop-oncology-drug-candidates/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
-    "https://www.statnews.com/2026/11/19/national-academies-report-proposes-faster-research-retractions/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
     "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
     "https://www.statnews.com/2026/11/20/concussion-exercise-dark-room-leddy-robert-perske-cardiology/": "2026-11-20T15:56:17.592598+00:00",
@@ -38355,10 +38737,24 @@
     "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/18/nih-to-move-last-group-of-research-chimps-to-sanctuary/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
+    "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/11/19/china-pharma-biotech-clinical-trials-security-risk-patents-drug-development/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/pharmalot/2026/11/19/china-pharma-biotech-clinical-trials-security-risk-patents-drug-development/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/19/merck-isomorphic-ai-deal-china-pharmaceutical-supply-chain/?utm_campaign=rss": "2026-11-19T16:17:25.119383+00:00",
     "https://www.statnews.com/pharmalot/2026/11/20/sanofi-eyeing-insmed-ai-speeding-drug-development/": "2026-11-20T15:56:17.592598+00:00",
     "https://www.statnews.com/pharmalot/2026/11/20/sanofi-eyeing-insmed-ai-speeding-drug-development/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
     "https://www.statnews.com/pharmalot/2026/11/20/up-and-down-the-ladder-latest-comings-and-goings-jobs-2/": "2026-11-20T15:56:17.592598+00:00",
@@ -38372,7 +38768,11 @@
     "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/": "2026-12-03T08:39:54.796077+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00"
   },
   "takedowns": []
 }
