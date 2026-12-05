@@ -38522,42 +38522,298 @@
         "gene-regulation",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "gps",
+        "genetic-counsellors",
+        "patients"
+      ],
+      "for_patients": "Ehlers-Danlos syndrome (EDS) is a group of inherited conditions that affect connective tissue — the material that supports skin, joints, and organs. The most common form, called hypermobile EDS or hEDS, involves very flexible joints and widespread pain. Unlike most other types, there is currently no genetic test for it, so doctors diagnose it using clinical criteria.\n\nResearchers and medical specialists are now discussing whether to change how hEDS is classified and named. Many patients and patient groups are unhappy about this. They say changes to the name or category could make it harder to be believed by doctors, or to access support.\n\nThis is an evolving debate in the rare-disease and genetics community. No changes to diagnostic criteria have been confirmed in this reporting. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Hypermobile Ehlers-Danlos syndrome reclassification draws patient anger",
+      "is_preprint": false,
+      "run_date": "2026-12-05",
+      "run_iso": "2026-12-05T16:04:10+00:00",
+      "scores": {
+        "audience_breadth": 6,
+        "importance": 7,
+        "newest_iso": "2026-12-04T19:34:27+00:00",
+        "novelty": 8
+      },
+      "slug": "heds-reclassification-patient-backlash-connective-tissue",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_334785042-1024x576.jpeg",
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-04T19:34:27+00:00",
+          "publisher": "Stat News",
+          "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+          "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss"
+        }
+      ],
+      "standfirst": "A proposed name and classification change for hypermobile Ehlers-Danlos syndrome has prompted a sharp reaction from patients and advocacy groups who fear the revision will fuel medical scepticism.",
+      "summary": "A proposed reclassification of hypermobile Ehlers-Danlos syndrome (hEDS) is generating significant opposition from patients, who argue the change could cause them to be disbelieved or overlooked by clinicians. Reporting by Stat News outlines the concerns following an international nosology revision process that would rename or recategorise the condition.\n\nhEDS is a heritable connective tissue disorder characterised by joint hypermobility, musculoskeletal pain, and systemic features. It currently lacks a confirmed molecular genetic cause — no single gene has been definitively linked — which has historically made diagnosis reliant on clinical criteria alone. The absence of a confirmatory genetic test has already contributed to longstanding difficulties in clinical recognition, and patients fear that any new classification framework could widen the diagnostic gap further.\n\nThe story illustrates a recurring tension in the genetics and rare-disease field: classification systems that are scientifically appropriate in terms of reflecting biological uncertainty can have significant downstream consequences for patient experience, insurance, and care access. For genetic counsellors and clinicians working with connective tissue disorders, the nosology debate also raises practical questions about how existing diagnoses map onto any revised criteria.\n\nThe lede from Stat News indicates the article is behind a partial paywall. The full detail of the proposed reclassification — including the specific new terminology and the bodies proposing it — could not be confirmed from available lede text alone. A fuller account should be sought from open-access nosology publications or Ehlers-Danlos Society communications when available.",
+      "tags": [
+        "ehlers-danlos-syndrome",
+        "heds",
+        "connective-tissue",
+        "rare-disease",
+        "nosology",
+        "patient-advocacy",
+        "genetic-counselling"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "genetic-counsellors"
+      ],
+      "for_patients": null,
+      "headline": "Platelet multi-omics study defines RUNX1 dysfunction signature to aid variant interpretation",
+      "is_preprint": true,
+      "run_date": "2026-12-05",
+      "run_iso": "2026-12-05T16:04:10+00:00",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-04T00:00:00+00:00",
+        "novelty": 8
+      },
+      "slug": "runx1-platelet-multiomics-vus-interpretation-fpdmm",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-04T00:00:00+00:00",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Platelet multiomics defines a RUNX1 dysfunction signature that informs variant interpretation in familial platelet disorder",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770916v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint profiling platelets from 41 individuals with germline RUNX1 variants identifies molecular signatures that may help resolve variants of uncertain significance in familial platelet disorder with myeloid malignancy predisposition.",
+      "summary": "A preprint posted to bioRxiv by researchers studying familial platelet disorder with associated myeloid malignancy (FPDMM, also termed RUNX1-FPD) describes a platelet multi-omics resource built from 41 individuals carrying germline RUNX1 variants across 28 families, alongside 11 controls. The study applies RNA sequencing and quantitative proteomics to purified platelets, identifying 1,501 differentially expressed genes and constructing a molecular signature of RUNX1 dysfunction.\n\nFPDMM is caused by germline pathogenic variants in RUNX1, a transcription factor critical to haematopoiesis. The condition confers thrombocytopenia (a reduced platelet count), platelet dysfunction, and a substantially elevated lifetime risk of myeloid malignancy, including acute myeloid leukaemia. Interpreting RUNX1 variants of uncertain significance (VUS) is a known clinical challenge, and the authors propose that their transcriptomic and proteomic signature could serve as a functional evidence framework for variant classification.\n\nFor researchers in haematological genetics and variant interpretation, the data resource — covering RNA sequencing and proteomics across a relatively large cohort for a rare germline cancer-predisposition syndrome — represents a methodological contribution. The approach of using tissue-specific omics to anchor VUS interpretation in a cancer-predisposition context is relevant to the broader field of hereditary haematological malignancy.\n\nThis work is a preprint and has not yet been peer-reviewed. Findings should be treated as preliminary until published in a peer-reviewed journal.",
+      "tags": [
+        "runx1",
+        "familial-platelet-disorder",
+        "fpdmm",
+        "germline-variants",
+        "vus",
+        "variant-interpretation",
+        "platelet-genomics",
+        "haematological-malignancy",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Doublesex transcription factor model for sex differentiation extended to Nasonia wasps",
+      "is_preprint": false,
+      "run_date": "2026-12-05",
+      "run_iso": "2026-12-05T16:04:10+00:00",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-04T14:00:00+00:00",
+        "novelty": 6
+      },
+      "slug": "doublesex-sex-differentiation-nasonia-wasp-transcription",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-04T14:00:00+00:00",
+          "publisher": "PLOS Genetics",
+          "title": "A transcriptional control model for Doublesex-dependent sex differentiation in Nasonia wasps",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012397"
+        }
+      ],
+      "standfirst": "A PLOS Genetics study maps how the insect sex-determination transcription factor Doublesex controls gene expression in Nasonia, adding detail to an ancestral masculinisation role that may be broadly conserved across insect orders.",
+      "summary": "Researchers including Filippo Guerra, Julien Rougeot, and Eveline C. Verhulst have published a study in PLOS Genetics characterising the transcriptional control logic of Doublesex (DSX) in the parasitoid wasp Nasonia vitripennis. DSX is the terminal transcription factor of the insect sex-determination cascade and has been studied extensively in Drosophila melanogaster, but how it regulates gene expression in other insect orders has remained poorly defined.\n\nThe study constructs a transcriptional control model for DSX-dependent sex differentiation in Nasonia, examining how DSX affects male and female transcriptomes in this species. The findings extend and test the hypothesis — emerging from comparative work across insect orders — that DSX's ancestral role was primarily in masculinisation, rather than the symmetrical dual-sex regulation more familiar from Drosophila studies.\n\nFor researchers in insect genetics, evolutionary developmental biology, and sex-determination biology, the work contributes a fuller comparative picture of a key developmental transcription factor. It is relevant to understanding how conserved gene regulatory networks are modified across the insect phylogeny, with broader implications for evolutionary genetics and, in applied contexts, for understanding insect reproductive biology relevant to vector and pest control research.\n\nFor educators and students, the study illustrates how model organism findings from Drosophila do not always generalise across arthropods, underscoring the value of comparative functional genetics.",
+      "tags": [
+        "doublesex",
+        "sex-determination",
+        "nasonia",
+        "insect-genetics",
+        "transcription-factor",
+        "evo-devo",
+        "comparative-genetics",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "PLOS Genetics study maps regulatory pathways controlling natural transformation in Staphylococcus aureus",
+      "is_preprint": false,
+      "run_date": "2026-12-05",
+      "run_iso": "2026-12-05T16:04:10+00:00",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-04T14:00:00+00:00",
+        "novelty": 7
+      },
+      "slug": "staphylococcus-aureus-natural-transformation-competence-regulation",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-04T14:00:00+00:00",
+          "publisher": "PLOS Genetics",
+          "title": "Distinct regulatory pathways and activation kinetics define the temporal window of natural transformation in Staphylococcus aureus",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012396"
+        }
+      ],
+      "standfirst": "Research published in PLOS Genetics identifies distinct regulatory pathways and activation kinetics governing the temporal window of natural transformation in S. aureus, a mechanism central to horizontal gene transfer and antibiotic resistance spread.",
+      "summary": "Pierre Poirette, Shi Yuan Feng, Yolande Hauck, and colleagues have published a study in PLOS Genetics characterising the regulatory architecture of natural transformation (NT) in Staphylococcus aureus. Natural transformation — the uptake of exogenous DNA from the environment — is a major route by which bacteria acquire new genetic material, including antibiotic resistance genes and virulence factors.\n\nThe study identifies distinct regulatory pathways controlling competence, the transient physiological state that enables a bacterium to take up environmental DNA, and characterises the activation kinetics that define the temporal window during which transformation occurs. The authors apply this analysis to S. aureus, a clinically significant pathogen in which competence has only recently been demonstrated in human-relevant conditions.\n\nUnderstanding how competence is regulated and when it is active has direct relevance to the question of how S. aureus acquires resistance determinants in clinical and community settings. For researchers in microbial genetics, the work refines the mechanistic picture of horizontal gene transfer in a priority pathogen. For educators and students, the paper provides a well-characterised example of how bacterial gene regulation governs a phenotype with significant population-level consequences.\n\nThe findings do not constitute clinical guidance on antibiotic resistance management but add to the foundational science underpinning that field.",
+      "tags": [
+        "staphylococcus-aureus",
+        "natural-transformation",
+        "horizontal-gene-transfer",
+        "antibiotic-resistance",
+        "competence",
+        "gene-regulation",
+        "microbial-genetics",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Multi-omics study integrates genome, epigenome, and transcriptome to explore biology of wellbeing",
+      "is_preprint": false,
+      "run_date": "2026-12-05",
+      "run_iso": "2026-12-05T16:04:10+00:00",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-04T14:00:00+00:00",
+        "novelty": 6
+      },
+      "slug": "multi-omics-wellbeing-genomic-epigenomic-transcriptomic",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-04T14:00:00+00:00",
+          "publisher": "PLOS Genetics",
+          "title": "The hidden biology of wellbeing: A multi-omics analysis across genomic, epigenomic, and transcriptomic layers",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383"
+        }
+      ],
+      "standfirst": "A PLOS Genetics study of 2,320 participants integrates data across genomic, epigenomic, and transcriptomic layers to characterise the molecular architecture underlying subjective wellbeing.",
+      "summary": "Natalia Azcona-Granada, Anne J. M. R. Geijsen, Jenny van Dongen, René Pool, and colleagues have published a multi-omics analysis in PLOS Genetics examining the biological basis of wellbeing across 2,320 participants. The study integrates data from three molecular layers — the genome, epigenome, and transcriptome — to characterise shared biological processes underlying a complex psychological trait.\n\nWellbeing is an example of a complex trait that has previously been approached largely via genome-wide association studies of common variants. By extending to epigenomic and transcriptomic layers, the study aims to identify how genetic effects are mediated through regulatory and expression changes, and to highlight biological pathways or processes that may converge across molecular levels.\n\nFor researchers in complex trait genetics, psychiatric genetics, and multi-omics methodology, the study contributes to an expanding literature on integrative analytical approaches. The dataset of 2,320 participants is relatively modest for genomic analyses of complex traits, and the authors' framing around subjective wellbeing as a phenotype carries the inherent challenges of definition and measurement that apply across psychological genetics. These caveats are common to the field rather than specific to this paper.\n\nFor educators and students, the paper serves as a worked example of how multi-omics frameworks are applied to a quantitative trait, illustrating the interpretive challenges of moving from association to mechanism across biological layers.",
+      "tags": [
+        "multi-omics",
+        "wellbeing",
+        "epigenomics",
+        "transcriptomics",
+        "complex-traits",
+        "psychological-genetics",
+        "gwas",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint resolves XX/XY chimerism to full-sibling genome pair in a dog using whole-genome sequencing",
+      "is_preprint": true,
+      "run_date": "2026-12-05",
+      "run_iso": "2026-12-05T16:04:10+00:00",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-04T00:00:00+00:00",
+        "novelty": 8
+      },
+      "slug": "xx-xy-chimerism-dog-whole-genome-bisulfite-sequencing",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-04T00:00:00+00:00",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "XX/XY chimerism of two full-sibling genomes detected by whole-genome and bisulfite sequencing of buccal swabs from a dog",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770919v1?rss=1"
+        }
+      ],
+      "standfirst": "A bioRxiv preprint reports the first genome-resolved characterisation of XX/XY chimerism in a dog, identifying the two constituent genomes as full siblings and demonstrating the approach using whole-genome and bisulfite sequencing of buccal-swab DNA.",
+      "summary": "A preprint posted to bioRxiv describes a case in which whole-genome sequencing (WGS) and bisulfite sequencing of buccal-swab DNA from a neutered male mixed-breed dog with cryptorchidism and asymmetric testicular enlargement revealed XX/XY chimerism. The two distinct genomes — one XX and one XY — were resolved to a full-sibling relationship, a finding the authors describe as the first time the relationship between the constituent genomes in a canine chimera has been characterised at genome resolution.\n\nAt a sequencing depth of approximately 37x, 45.3% of autosomal single-nucleotide variants (SNVs) showed allele fractions away from the expected diploid values, consistent with the presence of two genetically distinct cell populations. Bisulfite sequencing added an epigenomic dimension to the characterisation.\n\nChimerism in dogs — the presence of two genetically distinct cell populations within one individual, typically arising from early embryo fusion — has previously been characterised primarily in animals with disorders of sex development (DSD), using lower-resolution methods such as karyotyping, microsatellite typing, or SNP arrays. The resolution of the two genomes to a full-sibling pair points to a twin-embryo fusion event as the most likely mechanism.\n\nFor researchers in comparative genomics, veterinary genetics, and those interested in chimerism as a naturally occurring model for mosaicism detection methods, the case report and analytical approach are relevant. The work also demonstrates the utility of standard short-read WGS for detecting chimerism without requiring specialist laboratory workflows. This is a preprint and has not yet been peer-reviewed.",
+      "tags": [
+        "chimerism",
+        "sex-chromosomes",
+        "disorders-of-sex-development",
+        "whole-genome-sequencing",
+        "veterinary-genetics",
+        "mosaicism",
+        "comparative-genomics",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-04T15:40:54.376768+00:00",
+  "last_run": "2026-12-05T16:05:53.882382+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012146": "2026-11-23T18:58:20.115777+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012373": "2026-11-20T15:56:17.592598+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012385": "2026-11-25T17:48:27.455191+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012386": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012390": "2026-11-24T18:37:09.649277+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012392": "2026-11-20T15:56:17.592598+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012393": "2026-11-26T17:31:13.881609+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012396": "2026-12-05T16:05:53.882382+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012397": "2026-12-05T16:05:53.882382+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/its-all-a-question-of-timing/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/latest-winner-in-our-research-is-beautiful-competition-9/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.16.767202v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.17.767335v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767647v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.18.767656v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1": "2026-11-29T15:59:40.251069+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.18.767712v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.18.767717v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767725v1?rss=1": "2026-11-26T17:31:13.881609+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.19.766859v1?rss=1": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.19.767351v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.19.767734v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.19.767793v1?rss=1": "2026-11-20T15:56:17.592598+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.19.767928v1?rss=1": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.19.767989v1?rss=1": "2026-11-21T15:05:19.585382+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.20.765463v1?rss=1": "2026-11-23T18:58:20.115777+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.20.768053v1?rss=1": "2026-11-23T18:58:20.115777+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.20.768204v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
@@ -38591,19 +38847,20 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.02.770823v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.02.770834v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.02.770903v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770919v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.02.770962v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770843v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770916v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/": "2026-11-23T18:58:20.115777+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.england.nhs.uk/2026/11/nhs-urges-over-40s-to-know-their-numbers-amid-alarming-rise-in-high-blood-pressure-emergencies/": "2026-11-21T15:05:19.585382+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261118073918.htm": "2026-11-20T15:56:17.592598+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261119194538.htm": "2026-11-22T15:02:38.175145+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261120075549.htm": "2026-11-22T15:02:38.175145+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261120075600.htm": "2026-11-23T18:58:20.115777+00:00",
@@ -38628,40 +38885,13 @@
     "https://www.sciencedaily.com/releases/2026/11/261128193135.htm": "2026-12-04T15:40:54.376768+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130004230.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130004236.htm": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261130075024.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130220504.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130220647.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130230713.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201005903.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040211.htm": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.statnews.com/2026/11/19/biotech-news-lawmakers-want-us-biotech-to-outcompete-china/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/19/biotech-news-lawmakers-want-us-biotech-to-outcompete-china/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/19/maha-pac-midterm-election-spending-fda-questions-after-heidi-overton/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/19/malaria-monoclonal-antibody-l9ls-vaccine-r21-infant-study-mali/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/19/malaria-monoclonal-antibody-l9ls-vaccine-r21-infant-study-mali/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/19/measles-elimination-status-congress-should-prioritize-restoration/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/19/measles-elimination-status-congress-should-prioritize-restoration/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/concussion-exercise-dark-room-leddy-robert-perske-cardiology/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/concussion-exercise-dark-room-leddy-robert-perske-cardiology/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/health-news-researchers-explore-possibility-of-cte-blood-test/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/health-news-researchers-explore-possibility-of-cte-blood-test/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/ian-burkhart-how-brain-implant-trials-can-serve-patients-better/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/ian-burkhart-how-brain-implant-trials-can-serve-patients-better/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/kennedy-food-is-medicine-maha-elevate-pilot/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/maha-institute-tax-filings-rfk-jr-health-agenda-spending/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/new-fda-commissioner-summit-lung-cancer-drug-readout-loud-podcast/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/new-fda-commissioner-summit-lung-cancer-drug-readout-loud-podcast/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/princeton-researcher-eva-yi-xie-ice-detention-rattles-interational-scholars/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/unitedhealth-cms-medicare-advantage-lawsuit-star-rating/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/unitedhealth-cms-medicare-advantage-lawsuit-star-rating/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/20/women-surgeon-shortage-global-cosecsa-lancet-commission-mukagaju-africa-making-of-a-surgeon/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/2026/11/20/women-surgeon-shortage-global-cosecsa-lancet-commission-mukagaju-africa-making-of-a-surgeon/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/21/rfk-jr-maha-measles-outbreak-elimination-status-promote-mmr-vaccine/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/2026/11/21/stat-letters-to-editor-medical-school-pediatric-emergency-care/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261203012316.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/11/23/ada-convention-fallout-will-turmoil-impact-patients-research/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
     "https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
     "https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
@@ -38745,20 +38975,19 @@
     "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
+    "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/19/china-pharma-biotech-clinical-trials-security-risk-patents-drug-development/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/19/china-pharma-biotech-clinical-trials-security-risk-patents-drug-development/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/20/sanofi-eyeing-insmed-ai-speeding-drug-development/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/20/sanofi-eyeing-insmed-ai-speeding-drug-development/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/20/up-and-down-the-ladder-latest-comings-and-goings-jobs-2/": "2026-11-20T15:56:17.592598+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/20/up-and-down-the-ladder-latest-comings-and-goings-jobs-2/?utm_campaign=rss": "2026-11-21T15:05:19.585382+00:00",
+    "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/pharmalot/2026/11/23/fda-rejects-capricor-duchenne-drug-lilly-acquires-loqus23-therapeutics/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
