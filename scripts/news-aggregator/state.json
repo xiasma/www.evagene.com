@@ -38787,9 +38787,97 @@
         "comparative-genomics",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Scientists studying cancer have found that roughly one in five human cancers may share a common flaw — a process in which a protein reshapes how DNA is packaged inside cells, switching genes on or off in ways that help cancer cells grow faster than they should.\n\nIn experiments using animal models, researchers found that removing this protein reversed some of these harmful effects. This kind of laboratory finding is an early step: it helps scientists understand what goes wrong in cancer cells, and may eventually guide the development of new treatments. Many years of further research would be needed before anything like this reaches patients.\n\nThe institution and journal behind this research were not named in the reporting available, so readers interested in more detail should search for the original paper.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Shared chromatin-remodelling mechanism identified in roughly one in five human cancers",
+      "is_preprint": false,
+      "run_date": "2026-12-06",
+      "run_iso": "2026-12-06T16:07:08Z",
+      "scores": {
+        "audience_breadth": 6,
+        "importance": 7,
+        "newest_iso": "2026-12-06T12:31:54Z",
+        "novelty": 8
+      },
+      "slug": "cancer-chromatin-remodelling-shared-weakness-one-in-five",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "press_release",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-06T12:31:54Z",
+          "publisher": "ScienceDaily",
+          "title": "One in five cancers may share the same hidden weakness",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm"
+        }
+      ],
+      "standfirst": "A newly described protein-driven reorganisation of DNA structure appears to accelerate tumour growth across multiple cancer types, with reversal of the effect observed in animal models.",
+      "summary": "Researchers have characterised a previously undescribed mechanism by which mutations found in approximately one in five human cancers alter gene activity. According to findings reported by ScienceDaily, the mutations allow a specific protein to reorganise the three-dimensional architecture of chromatin — the complex of DNA and proteins that packages the genome — in ways that promote cancer cell proliferation.\n\nThe work is notable for its potential breadth: rather than implicating a pathway specific to a single cancer type, the mechanism appears to be shared across a range of tumour types. In animal model experiments, removing the protein responsible for the chromatin reorganisation reversed the accelerated growth phenotype, lending functional support to the proposed mechanism.\n\nThe original research institution, specific protein, and journal of publication are not named in the available feed summary. Readers are encouraged to consult the primary publication — the ScienceDaily item appears to be a press-release rewrite — for full methodological detail, including which cancer types were examined and the nature of the animal models used.\n\nIf confirmed in further studies, this line of research could inform future work on broad-spectrum approaches to targeting epigenetic dysregulation in cancer. As with all preclinical findings, translation to human therapeutic contexts would require extensive additional investigation.",
+      "tags": [
+        "cancer-genomics",
+        "chromatin-remodelling",
+        "epigenetics",
+        "oncology",
+        "cancer-driver-genes",
+        "animal-models"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Synthetic dissection of the Fgf8 regulatory landscape maps sequence and architecture rules across evolution",
+      "is_preprint": true,
+      "run_date": "2026-12-06",
+      "run_iso": "2026-12-06T16:07:08Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-05T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "fgf8-cis-regulatory-landscape-synthetic-dissection-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-05T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint using in vivo dual-fluorescence reporters in mice tests how the composition and arrangement of cis-regulatory elements within a 50 kb enhancer cluster control developmental gene expression.",
+      "summary": "A preprint posted to bioRxiv (Cold Spring Harbor Laboratory, 2026-12-05) reports a systematic synthetic-biology approach to dissecting the regulatory landscape controlling Fgf8, a gene with critical roles in vertebrate embryonic development. The research team generated a series of synthetic versions of a 50 kb enhancer cluster that normally drives Fgf8 expression, varying both the sequence composition and the spatial architecture of the constituent cis-regulatory elements (CREs).\n\nActivity of each synthetic construct was quantified in mice in vivo using a dual-fluorescence reporter system inserted at a defined safe-harbour locus. The authors report that the reconstructed landscape functioned autonomously in this context, permitting clean comparison of different sequence and architectural configurations without confounding from the native genomic environment. The experimental design allows the team to ask, in living animals, which sequence features and which spatial relationships between enhancers are necessary or sufficient for correct CRE output.\n\nThe study also takes an evolutionary angle, examining how regulatory output changes when sequence variation observed across species is introduced. This positions the work within the broader question of how enhancer landscapes evolve while maintaining or reshaping gene expression patterns during development.\n\nAs a preprint, this work has not yet completed peer review. Methodological details, including the specific sequence variants tested and the fluorescence quantification pipeline, should be evaluated in the full manuscript.",
+      "tags": [
+        "cis-regulatory-elements",
+        "enhancers",
+        "fgf8",
+        "developmental-genetics",
+        "synthetic-biology",
+        "evo-devo",
+        "mouse-models",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-05T16:05:53.882382+00:00",
+  "last_run": "2026-12-06T16:07:47.857915+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012146": "2026-11-23T18:58:20.115777+00:00",
@@ -38808,15 +38896,12 @@
     "https://news.cancerresearchuk.org/2026/11/25/latest-winner-in-our-research-is-beautiful-competition-9/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.18.767647v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1": "2026-11-29T15:59:40.251069+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767725v1?rss=1": "2026-11-26T17:31:13.881609+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.19.767734v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.20.765463v1?rss=1": "2026-11-23T18:58:20.115777+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.20.768053v1?rss=1": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.20.768204v1?rss=1": "2026-11-22T15:02:38.175145+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.22.768449v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768445v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
@@ -38853,6 +38938,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.03.770916v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1?rss=1": "2026-12-06T16:07:47.857915+00:00",
     "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/": "2026-11-23T18:58:20.115777+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
@@ -38861,8 +38947,6 @@
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261119194538.htm": "2026-11-22T15:02:38.175145+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261120075549.htm": "2026-11-22T15:02:38.175145+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261120075600.htm": "2026-11-23T18:58:20.115777+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261121221122.htm": "2026-11-23T18:58:20.115777+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261121221128.htm": "2026-11-23T18:58:20.115777+00:00",
@@ -38883,14 +38967,18 @@
     "https://www.sciencedaily.com/releases/2026/11/261128014310.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128193110.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128193135.htm": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261129014732.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130004230.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130004236.htm": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.sciencedaily.com/releases/2026/11/261130075014.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130075024.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130220504.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130220647.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130230713.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201005903.htm": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261201005914.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040211.htm": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261202080902.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261203012316.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/11/23/ada-convention-fallout-will-turmoil-impact-patients-research/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
     "https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
