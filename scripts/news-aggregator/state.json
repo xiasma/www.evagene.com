@@ -38875,12 +38875,97 @@
         "mouse-models",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "A study in mice has found that very low-protein versions of the ketogenic (\"keto\") diet may cause weight loss partly by putting the liver under stress, which then reduces appetite. This effect was stronger in mice with certain genetic backgrounds, suggesting that genes may influence how a person responds to this type of diet.\n\nThe research was done in animals, so it is not yet known whether the same processes occur in people. The findings are at an early stage and do not change any current dietary guidance.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Ketogenic diet weight loss linked to liver stress and genetics in mouse study",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "run_iso": "2026-12-07T20:28:48Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 5,
+        "newest_iso": "2026-12-07T04:49:30Z",
+        "novelty": 6
+      },
+      "slug": "keto-diet-weight-loss-genetics-protein-liver-stress",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "press_release",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-07T04:49:30Z",
+          "publisher": "ScienceDaily",
+          "title": "Keto diets may trigger weight loss for all the wrong reasons",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm"
+        }
+      ],
+      "standfirst": "Researchers find that an extremely low-protein ketogenic diet triggers liver inflammation in genetically susceptible mice, raising questions about the mechanisms behind keto-associated weight loss.",
+      "summary": "A new mouse study reported by ScienceDaily (December 2026) suggests that the weight-loss effects of ketogenic diets may be partly driven by liver stress and appetite suppression rather than the metabolic shifts most commonly cited in popular accounts.\n\nResearchers found that an extremely low-protein ketogenic diet provoked hepatic stress and inflammation specifically in genetically susceptible animals. This stress appeared to suppress appetite, producing weight loss as a secondary consequence. When protein content was modestly increased, the response changed markedly — a finding the authors say underscores how macronutrient composition and genetic background interact to determine dietary outcomes.\n\nThe original source does not name the authoring institution, journal, or lead investigators in the available lede text; readers seeking full methodological detail should consult the primary publication once identified. The study used animal models, and whether comparable mechanisms operate in humans under typical dietary conditions is not established by this work alone.\n\nFor researchers in nutritional genomics and metabolic genetics, the study adds to a growing body of evidence that individual genetic variation modulates dietary response — a topic relevant to educators teaching nutrigenomics and to researchers modelling gene–environment interactions.",
+      "tags": [
+        "nutrigenomics",
+        "ketogenic-diet",
+        "liver-stress",
+        "mouse-models",
+        "gene-environment-interaction",
+        "metabolic-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint reconstructs evolutionary origins and domestication of alfalfa from 1,498 accessions",
+      "is_preprint": true,
+      "run_date": "2026-12-07",
+      "run_iso": "2026-12-07T20:28:48Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-07T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "alfalfa-domestication-medicago-sativa-polyploidy-biorxiv",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-07T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Resolving the evolution of the Medicago sativa complex and the origin of alfalfa domestication",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1"
+        }
+      ],
+      "standfirst": "A bioRxiv preprint using genotyping-by-sequencing data from nearly 1,500 accessions proposes a revised phylogeny for the Medicago sativa complex and identifies at least three independent domestication events.",
+      "summary": "A preprint posted to bioRxiv (Cold Spring Harbor Laboratory, December 2026) presents new population-genomic evidence on the evolutionary history and domestication of alfalfa (Medicago sativa), the world's most widely grown forage legume.\n\nUsing genotyping-by-sequencing data from 1,498 accessions representing multiple subspecies, the authors reconstruct relationships within the M. sativa complex. Their analysis places subspecies caerulea as the deepest-branching lineage and closely related to subsp. sativa. Wild subsp. varia is resolved as a lineage derived from a caerulea-related ancestor, from which subsp. falcata subsequently diverged. The authors report support for at least three independent domestication events within the complex — a finding that, if confirmed, would revise longstanding single-origin models.\n\nPolyploidy and historical gene flow within the complex have made phylogenetic resolution difficult; the authors use the breadth of their accession sampling to disentangle these signals. Full methodological details and statistical support values are available in the preprint.\n\nThis work is relevant to plant geneticists, crop genomicists, and researchers interested in polyploid evolution and the genetics of domestication. It has not yet been peer-reviewed.",
+      "tags": [
+        "alfalfa",
+        "medicago-sativa",
+        "domestication-genetics",
+        "polyploidy",
+        "plant-genomics",
+        "population-genomics",
+        "phylogenomics"
+      ]
     }
   ],
-  "last_run": "2026-12-06T16:07:47.857915+00:00",
+  "last_run": "2026-12-07T20:29:36.371162+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012146": "2026-11-23T18:58:20.115777+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012385": "2026-11-25T17:48:27.455191+00:00",
@@ -38900,8 +38985,6 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767725v1?rss=1": "2026-11-26T17:31:13.881609+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.20.765463v1?rss=1": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.20.768053v1?rss=1": "2026-11-23T18:58:20.115777+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.22.768449v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768445v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
@@ -38938,8 +39021,8 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.03.770916v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1": "2026-12-07T20:29:36.371162+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1?rss=1": "2026-12-06T16:07:47.857915+00:00",
-    "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/": "2026-11-23T18:58:20.115777+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
@@ -38947,13 +39030,7 @@
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261120075600.htm": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261121221122.htm": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261121221128.htm": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261122060334.htm": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261122060343.htm": "2026-11-23T18:58:20.115777+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261123005337.htm": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261123005356.htm": "2026-11-23T18:58:20.115777+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261124055847.htm": "2026-11-26T17:31:13.881609+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261125045304.htm": "2026-11-27T17:12:39.744369+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261125045310.htm": "2026-11-27T17:12:39.744369+00:00",
@@ -38977,20 +39054,12 @@
     "https://www.sciencedaily.com/releases/2026/11/261130230713.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201005903.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201005914.htm": "2026-12-06T16:07:47.857915+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261201200718.htm": "2026-12-07T20:29:36.371162+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040211.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202080902.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261203012316.htm": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/2026/11/23/ada-convention-fallout-will-turmoil-impact-patients-research/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/caronilex-dual-targeting-car-t-overcomes-myeloma-resistance/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
     "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/23/foia-scientific-research-china-legal-loophole/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/genmab-cancer-drugs-oncology-clinical-trials/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/health-news-preventive-services-panel-votes-cast-in-private/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/invivyd-covid-monoclonal-antibody-declaration-trial-vyd2311/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
-    "https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
     "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/": "2026-11-24T18:37:09.649277+00:00",
@@ -39076,7 +39145,16 @@
     "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/23/fda-rejects-capricor-duchenne-drug-lilly-acquires-loqus23-therapeutics/?utm_campaign=rss": "2026-11-23T18:58:20.115777+00:00",
+    "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/": "2026-11-24T18:37:09.649277+00:00",
@@ -39089,7 +39167,8 @@
     "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/": "2026-12-07T20:29:36.371162+00:00"
   },
   "takedowns": []
 }
