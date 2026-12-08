@@ -38961,17 +38961,373 @@
         "population-genomics",
         "phylogenomics"
       ]
+    },
+    {
+      "audiences": [
+        "patients",
+        "genetic-counsellors",
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": "The Ehlers-Danlos Society — a leading organisation for people affected by Ehlers-Danlos syndromes — has formally opposed a proposal that would change how hypermobile EDS (hEDS) is classified. The proposal would move hEDS out of the EDS family of conditions entirely. The Society's chief executive has spoken out against this, saying the organisation disagrees with the change.\n\nhEDS is a heritable connective tissue condition. Unlike most other EDS types, no single gene change has yet been identified to explain it, though it is known to run in families. A change in classification could affect how the condition is recognised and discussed in clinical settings.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "EDS Society formally opposes proposal to reclassify hypermobile Ehlers-Danlos syndrome",
+      "is_preprint": false,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 6,
+        "newest_iso": "2026-12-08T17:15:37Z",
+        "novelty": 5
+      },
+      "slug": "heds-reclassification-eds-society-opposition",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_602191188-1024x576.jpeg",
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-08T17:15:37Z",
+          "publisher": "Stat News",
+          "title": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+          "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/"
+        }
+      ],
+      "standfirst": "The Ehlers-Danlos Society has publicly opposed a nosological proposal that would remove hEDS from the EDS family, escalating a dispute that has drawn strong reactions from patients and clinicians.",
+      "summary": "The Ehlers-Danlos Society has publicly stated its opposition to a proposal that would reclassify hypermobile Ehlers-Danlos syndrome (hEDS), potentially separating it from the broader family of more than a dozen EDS subtypes. The Society's CEO confirmed the organisation's position in comments reported by Stat News on 8 December 2026.\n\nThe proposal, the details of which have not been fully disclosed in public reporting, has caused significant controversy within patient communities and among clinicians who specialise in connective tissue disorders. hEDS is currently distinguished from other EDS subtypes by the absence of an identified causative gene variant, and debate about its nosological status has persisted in the literature for several years.\n\nFor genetic counsellors and clinical geneticists, the reclassification question has implications for how the condition is communicated to families and how inheritance patterns are discussed, given that hEDS is recognised to cluster in families despite the lack of a confirmed single-gene cause. Researchers have noted that re-categorisation could affect eligibility criteria in ongoing studies.\n\nThe story has been covered previously in Genetic Current (5 December 2026). The Stat News item adds the EDS Society's formal organisational position and quotes from the CEO, representing a meaningful development in the dispute rather than a simple repeat.",
+      "tags": [
+        "ehlers-danlos-syndrome",
+        "heds",
+        "connective-tissue",
+        "rare-disease",
+        "nosology",
+        "patient-advocacy",
+        "genetic-counselling"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: compacted mitochondrial DNA molecules show lower mutational burden, suggesting a protected genetic reservoir",
+      "is_preprint": true,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-08T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "mtdna-compaction-tfam-mutation-protection-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-08T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "A reserve pool of compacted mitochondrial DNA is protected against the accumulation of mutations",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771279v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint using the mtSAMOSA technique finds that TFAM-compacted mitochondrial DNA molecules accumulate fewer mutations than accessible molecules, offering experimental support for the genetic reservoir hypothesis.",
+      "summary": "A preprint posted to bioRxiv on 8 December 2026 provides experimental evidence for the hypothesis that compaction of mitochondrial DNA (mtDNA) by the protein TFAM protects molecules from acquiring mutations, effectively creating a genetic reservoir within cells.\n\nResearchers used mitochondrial SAMOSA (mtSAMOSA), a single-molecule sequencing approach capable of simultaneously reading DNA accessibility and sequence, to characterise two previously identified populations of mtDNA molecules: those that are largely accessible and those that are largely inaccessible owing to TFAM-mediated compaction. The study reports that the compacted, inaccessible population carries a lower mutational burden, lending direct support to the reservoir model.\n\nMitochondrial DNA architecture differs from nuclear DNA in that accessibility varies at the per-molecule rather than per-region level. The finding has potential relevance for understanding how cells maintain mitochondrial genome integrity across cell divisions and during ageing, as well as for the basic biology of mitochondrial diseases caused by heteroplasmic mutations. The authors do not yet characterise how the reservoir is replenished or how compaction status changes over the cell cycle.\n\nThis is an unreviewed preprint and has not yet been subject to peer review.",
+      "tags": [
+        "mitochondrial-dna",
+        "tfam",
+        "mtdna-compaction",
+        "heteroplasmy",
+        "mitochondrial-disease",
+        "single-molecule-sequencing",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: SARGENT model integrates ancestral recombination graphs with sparse regression for complex-trait analysis",
+      "is_preprint": true,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 7,
+        "newest_iso": "2026-12-08T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "sargent-arg-complex-traits-populations-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-08T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "SARGENT: ARG-based modeling of complex traits across populations and through evolutionary time",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771437v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint introduces SARGENT, a statistical framework that embeds ancestral recombination graph information into a Bayesian sparse regression model to improve complex-trait analysis across populations.",
+      "summary": "A preprint posted to bioRxiv on 8 December 2026 presents SARGENT (Sparse ARG-based ENcoding of Traits), a new statistical model that extends the use of ancestral recombination graphs (ARGs) in the analysis of complex traits beyond their current role as improved genetic relatedness matrices.\n\nARGs encode the full genealogical history of a set of sequences, capturing both recombination and coalescent events. Recent advances in ARG inference for large human cohorts have made genome-wide ARG reconstruction computationally tractable, prompting interest in leveraging these structures for trait mapping. SARGENT unifies the linear mixed model framework — the workhorse of genome-wide association studies — with Bayesian sparse regression, using the ARG to define the model's genetic encoding. The authors report that this approach enables analysis across populations and through evolutionary time, potentially improving the resolution of causal variant mapping at complex trait loci.\n\nThe method is relevant to researchers working on population genomics, statistical genetics, and the post-GWAS interpretation of polygenic architectures. Its cross-population applicability may be of particular interest given ongoing efforts to improve polygenic score transferability. This is an unreviewed preprint.",
+      "tags": [
+        "ancestral-recombination-graph",
+        "complex-traits",
+        "bayesian-statistics",
+        "statistical-genetics",
+        "gwas",
+        "polygenic-scores",
+        "population-genomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "patients",
+        "genetic-counsellors"
+      ],
+      "for_patients": "Pachyonychia congenita (PC) is a rare inherited skin condition caused by a change — called a missense variant — in one of five keratin genes. Keratins are structural proteins that give skin, nails, and other tissues their strength. The most painful aspect of PC for many people is thickened, tender skin on the soles of the feet and palms of the hands.\n\nResearchers have used a gene-editing tool called CRISPR to create mice that carry the most common disease-causing change in the KRT16 keratin gene. Earlier mouse models removed the gene entirely, which does not fully reflect how the gene change causes problems in people. This new model more closely mimics the human condition and may provide a better way to test potential treatments in the laboratory before they reach clinical trials.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Preprint: CRISPR knock-in of KRT16 R127C variant recreates pachyonychia congenita in mice",
+      "is_preprint": true,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 6,
+        "newest_iso": "2026-12-08T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "krt16-r123c-pachyonychia-congenita-mouse-model-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-08T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "The Krt16 R123C hotspot mutation drives pachyonychia congenita-like palmoplantar keratoderma in mice",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771443v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers used CRISPR-Cas9 to introduce the most common pathogenic KRT16 missense variant into mice, producing a model that more faithfully reflects the human disease than existing null-allele strains.",
+      "summary": "A preprint posted to bioRxiv on 8 December 2026 describes the generation and characterisation of a mouse model for pachyonychia congenita (PC) carrying the Krt16 R123C missense allele, corresponding to the human K16 R127C variant — the most frequently reported pathogenic KRT16 change in the PC registry.\n\nPachyonychia congenita is a rare autosomal dominant skin disorder caused by missense variants in one of five stress-responsive keratin genes: KRT6A, KRT6B, KRT6C, KRT16, and KRT17. Its most disabling feature is painful palmoplantar keratoderma (PPK), thickened skin on the palms and soles. Prior mouse models based on homozygous Krt16 null alleles recapitulate elements of PC-like pathology, but complete loss of K16 protein does not accurately model the dominant-negative or gain-of-function effects of disease-causing missense alleles.\n\nUsing CRISPR-Cas9 to introduce the R123C allele at the endogenous Krt16 locus, the authors report that the resulting mice develop PPK-like changes consistent with the human condition, providing a more representative platform for preclinical testing of candidate therapies. The study illustrates the utility of precise knock-in models over loss-of-function surrogates for dominant keratin disorders. This is an unreviewed preprint.",
+      "tags": [
+        "pachyonychia-congenita",
+        "krt16",
+        "keratin",
+        "crispr",
+        "rare-disease",
+        "mouse-models",
+        "palmoplantar-keratoderma",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "genealogists"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: analysis of 23,540 centromere sequences identifies 60 recurrent architectural clusters across human populations",
+      "is_preprint": true,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-07T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "centromere-clusters-human-populations-pha-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-07T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Characterizing Major Centromere Clusters across Human Populations",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771236v1?rss=1"
+        }
+      ],
+      "standfirst": "Using complete centromere sequences from more than 1,500 haplotype genomes, researchers have developed a framework revealing the population-level diversity and evolutionary relationships of human centromere architectures.",
+      "summary": "A preprint posted to bioRxiv on 7 December 2026 describes a large-scale analysis of human centromere sequence diversity, drawing on 23,540 complete centromere sequences derived from 1,542 haplotype-resolved genomes contributed by the CPC2, HPRC2, and HGSVC3 initiatives.\n\nThe authors introduce Principal HOR Analysis (PHA), a framework based on the classification of higher-order repeat (HOR) units — the tandem-repeat structures that make up human centromeric alpha-satellite DNA. PHA identified 60 distinct centromere clusters across the genome, representing recurrent centromere architectures that differ in sequence composition and structural organisation. The analysis reveals substantial variation both within and between human populations, and begins to characterise the evolutionary relationships between centromere architectures at each chromosome.\n\nThis work extends the growing body of telomere-to-telomere genomics, which has made complete centromere sequences accessible at scale for the first time. Understanding recurrent centromere architectures is relevant to research on chromosome segregation, centromere-associated repeat instability, and the population genetics of structurally complex genomic regions. The study also provides context for interpreting centromere length estimates derived from short-read data, an area of active methods development. This is an unreviewed preprint.\n\nA recent Genetic Current item (28 November 2026) covered the cenlen method for estimating centromere array lengths; this study is complementary, addressing population-level architectural diversity rather than length estimation.",
+      "tags": [
+        "centromere",
+        "higher-order-repeat",
+        "alpha-satellite",
+        "population-genomics",
+        "pangenome",
+        "chromosome-structure",
+        "t2t-reference",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: saturation genome editing of CARD11 maps functional consequences of hundreds of variants across three disease mechanisms",
+      "is_preprint": true,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-07T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "card11-multiplexed-variant-assessment-sge-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-07T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Multiplexed Functional Assessment of CARD11 Variants Reveals Context-Dependent Effects and Informs Clinical Interpretation",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771647v1?rss=1"
+        }
+      ],
+      "standfirst": "A multiplexed functional assessment of CARD11 variants using immune-SGE reveals context-dependent effects across dominant-negative, loss-of-function, and gain-of-function disease mechanisms, with implications for clinical variant interpretation.",
+      "summary": "A preprint posted to bioRxiv on 7 December 2026 reports a large-scale multiplexed functional assessment of variants in CARD11, a gene encoding an immune signalling scaffold protein expressed in B and T lymphocytes. Pathogenic variants in CARD11 are associated with human immunological disease, but are unusual in that they can act through three distinct mechanisms: dominant-negative effects, loss of function, or gain of function — each linked to different clinical presentations.\n\nUsing immune-SGE (saturation genome editing in immune cell contexts), the authors experimentally characterised a large number of CARD11 variants simultaneously, mapping their functional consequences at scale. The study finds that the functional impact of many variants is context-dependent, varying with the disease mechanism being assessed, which presents a challenge for multiplexed assay design and for extrapolating functional readouts to clinical interpretation.\n\nThe work is relevant to variant interpretation research and the development of functional evidence standards for clinical classification of variants of uncertain significance (VUS). CARD11 is an informative test case for genes with multiple disease mechanisms, a category that has been underserved by existing multiplexed assay frameworks. The authors discuss how their data could inform clinical variant interpretation, though the preprint itself does not constitute validated clinical evidence. This is an unreviewed preprint.",
+      "tags": [
+        "card11",
+        "saturation-genome-editing",
+        "variant-interpretation",
+        "vus",
+        "immunodeficiency",
+        "multiplexed-assay",
+        "gain-of-function",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "PLOS Genetics: new B-value calculator extends theory for estimating background selection across genomes",
+      "is_preprint": false,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 6,
+        "newest_iso": "2026-12-07T14:00:00Z",
+        "novelty": 7
+      },
+      "slug": "b-value-calculator-background-selection-plos-genetics",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-07T14:00:00Z",
+          "publisher": "Public Library of Science",
+          "title": "The B-value calculator: Expected diversity with background selection",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370"
+        }
+      ],
+      "standfirst": "Jacob Marsh, Austin Daigle, and Parul Johri publish an integrated analytical method for calculating expected neutral diversity under background selection, providing an improved null model for population genomic inference.",
+      "summary": "A study published in PLOS Genetics on 7 December 2026 by Jacob Marsh, Austin Daigle, and Parul Johri extends and integrates previous theoretical frameworks for estimating B-values — a measure of the expected reduction in neutral genetic diversity caused by background selection (BGS).\n\nBackground selection describes the indirect reduction in genetic diversity at neutral sites caused by purifying selection acting on linked deleterious variants. Accurate B-value estimation is important because it underpins null models used in two major areas of population genomics: demographic inference, which aims to reconstruct population history from patterns of genomic variation, and the detection of selective sweeps, which seeks to identify regions of the genome subject to recent positive selection. Without an accurate BGS null, demographic and sweep signals can be confounded.\n\nThe authors present an analytical B-value calculator that integrates previous theoretical contributions, extending their applicability to a broader range of genomic contexts. The tool is intended to improve the construction of null models when performing population genomic inference. The study is published as a peer-reviewed article in PLOS Genetics and is of primary interest to researchers in population genetics and evolutionary genomics, as well as educators covering molecular evolution.",
+      "tags": [
+        "background-selection",
+        "b-value",
+        "population-genetics",
+        "purifying-selection",
+        "neutral-diversity",
+        "demographic-inference",
+        "selective-sweeps",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "oncologists",
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Opinion: a patient reflects on personalised tumour-infiltrating lymphocyte therapy administered at the NIH a decade ago",
+      "is_preprint": false,
+      "run_date": "2026-12-08",
+      "run_iso": "2026-12-08T19:17:03Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 4,
+        "newest_iso": "2026-12-08T09:30:00Z",
+        "novelty": 4
+      },
+      "slug": "personalised-immunotherapy-patient-4095-opinion",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2268781716-1024x576.jpeg",
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-08T09:30:00Z",
+          "publisher": "Stat News",
+          "title": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn't happen",
+          "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/"
+        }
+      ],
+      "standfirst": "Writing in Stat News, Celine Ryan — known in published literature as Patient 4095 — describes receiving an experimental adoptive cell therapy at the NIH in 2015 and reflects on the conditions that made it possible.",
+      "summary": "An opinion piece published in Stat News on 8 December 2026 is written by Celine Ryan, identified in the article as Patient 4095, who received an experimental personalised cancer immunotherapy — involving the reinfusion of 148 billion of her own tumour-infiltrating lymphocytes — at the National Institutes of Health on 1 July 2015.\n\nThe piece offers a first-person account of participating in an early-phase trial of adoptive cell transfer, a form of personalised immunotherapy in which a patient's own immune cells are expanded outside the body and returned in large numbers to target tumour cells. Ryan reflects on the institutional and logistical factors that nearly prevented her from accessing the trial, and on the decade that has since elapsed.\n\nThe opinion is relevant primarily to oncologists and researchers with an interest in the history and development of personalised cellular immunotherapy, as well as to educators covering the evolution of cancer immunotherapy. It is not a research report or clinical-evidence summary; it is a first-person narrative perspective. No new efficacy or safety data are presented. The piece draws attention to the clinical trial infrastructure at the NIH that supported early translational work in this area.",
+      "tags": [
+        "adoptive-cell-therapy",
+        "tumour-infiltrating-lymphocytes",
+        "personalised-immunotherapy",
+        "cancer-immunotherapy",
+        "nih",
+        "clinical-trials",
+        "opinion"
+      ]
     }
   ],
-  "last_run": "2026-12-07T20:29:36.371162+00:00",
+  "last_run": "2026-12-08T19:19:26.985251+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012385": "2026-11-25T17:48:27.455191+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012386": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389": "2026-11-30T19:57:20.689558+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012390": "2026-11-24T18:37:09.649277+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012393": "2026-11-26T17:31:13.881609+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
@@ -38980,6 +39336,7 @@
     "https://news.cancerresearchuk.org/2026/11/25/its-all-a-question-of-timing/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/11/25/latest-winner-in-our-research-is-beautiful-competition-9/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
+    "https://news.cancerresearchuk.org/2026/12/08/minding-the-gap-why-entrepreneurship-should-be-for-academics-at-every-stage/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1": "2026-11-29T15:59:40.251069+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
@@ -39022,11 +39379,16 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771236v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771279v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1?rss=1": "2026-12-06T16:07:47.857915+00:00",
-    "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/": "2026-11-24T18:37:09.649277+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771437v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771443v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.771647v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
+    "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
     "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
@@ -39056,25 +39418,20 @@
     "https://www.sciencedaily.com/releases/2026/12/261201005914.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201200718.htm": "2026-12-07T20:29:36.371162+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040211.htm": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261202040707.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202080902.htm": "2026-12-06T16:07:47.857915+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261202080923.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261203012316.htm": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/": "2026-11-24T18:37:09.649277+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261203013104.htm": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261207182451.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/genomic-testing-sequenced-once-tested-often/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/genomic-testing-sequenced-once-tested-often/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/2026/11/24/rfk-jr-calendar-hhs-records-rollout/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
@@ -39147,19 +39504,29 @@
     "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/": "2026-12-07T20:29:36.371162+00:00",
+    "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/": "2026-11-24T18:37:09.649277+00:00",
+    "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/": "2026-11-24T18:37:09.649277+00:00",
     "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/": "2026-12-03T08:39:54.796077+00:00",
@@ -39168,7 +39535,8 @@
     "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/": "2026-12-07T20:29:36.371162+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/": "2026-12-08T19:19:26.985251+00:00"
   },
   "takedowns": []
 }
