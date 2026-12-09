@@ -39317,15 +39317,325 @@
         "clinical-trials",
         "opinion"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "oncologists",
+        "educators",
+        "students"
+      ],
+      "for_patients": "When a genetic test finds a change in a gene linked to disease, it is not always clear whether that change is harmful. These uncertain results are called 'variants of uncertain significance' (VUS). Most VUSs are thought to be harmless, but proving this is slow and difficult.\n\nResearchers have developed a computational tool called FROST that analyses nearly 1,400 disease-related genes to find stretches where genetic changes are very well tolerated — regions they call 'coldspots'. Finding that a VUS sits inside a coldspot could help scientists argue more confidently that it is benign, potentially allowing more of these uncertain results to be resolved.\n\nThis work is at an early stage and has not yet been reviewed by independent experts. It is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "FROST framework maps mutationally tolerant regions in 1,336 disease genes to aid VUS reclassification",
+      "is_preprint": true,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 6,
+        "importance": 8,
+        "newest_iso": "2026-12-08T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "frost-framework-vus-reclassification-missense-coldspots",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-08T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Scalable identification of mutationally tolerant regions in 1,336 disease-associated genes",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770935v1?rss=1"
+        }
+      ],
+      "standfirst": "A hidden Markov model integrating evolutionary and functional features identifies benign-enriched 'coldspots' across disease-associated genes, offering a scalable route to reclassify variants of uncertain significance.",
+      "summary": "Approximately 90% of missense variants in ClinVar carry a classification of uncertain significance (VUS), and the majority are predicted to be benign yet lack sufficient evidence for formal reclassification. A preprint posted to bioRxiv by researchers from Cold Spring Harbor Laboratory describes FROST (Find Regions Of Substitution Tolerance), a computational framework that uses a multivariate hidden Markov model to integrate four unsupervised predictive and evolutionary features and identify mutationally tolerant regions — so-called coldspots — across 1,336 disease-associated genes.\n\nIn contrast to mutational hotspots, which are established as evidence of pathogenicity, coldspots are regions enriched for benign variation. The FROST analysis identified 2,729 such regions across the gene set studied. The authors propose that coldspot annotations could be integrated into existing variant-interpretation pipelines to provide systematic benign evidence, potentially accelerating the reclassification of a large fraction of currently unresolved VUSs.\n\nThe work addresses a persistent bottleneck in clinical and research genomics: accumulating sufficient evidence to move VUSs out of uncertain categories at scale. The framework is described as scalable, requiring only sequence-level and evolutionary inputs rather than large functional assay datasets. As a preprint, the findings have not yet undergone peer review.",
+      "tags": [
+        "vus",
+        "variant-interpretation",
+        "missense-variants",
+        "hidden-markov-model",
+        "clinvar",
+        "computational-genomics",
+        "benign-evidence",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "genetic-counsellors"
+      ],
+      "for_patients": null,
+      "headline": "CRISPR-built mouse biorepository covers 27 lines across 12 Ehlers-Danlos syndrome subtypes",
+      "is_preprint": true,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-08T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "eds-mouse-biorepository-crispr-27-lines-12-subtypes",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-08T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "The Ehlers-Danlos Syndrome Mouse Biorepository: Generation, Molecular Modeling, Cryorecovery, and Global Access",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771484v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers have established and cryopreserved 27 mouse lines carrying disease-associated variants spanning 12 genetically defined EDS subtypes, providing an open-access resource to advance mechanistic and therapeutic research.",
+      "summary": "The Ehlers-Danlos syndromes (EDS) are a heterogeneous group of heritable connective tissue disorders. Despite established genetic aetiologies for most subtypes, a lack of accessible experimental models has constrained both mechanistic research and therapeutic development.\n\nA preprint posted to bioRxiv describes the Ehlers-Danlos Syndrome Mouse Biorepository, in which researchers used CRISPR/Cas9-mediated genome editing to generate 27 independent mouse lines. These lines incorporate disease-associated variants representing 12 genetically defined EDS subtypes. All cryopreserved lines were successfully recovered following cryorecovery protocols, and the resource is described as globally accessible.\n\nThe biorepository is intended to lower the barrier to EDS research by providing standardised, variant-specific animal models in place of the ad hoc approaches that have previously been necessary. The preprint includes molecular modelling data characterising the introduced variants. This work has not yet undergone peer review.\n\nThis cluster is contextually linked to recent Genetic Current coverage of the ongoing debate over hypermobile EDS reclassification (published 5 and 8 December 2026); that nomenclature controversy is distinct from the present resource, which focuses on the genetically defined subtypes.",
+      "tags": [
+        "ehlers-danlos-syndrome",
+        "crispr",
+        "mouse-models",
+        "connective-tissue",
+        "rare-disease",
+        "biorepository",
+        "heritable-connective-tissue",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint extends genome-wide association methods to categorical and ordinal traits with sample-relatedness correction",
+      "is_preprint": true,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-09T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "gwas-categorical-traits-glmm-genomic-relationship",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-09T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Genome-wide Association Studies for Categorical Traits",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771649v1?rss=1"
+        }
+      ],
+      "standfirst": "A new statistical framework addresses a gap in GWAS methodology by handling nominal and ordinal categorical phenotypes within a generalised linear mixed model that accounts for genomic relatedness.",
+      "summary": "Genome-wide association studies (GWAS) have largely been developed for continuous or binary traits. Many phenotypes of interest in human, plant, and animal genetics are, however, categorical — including nominal clusters and ordinal scores such as disease severity ratings or developmental grades. Extending generalised linear mixed model (GLMM) association methods to such traits while simultaneously accounting for sample relatedness through a genomic relationship matrix (GRM) is computationally challenging, and existing methods are described by the authors as largely restricted to binary traits or limited ordinal models.\n\nA preprint posted to bioRxiv presents a framework that fills this methodological gap, enabling GWAS for categorical traits at scale. The authors apply the method to datasets in human, plant, and animal contexts, demonstrating that failure to account properly for categorical structure and relatedness can distort association signals.\n\nThe work is relevant to researchers conducting association studies in livestock, crop, and human populations where ordinal or multi-class phenotypes are common — including behavioural and developmental traits that resist binary or continuous framing. As a preprint, the findings have not yet undergone peer review.",
+      "tags": [
+        "gwas",
+        "categorical-traits",
+        "ordinal-phenotypes",
+        "glmm",
+        "genomic-relationship-matrix",
+        "statistical-genetics",
+        "quantitative-genetics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Largest vertebrate longevity screen to date tests 22 neuropeptide genes in African killifish",
+      "is_preprint": true,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-09T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "neuropeptide-longevity-screen-killifish-vertebrate",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-09T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "A functional genetic screen of neuropeptides for vertebrate longevity",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771695v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers used the naturally short-lived African killifish to conduct a systematic functional screen of neuropeptide-encoding genes conserved in humans, seeking peptide regulators of healthy ageing.",
+      "summary": "Identifying genetic and molecular regulators of vertebrate ageing is complicated by the long lifespans and biological complexity of most vertebrate models. A preprint posted to bioRxiv describes what the authors call the largest screen of vertebrate longevity to date, conducted using the African killifish (*Nothobranchius furzeri*) — a vertebrate with a lifespan of only a few months that has emerged as a tractable ageing model.\n\nThe screen focused on 22 neuropeptide-encoding genes conserved in humans, testing whether manipulation of these genes affects lifespan and markers of healthy ageing. Small peptides have attracted interest as candidates for the systemic regulation of ageing because they can act across tissues, but the discovery of longevity-associated neuropeptides in vertebrates has previously been slow.\n\nThe study represents a methodological advance in ageing research, combining the genetic tractability of an invertebrate-scale model with the physiological relevance of vertebrate biology. Details of which specific neuropeptides showed effects are not fully reported in the available lede text. As a preprint, the findings have not undergone peer review and should be interpreted with appropriate caution pending independent assessment.",
+      "tags": [
+        "longevity",
+        "neuropeptides",
+        "killifish",
+        "ageing",
+        "vertebrate-models",
+        "functional-genetics",
+        "peptide-biology",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Single-nucleus RNA sequencing of umbilical vein wall maps gene suppression in gestational diabetes",
+      "is_preprint": true,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-09T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "single-nucleus-rnaseq-umbilical-vein-gestational-diabetes",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-09T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Single-nucleus RNA sequencing of the human umbilical vein wall reveals coordinated suppression of translational programs in gestational diabetes",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771573v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint presents a cell-resolution atlas of the human umbilical vein wall in gestational diabetes, revealing coordinated suppression of translational gene programmes in the fetal vasculature.",
+      "summary": "Gestational diabetes mellitus (GDM) exposes the developing fetal vasculature to chronic hyperglycaemia throughout pregnancy. Despite this, the cellular biology of the human umbilical vein wall — the fetal vessel that carries oxygenated blood from the placenta — had not previously been mapped at single-cell resolution in the context of GDM.\n\nA preprint posted to bioRxiv describes droplet-based single-nucleus RNA sequencing of umbilical cords from three pregnancies complicated by recurrent GDM and three control pregnancies. The analysis used pseudobulk differential expression, gene-set enrichment, cell–cell communication inference, and ligand-activity analysis, with annotation from human genetic databases. The resulting atlas reveals coordinated suppression of translational gene programmes across cell types in the GDM umbilical vein wall.\n\nThe study provides a cell-type-resolved transcriptomic resource for the fetal vascular response to intrauterine hyperglycaemia and may inform future research into the developmental origins of cardiovascular risk. The sample size is small (three GDM and three control donors), which limits statistical power, and the findings should be treated as hypothesis-generating pending replication. As a preprint, the work has not yet undergone peer review.",
+      "tags": [
+        "gestational-diabetes",
+        "single-nucleus-rna-seq",
+        "fetal-vasculature",
+        "umbilical-vein",
+        "transcriptomics",
+        "developmental-genetics",
+        "single-cell-sequencing",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Progeria-associated mutation in BAF protein reduces polyglutamine protein aggregation in neurons",
+      "is_preprint": true,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-08T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "progeria-baf-mutation-polyq-neurodegeneration-resistance",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-08T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "A progeria mutation in BAF protects neurons against polyQ aggregation",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771421v1?rss=1"
+        }
+      ],
+      "standfirst": "A C. elegans study finds that a variant linked to Nestor-Guillermo progeria syndrome confers resistance to the toxic protein aggregates that drive Huntington's disease and Machado-Joseph ataxia.",
+      "summary": "Progerias are rare genetic syndromes causing accelerated ageing from early childhood, yet patients characteristically show no signs of neurodegeneration — a hallmark of normal ageing. This clinical paradox has prompted researchers to investigate whether progeria-associated mutations might reveal neuroprotective mechanisms.\n\nA preprint posted to bioRxiv reports that a mutation in the BAF (barrier-to-autointegration factor) protein, associated with Nestor-Guillermo progeria syndrome, reduces the accumulation of polyglutamine (polyQ) protein aggregates in neurons of *Caenorhabditis elegans* models of Huntington's disease and Machado-Joseph (spinocerebellar ataxia type 3). Animals carrying the BAF variant showed reduced aggregate frequency in neurons and an improvement in associated motor phenotypes compared with controls.\n\nThe findings add to a growing body of work using progeria models to dissect the molecular basis of neuronal resilience to proteotoxic stress. The research is conducted in an invertebrate model and does not translate directly to human biology; it represents an early mechanistic observation rather than a therapeutic finding. As a preprint, the work has not undergone peer review.",
+      "tags": [
+        "progeria",
+        "nestor-guillermo-progeria-syndrome",
+        "baf",
+        "polyglutamine",
+        "huntingtons-disease",
+        "spinocerebellar-ataxia",
+        "neurodegeneration",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "gps",
+        "genetic-counsellors"
+      ],
+      "for_patients": null,
+      "headline": "NIH proposes mandate for agency-funded researchers to post preprints; experts debate trust implications",
+      "is_preprint": false,
+      "run_date": "2026-12-09",
+      "run_iso": "2026-12-09T21:59:53Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 6,
+        "newest_iso": "2026-12-09T09:30:00Z",
+        "novelty": 7
+      },
+      "slug": "nih-preprint-mandate-proposal-trust-science",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2266542645-1024x576.jpg",
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-09T09:30:00Z",
+          "publisher": "Stat News",
+          "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+          "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss"
+        }
+      ],
+      "standfirst": "NIH Director Jay Bhattacharya's push to require preprint posting of federally funded research has drawn concern from some scientists about the potential for unreviewed findings to erode public confidence.",
+      "summary": "NIH Director Jay Bhattacharya has proposed that researchers funded by the National Institutes of Health be required to post their work on preprint servers before or alongside formal journal submission. The proposal, reported by Stat News, is framed by its proponents as a means of accelerating access to publicly funded science.\n\nSome experts quoted in the Stat News report express concern that a mandate — rather than an opt-in culture — could increase the volume of unreviewed findings in circulation at a time when public trust in science is already contested. Critics argue that preprints without adequate public framing risk being amplified without the caveats that peer review is designed to introduce.\n\nThe proposal has direct relevance to the genetics and genomics community, in which preprint culture on servers such as bioRxiv is already well established but voluntary. A formal NIH mandate would represent a structural shift in how federally funded research reaches the public and practitioner audiences. No timeline for implementation was reported, and the proposal had not been finalised at the time of publication.",
+      "tags": [
+        "nih",
+        "preprint-policy",
+        "open-science",
+        "research-policy",
+        "trust-in-science",
+        "federally-funded-research",
+        "publication-norms"
+      ]
     }
   ],
-  "last_run": "2026-12-08T19:19:26.985251+00:00",
+  "last_run": "2026-12-09T22:02:04.624299+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012385": "2026-11-25T17:48:27.455191+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012386": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
@@ -39333,8 +39643,6 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012396": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012397": "2026-12-05T16:05:53.882382+00:00",
-    "https://news.cancerresearchuk.org/2026/11/25/its-all-a-question-of-timing/": "2026-11-25T17:48:27.455191+00:00",
-    "https://news.cancerresearchuk.org/2026/11/25/latest-winner-in-our-research-is-beautiful-competition-9/": "2026-11-25T17:48:27.455191+00:00",
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
     "https://news.cancerresearchuk.org/2026/12/08/minding-the-gap-why-entrepreneurship-should-be-for-academics-at-every-stage/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
@@ -39342,13 +39650,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767725v1?rss=1": "2026-11-26T17:31:13.881609+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.22.768449v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.23.768445v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.23.768548v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.23.768687v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.23.768689v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.23.768758v1?rss=1": "2026-11-25T17:48:27.455191+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769104v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769110v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
@@ -39380,19 +39682,29 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1": "2026-12-07T20:29:36.371162+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771236v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.770935v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771279v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771421v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1?rss=1": "2026-12-06T16:07:47.857915+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771437v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771443v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771459v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771484v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.766387v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.771573v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.05.771647v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.06.771649v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771117v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771386v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771695v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771958v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772358v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.nature.com/articles/s41586-026-11345-2": "2026-11-25T17:48:27.455191+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261123005337.htm": "2026-11-25T17:48:27.455191+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261124055847.htm": "2026-11-26T17:31:13.881609+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261125045304.htm": "2026-11-27T17:12:39.744369+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261125045310.htm": "2026-11-27T17:12:39.744369+00:00",
@@ -39424,22 +39736,10 @@
     "https://www.sciencedaily.com/releases/2026/12/261203012316.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261203013104.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261207182451.htm": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/genomic-testing-sequenced-once-tested-often/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/rfk-jr-calendar-hhs-records-rollout/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261208005144.htm": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261209014531.htm": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss": "2026-11-26T17:31:13.881609+00:00",
-    "https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/2026/11/25/health-news-rfk-jr-weighs-in-on-plan-to-detonate-toxic-material-in-iowa/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/2026/11/25/medicare-physician-fee-schedule-change-worry-some-specialists/?utm_campaign=rss": "2026-11-26T17:31:13.881609+00:00",
-    "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
     "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
     "https://www.statnews.com/2026/11/26/primary-care-appointment-times-doctor-shortage/?utm_campaign=rss": "2026-11-26T17:31:13.881609+00:00",
@@ -39514,20 +39814,34 @@
     "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss": "2026-11-25T17:48:27.455191+00:00",
+    "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/": "2026-12-03T08:39:54.796077+00:00",
@@ -39536,7 +39850,10 @@
     "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/": "2026-12-08T19:19:26.985251+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/": "2026-12-08T19:19:26.985251+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00"
   },
   "takedowns": []
 }
