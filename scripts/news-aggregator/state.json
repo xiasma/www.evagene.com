@@ -39847,15 +39847,324 @@
         "evolutionary-genomics",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Type 2 diabetes (a condition affecting how the body manages blood sugar) and coronary artery disease (narrowing of the heart's arteries) often occur together, and scientists have long suspected they share some of the same genetic roots. A research team has now used a statistical method to study 885 genetic variants linked to these two conditions simultaneously, rather than looking at each disease in isolation. By analysing how these variants relate to 68 different biological measurements — such as cholesterol levels and body weight — they identified ten distinct biological clusters that each contribute differently to diabetes risk, heart disease risk, or both. The study, published in the journal PLOS Genetics, is a step towards understanding why these conditions so frequently occur together and what different biological pathways are involved. The research does not change how either condition is currently managed; it is a scientific tool for understanding disease biology. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "PLOS Genetics study decomposes shared genetic architecture of type 2 diabetes and coronary artery disease",
+      "is_preprint": false,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 7,
+        "newest_iso": "2026-12-11T14:00:00Z",
+        "novelty": 8
+      },
+      "slug": "genetic-partitioning-cardiometabolic-disease-t2d-cad",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-11T14:00:00Z",
+          "publisher": "PLOS Genetics",
+          "title": "Genetic partitioning of cardiometabolic disease",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387"
+        }
+      ],
+      "standfirst": "A Bayesian matrix factorisation approach applied to 885 risk variants identifies ten biological clusters spanning the cardiometabolic continuum from type 2 diabetes to coronary artery disease.",
+      "summary": "Researchers led by Lathan Liou, Paul F. O'Reilly, and colleagues — with affiliations including the Icahn School of Medicine at Mount Sinai — have published a study in *PLOS Genetics* examining the shared and distinct genetic underpinnings of type 2 diabetes (T2D) and coronary artery disease (CAD). Rather than treating these conditions as separate entities, the authors frame them as a continuum of cardiometabolic disease and apply Bayesian non-negative matrix factorisation to 885 T2D- and CAD-associated variants and their associations across 68 cardiometabolic traits.\n\nThe method partitioned the genetic architecture into ten discrete biological clusters, each representing a distinct set of physiological processes — such as lipid metabolism, insulin signalling, and adiposity — that contribute differentially to T2D risk, CAD risk, or both. This approach reveals which biological pathways drive comorbidity versus disease-specific risk, offering a more mechanistically grounded view than conventional univariate genome-wide association studies.\n\nThe authors argue that disaggregating polygenic signals in this way may help researchers identify biologically coherent subtypes within what appear to be single disease entities. The findings are framed as a research and educational resource illustrating how post-GWAS methods can extract biological signal from overlapping polygenic architectures. The study was published on 11 December 2026 in *PLOS Genetics*.",
+      "tags": [
+        "cardiometabolic-disease",
+        "gwas",
+        "type-2-diabetes",
+        "coronary-artery-disease",
+        "bayesian-statistics",
+        "post-gwas",
+        "matrix-factorisation",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Novel SRY missense variant reported in case of 46,XY complete gonadal dysgenesis",
+      "is_preprint": false,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-11T00:00:00Z",
+        "novelty": 6
+      },
+      "slug": "sry-missense-variant-46xy-complete-gonadal-dysgenesis",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-11T00:00:00Z",
+          "publisher": "Springer Nature",
+          "title": "A novel SRY missense variant associated with 46,XY complete gonadal dysgenesis",
+          "url": "https://www.nature.com/articles/s41439-026-00370-2"
+        }
+      ],
+      "standfirst": "A new case report in a Springer Nature journal describes a previously undocumented missense variant in the SRY gene associated with failure of testicular development in a 46,XY individual.",
+      "summary": "A paper published in a Springer Nature journal on 11 December 2026 describes a novel missense variant in the *SRY* gene — which encodes the sex-determining region Y protein — identified in an individual with a 46,XY karyotype and complete gonadal dysgenesis (Swyer syndrome). In this condition, the gonads fail to develop into testes during foetal development, resulting in streak gonads and a female phenotype despite the presence of a Y chromosome.\n\n*SRY* encodes a transcription factor that initiates the cascade leading to testicular differentiation. Missense variants — single amino-acid changes in the resulting protein — in its high-mobility group (HMG) DNA-binding domain are among the best-characterised causes of 46,XY complete gonadal dysgenesis, though variants outside this domain also occur. The newly reported variant extends the catalogue of pathogenic *SRY* changes relevant to molecular diagnosis of disorders of sex development.\n\nFull methodological details, including functional validation, were not available from the lede text accessible via this feed. The paper's primary significance is for researchers and genetic counsellors working on sex-determination genetics and for clinicians investigating disorders of sex development; it adds to the variant evidence base used in molecular diagnostic workups. The source journal is listed as part of the Springer Nature portfolio; the specific journal title was not confirmed from the available metadata.",
+      "tags": [
+        "sry",
+        "46xy-gonadal-dysgenesis",
+        "swyer-syndrome",
+        "sex-determination",
+        "disorders-of-sex-development",
+        "missense-variant",
+        "case-report"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: Drosophila model of renal tubule carcinoma replicates cancer cachexia phenotypes",
+      "is_preprint": true,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-11T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "drosophila-renal-tubule-carcinoma-model-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-11T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Mechanistic characterization of a Drosophila model of renal tubule carcinoma",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772698v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers have established a Drosophila melanogaster model of renal tubule carcinoma that reproduces hallmark cancer cachexia signs, exploiting structural homology between fly Malpighian tubules and mammalian renal tubules.",
+      "summary": "A preprint posted to bioRxiv on 11 December 2026 describes the mechanistic characterisation of a *Drosophila melanogaster* model of renal tubule carcinoma, the most common form of which in humans is renal clear cell carcinoma. The authors exploit the fact that the Malpighian tubules of *Drosophila* — the fly's equivalent of a kidney — share substantial structural and functional homology with mammalian renal tubules, making the organism a tractable and genetically manipulable model organism for studying this cancer type.\n\nThe study reports that the model reproduces hallmark cancer cachexia phenotypes, including ascites and muscle wasting — systemic manifestations that contribute substantially to mortality in human renal carcinoma patients. The authors note that the pathogenesis of renal tubule carcinoma remains incompletely understood, with specific therapeutic targets still to be identified, and argue that the fly model provides a platform for dissecting relevant molecular mechanisms.\n\nFull mechanistic findings were not accessible from the feed lede. As a preprint, this work has not yet undergone peer review, and findings should be interpreted with appropriate caution pending independent validation. The study's primary audience is researchers in cancer genetics, Drosophila biology, and cancer cachexia.",
+      "tags": [
+        "drosophila",
+        "renal-carcinoma",
+        "cancer-cachexia",
+        "malpighian-tubules",
+        "cancer-models",
+        "functional-genetics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: graph-connectivity method improves haplotype block definition for crop breeding programmes",
+      "is_preprint": true,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 5,
+        "newest_iso": "2026-12-11T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "graph-connectivity-haplotype-blocking-crop-populations",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-11T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "A graph-connectivity framework for haplotype blocking in crop populations",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772776v1?rss=1"
+        }
+      ],
+      "standfirst": "A novel linkage-disequilibrium-based graph method for defining haplotype blocks outperforms conventional approaches in capturing multi-locus allelic combinations relevant to crop population genetics and plant breeding.",
+      "summary": "A preprint posted to bioRxiv on 11 December 2026 introduces a graph-connectivity framework for haplotype block (haploblock) definition in crop populations. Haplotype blocks capture combinations of alleles at multiple loci that tend to be inherited together — a property that can reveal joint genetic effects missed when analysing individual single-nucleotide polymorphisms (SNPs) in isolation.\n\nThe authors developed a linkage-disequilibrium (LD)-based graph-connectivity method and benchmarked it against two established approaches: the Gabriel method and contiguous LD-threshold methods. Their analysis suggests that the choice of blocking method materially influences which genomic regions and parental lines are prioritised in breeding decisions — a practical consideration for crop improvement programmes where haploblock structure determines how multi-locus effects are inherited across generations.\n\nThe new graph method is reported to capture multi-locus allelic combinations and their joint effects more effectively than the comparators. The authors note that haploblock definition is a foundational step in genomic selection and quantitative trait locus mapping in polyploid and diverse crop species. As a preprint, the work has not yet been peer-reviewed. The study is primarily relevant to researchers in plant genomics, quantitative genetics, and crop breeding; it will also interest educators teaching population genetics in the context of applied plant sciences.",
+      "tags": [
+        "haplotype-blocks",
+        "linkage-disequilibrium",
+        "crop-genomics",
+        "plant-breeding",
+        "population-genetics",
+        "snp",
+        "graph-methods",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: scAncestry tool reveals donor diversity gaps in human single-cell reference atlases",
+      "is_preprint": true,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-11T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "scancestry-genetic-ancestry-single-cell-atlases",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-11T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1?rss=1"
+        }
+      ],
+      "standfirst": "A new computational method infers genetic ancestry directly from single-cell sequencing data and finds that existing human cell atlases systematically under-represent non-European populations.",
+      "summary": "A preprint posted to bioRxiv on 11 December 2026 introduces scAncestry, a computational tool that infers genetic ancestry and admixture directly from single-cell RNA sequencing data — without requiring matched genotype data from the same individuals. The authors report that scAncestry recovers 18-fold more high-confidence genetic variants than existing approaches and achieves genotype accuracy of 98.7% (R² = 0.99 concordance with standard genotyping).\n\nApplying scAncestry to publicly available single-cell atlas datasets — large reference maps cataloguing cell types across the human body — the researchers found that donor diversity has not been systematically evaluated in these resources. Their analysis identified substantial under-representation of non-European ancestral populations, a finding with direct implications for the generalisability of gene expression references derived from these atlases. Genetic ancestry is a known determinant of variation in gene expression, meaning that atlases skewed towards particular ancestral backgrounds may not accurately represent biological variation across the full spectrum of human diversity.\n\nThe work speaks to longstanding concerns about ancestral diversity in genomic reference datasets and provides a scalable tool for auditing existing and future atlases. As a preprint, the findings await peer review. The study is relevant to researchers in single-cell genomics, population genomics, and those working on equity and diversity in genomic reference resources.",
+      "tags": [
+        "single-cell-sequencing",
+        "genetic-ancestry",
+        "cell-atlas",
+        "population-diversity",
+        "gene-expression",
+        "computational-genomics",
+        "ancestral-diversity",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: first genetic mapping in sexual planarians links TRIP12 ubiquitin ligase to body size via intestinal metabolism",
+      "is_preprint": true,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 6,
+        "newest_iso": "2026-12-11T00:00:00Z",
+        "novelty": 9
+      },
+      "slug": "trip12-body-size-planarian-genetic-mapping",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-11T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Genetic mapping in sexual planarians identifies TRIP12 as a regulator of body size through intestinal metabolism and EGF signaling",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers have constructed the first linkage map and quantitative trait locus analysis in sexual Schmidtea mediterranea planarians, identifying the HECT E3 ubiquitin ligase TRIP12 as a regulator of body size.",
+      "summary": "A preprint posted to bioRxiv on 11 December 2026 reports what the authors describe as the first genetic mapping of any trait in sexual planarians, flatworms that have become a leading model organism for studying tissue regeneration. The team crossed two strains of *Schmidtea mediterranea* differing in maximal body size, generated a three-generation mapping population, and constructed a high-resolution linkage map to perform quantitative trait locus (QTL) mapping for body length.\n\nThe mapping identified *trip12*, encoding a HECT-domain E3 ubiquitin ligase — an enzyme that tags proteins for degradation — as a regulator of body size. The smaller parental strain was found to be heterozygous for natural loss-of-function mutations in *trip12*. The gene is broadly expressed across planarian tissues, with highest expression in the intestine and reproductive system, and the authors demonstrate that it acts through intestinal metabolism and EGF (epidermal growth factor) signalling to control overall body dimensions.\n\nThe study is of interest to researchers in evolutionary genetics, body-size regulation, and ubiquitin biology, and demonstrates that sexual planarians are now amenable to formal genetic analysis — an important technical advance for the regeneration research community. As a preprint, the findings have not yet been peer-reviewed.",
+      "tags": [
+        "planarian",
+        "qtl-mapping",
+        "trip12",
+        "ubiquitin-ligase",
+        "body-size",
+        "egf-signalling",
+        "regeneration",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: large-scale single-cell mapping reveals low-prevalence mitochondrial DNA mutations accumulate co-ordinately across ageing brain cell types",
+      "is_preprint": true,
+      "run_date": "2026-12-12",
+      "run_iso": "2026-12-12T00:07:44Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-11T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "single-cell-mitochondrial-dna-ageing-brain-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-11T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Mapping brain mitochondrial DNA ageing",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1?rss=1"
+        }
+      ],
+      "standfirst": "Analysis of more than 7.1 million cells from mice and naked mole rats finds that over 95% of mitochondrial DNA mutations in ageing brains are present in fewer than 1% of cells — making them invisible to conventional bulk sequencing.",
+      "summary": "A preprint posted to bioRxiv on 11 December 2026 presents what the authors describe as the first large-scale single-cell mapping of mitochondrial DNA (mtDNA) mutation accumulation in ageing brains. The study combines 28,522 newly generated single-cell transcriptomes from seven mice and four naked mole rats with publicly available datasets, reaching a total of more than 7.1 million cells from 343 animals. Sequencing was performed across three modalities, including new Oxford Nanopore Technology long-read data.\n\nThe central finding is that over 95% of mtDNA mutations in ageing brains are present in fewer than 1% of cells — a level of cellular rarity that renders them undetectable by standard bulk sequencing approaches, which average signal across millions of cells. Despite this low prevalence, the mutations accumulate in a co-ordinated manner across different brain cell types, suggesting shared biological mechanisms rather than purely stochastic processes.\n\nThe two species chosen for comparison are notable: mice age rapidly and are susceptible to age-related neurodegeneration, while naked mole rats are exceptionally long-lived and largely resistant to such decline. This contrast provides a natural experiment for evaluating the relationship between mtDNA mutational burden and neurological ageing. The study will be of interest to researchers in mitochondrial genetics, neuroscience, and the biology of ageing. As a preprint, the findings await peer review. This work builds on themes recently covered in Genetic Current (30 November 2026 cluster on plasmalogen biosynthesis and mitochondria; 8 December 2026 cluster on compacted mtDNA).",
+      "tags": [
+        "mitochondrial-dna",
+        "ageing",
+        "single-cell-sequencing",
+        "brain",
+        "naked-mole-rat",
+        "heteroplasmy",
+        "oxford-nanopore",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-10T23:45:35.873553+00:00",
+  "last_run": "2026-12-12T00:09:40.360216+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012386": "2026-11-30T19:57:20.689558+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387": "2026-12-12T00:09:40.360216+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
@@ -39865,17 +40174,15 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012398": "2026-12-10T23:45:35.873553+00:00",
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
     "https://news.cancerresearchuk.org/2026/12/08/minding-the-gap-why-entrepreneurship-should-be-for-academics-at-every-stage/": "2026-12-08T19:19:26.985251+00:00",
+    "https://news.cancerresearchuk.org/2026/12/11/folic-acid-bread-and-cancer-risk/": "2026-12-12T00:09:40.360216+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.17.767435v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767662v1?rss=1": "2026-11-29T15:59:40.251069+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.25.769104v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.25.769110v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769230v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769237v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.25.769255v1?rss=1": "2026-11-27T17:12:39.744369+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769321v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.768981v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.26.769528v1?rss=1": "2026-11-28T15:58:12.365469+00:00",
@@ -39918,17 +40225,21 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.07.771695v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.07.771958v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.07.772039v1?rss=1": "2026-12-10T23:45:35.873553+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.08.772358v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772491v1?rss=1": "2026-12-10T23:45:35.873553+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772698v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772776v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
     "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
     "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/": "2026-11-28T15:58:12.365469+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/": "2026-12-10T23:45:35.873553+00:00",
     "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
+    "https://www.nature.com/articles/s41439-026-00370-2": "2026-12-12T00:09:40.360216+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261125045304.htm": "2026-11-27T17:12:39.744369+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261125045310.htm": "2026-11-27T17:12:39.744369+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261127203625.htm": "2026-11-29T15:59:40.251069+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128005831.htm": "2026-11-29T15:59:40.251069+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128010416.htm": "2026-11-28T15:58:12.365469+00:00",
@@ -39960,17 +40271,12 @@
     "https://www.sciencedaily.com/releases/2026/12/261208005152.htm": "2026-12-10T23:45:35.873553+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261209014531.htm": "2026-12-09T22:02:04.624299+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261209014632.htm": "2026-12-10T23:45:35.873553+00:00",
-    "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/": "2026-11-27T17:12:39.744369+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261209060235.htm": "2026-12-12T00:09:40.360216+00:00",
     "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/2026/11/27/health-ai-conversation-starters-for-holidays-ai-prognosis/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/27/health-ai-conversation-starters-for-holidays-ai-prognosis/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
-    "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/": "2026-11-27T17:12:39.744369+00:00",
     "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss": "2026-11-28T15:58:12.365469+00:00",
     "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
@@ -40074,6 +40380,17 @@
     "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss": "2026-12-10T23:45:35.873553+00:00",
     "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss": "2026-12-10T23:45:35.873553+00:00",
     "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss": "2026-12-10T23:45:35.873553+00:00",
+    "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
     "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
     "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/": "2026-12-03T08:39:54.796077+00:00",
@@ -40086,7 +40403,9 @@
     "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss": "2026-12-10T23:45:35.873553+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss": "2026-12-10T23:45:35.873553+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00"
   },
   "takedowns": []
 }
