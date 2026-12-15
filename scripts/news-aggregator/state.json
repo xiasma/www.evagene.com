@@ -40543,18 +40543,373 @@
         "regenerative-biology",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "In human females, every cell in the body switches off one of its two X chromosomes — a process called X-inactivation. Which X chromosome is switched off can differ from cell to cell and from person to person, and this variation may partly explain why people with the same genetic change can be affected very differently.\n\nResearchers analysed brain tissue from 75 people to study this variation at the level of individual cells. They found that in most people the differences were small, but in people with Rett syndrome or CDKL5 Deficiency Disorder — two conditions caused by changes on the X chromosome that affect brain development — the differences between cells were much larger than expected. The study also found that the two conditions share some similarities at the cellular level, which may help explain why they can look alike in some ways.\n\nThis research is at an early stage (it has not yet been formally reviewed by independent scientists) and does not change clinical guidance. It is a step towards better understanding why X-linked conditions vary so much between individuals.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "X-inactivation mosaicism in human brain reveals cell-autonomous effects of Rett and CDKL5 mutations",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 6,
+        "importance": 8,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 9
+      },
+      "slug": "x-inactivation-mosaicism-rett-cdkl5-snrnaseq",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Human X-inactivation mosaicism reveals the cell-autonomous effects of X-linked mutations",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773066v1?rss=1"
+        }
+      ],
+      "standfirst": "Analysis of single-nucleus RNA sequencing data from 75 brain donors shows that X-inactivation skewing in Rett syndrome and CDKL5 Deficiency Disorder is profound and cell-type specific, illuminating why affected individuals show variable severity.",
+      "summary": "Researchers have published a preprint describing a new computational approach to infer each cell's X-inactivation choice directly from single-nucleus RNA sequencing (snRNA-seq) data, then applied it to neocortical tissue from 75 human brain donors. The study found that X-inactivation proportions varied widely across females and by cell type, with patterns reflecting developmental lineages.\n\nIn most donors, gene-expression differences between cells carrying an active X1 versus an active X2 chromosome were negligible. However, in brain tissue from individuals with Rett syndrome — caused by pathogenic variants in the X-linked gene MECP2 — and CDKL5 Deficiency Disorder (CDD), caused by X-linked CDKL5 variants, the differences were described as profound. The authors report that although CDD and Rett syndrome arise from mutations in distinct genes, the two disorders share overlapping cell-autonomous expression signatures, offering a potential explanation for phenotypic similarities between the conditions.\n\nThe work, posted to bioRxiv and not yet peer-reviewed, provides a framework for studying how X-linked mutations exert cell-intrinsic effects in human tissue at scale. For researchers working on X-linked neurological conditions, the method could be applied to other disorders where X-inactivation skewing influences phenotypic variability and penetrance. Genetic counsellors may note that the findings add granularity to discussions of variable expressivity in X-linked conditions.",
+      "tags": [
+        "x-inactivation",
+        "rett-syndrome",
+        "cdkl5",
+        "mecp2",
+        "single-nucleus-rna-seq",
+        "brain",
+        "x-linked-disorders",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "genetic-counsellors",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Fetal haemoglobin is a form of haemoglobin — the protein in red blood cells that carries oxygen — that is naturally made before birth and switched off in adulthood. In people with sickle cell disease or a related condition called beta-thalassaemia, turning this fetal form back on can reduce or eliminate symptoms.\n\nResearchers have used a technique called base editing — a precise form of gene editing — to test thousands of tiny changes in the genetic switches that control fetal haemoglobin production. The aim was to find out exactly which positions in those switches matter, and which changes turn fetal haemoglobin back on.\n\nThis kind of detailed map is useful for scientists developing gene therapies, because it helps them choose the most effective and precise targets. The research is at a preprint stage and has not yet been independently reviewed.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Dense base-editing screen maps regulatory logic controlling fetal haemoglobin reactivation",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 7,
+        "importance": 9,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "gamma-globin-promoter-base-editing-fetal-haemoglobin",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Multimodal dissection of the γ-globin promoters identifies mechanisms of fetal hemoglobin reactivation",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773162v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint combining adenine and dual base-editing mutagenesis across the HBG1 and HBG2 promoters defines which individual variants drive fetal haemoglobin reactivation, with implications for sickle cell and beta-thalassaemia therapies.",
+      "summary": "Researchers have posted a preprint describing a high-resolution functional dissection of the gamma-globin (HBG1 and HBG2) promoter sequences that govern fetal haemoglobin (HbF) expression. Natural genetic variants associated with hereditary persistence of fetal haemoglobin (HPFH) have long been known to cluster in these promoters, but the mechanistic contribution of individual nucleotide positions has been difficult to resolve.\n\nTo address this, the team deployed dense adenine and dual base-editing mutagenesis in a human erythroid reporter line, alongside two variant-level analytical frameworks they call CRISPR-Millipede and CRISPR-Centipede. By systematically introducing and measuring the effect of single-nucleotide substitutions across the promoter sequences, the study charts which positions are critical for gamma-globin silencing in adult erythroid cells and which variants recapitulate the HbF-elevating effect seen in HPFH carriers.\n\nThe findings have direct relevance for researchers designing therapeutic strategies for sickle cell disease and beta-thalassaemia, both of which can be ameliorated by reactivating HbF in adult red blood cells. Several gene therapies in clinical development — including base-editing approaches reported at the American Society of Hematology meeting this month — target precisely this regulatory logic. The preprint has not yet undergone peer review.",
+      "tags": [
+        "fetal-haemoglobin",
+        "hbg1",
+        "hbg2",
+        "base-editing",
+        "sickle-cell-disease",
+        "beta-thalassaemia",
+        "hpfh",
+        "crispr",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "iPSC-derived heart models reveal distinct mitochondrial pathologies in rare PPA2 deficiency",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "ppa2-deficiency-ipsc-cardiomyocyte-mitochondrial",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Human iPSC-derived cardiomyocytes and cardiac organoids uncover distinct mitochondrial pathologies in PPA2 deficiency",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772899v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint establishes the first isogenic human iPSC models of PPA2 deficiency, a rare cause of sudden cardiac failure in children, and uncovers divergent mitochondrial dysfunction using cardiomyocytes and cardiac organoids.",
+      "summary": "Researchers have posted a preprint reporting the development and characterisation of isogenic human induced pluripotent stem cell (iPSC) models carrying pathogenic variants in PPA2, the gene encoding mitochondrial inorganic pyrophosphatase 2. PPA2 deficiency is a rare, autosomal-recessive mitochondrial disorder in which abnormal pyrophosphate metabolism in the mitochondrial matrix leads to a predominantly cardiac phenotype, frequently causing sudden cardiac failure in children and adolescents.\n\nDespite being ubiquitously expressed, PPA2 deficiency shows tissue-specific consequences, and the cellular basis for the selective cardiac vulnerability has been unclear. By differentiating iPSC lines into cardiomyocytes and three-dimensional cardiac organoids, the team was able to model the disease in human heart-like tissue for the first time. They report that cardiomyocytes and organoids uncover distinct mitochondrial pathologies — suggesting that the two model systems capture different aspects of disease biology and may each be informative for understanding the aetiology and for future therapeutic screening.\n\nFor researchers in mitochondrial disease and rare cardiac genetics, the isogenic iPSC platform offers a tractable human model for a condition previously lacking one. The study is a preprint and has not yet been peer-reviewed. Genetic counsellors supporting families affected by rare mitochondrial cardiomyopathies may find the mechanistic detail useful for explaining the basis of tissue-specific effects.",
+      "tags": [
+        "ppa2-deficiency",
+        "mitochondrial-disease",
+        "ipsc",
+        "cardiomyopathy",
+        "rare-disease",
+        "cardiac-organoids",
+        "mitochondrial-pyrophosphatase",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Transcription-rich genomic neighbourhoods buffer transgenes against HUSH silencing in mouse stem cells",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "hush-complex-transgene-silencing-transcription-rich-loci",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Transcription-rich loci buffer transgenes against HUSH silencing",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773277v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint shows that integrating transgenes into housekeeping gene neighbourhoods in mouse embryonic stem cells substantially reduces silencing by the HUSH complex, with practical implications for stable gene-expression systems.",
+      "summary": "A preprint from researchers working in mouse embryonic stem cells (mESCs) addresses a longstanding problem in mammalian genome engineering: transgenes driven by housekeeping promoters are frequently silenced after integration, even though the same promoters remain active at their native genomic locations. The authors demonstrate that this silencing is mediated in large part by the HUSH complex (Human Silencing Hub), and that the genomic neighbourhood into which a transgene lands plays a decisive role in whether HUSH silencing occurs.\n\nThe study shows that integration into transcription-rich loci — such as the genomic neighbourhoods of constitutively expressed housekeeping genes — provides substantial protection against HUSH-mediated silencing. The degree of protection depends on the transgene's intrinsic susceptibility: constructs that are weak HUSH targets (for example, those containing introns and efficient terminators) are protected almost completely, whereas stronger HUSH targets are only partially buffered. The findings suggest a rational integration-site strategy: targeting transcription-rich loci for transgenes designed to be resistant to HUSH, and reserving strong-target constructs for contexts where silencing is acceptable.\n\nThe work is relevant to researchers designing stable cell lines for functional studies, as well as those developing gene-therapy vectors where durable transgene expression is required. The preprint has not yet undergone peer review.",
+      "tags": [
+        "hush-complex",
+        "transgene-silencing",
+        "genome-engineering",
+        "mouse-stem-cells",
+        "gene-expression",
+        "epigenetics",
+        "gene-therapy",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "SMC5/6 complex co-operates with fork-protection factors to silence transcription in fission yeast",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 6,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "smc56-fork-protection-transcriptional-silencing-fission-yeast",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "SMC5/6 cooperates with fork-protection factors to restrain transcription",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773418v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint using transcriptomics and genetic interaction mapping shows that the SMC5/6 complex works with replication fork-protection factors to maintain transcriptional silencing, revealing a previously uncharacterised functional axis in genome integrity.",
+      "summary": "The SMC5/6 complex belongs to the family of Structural Maintenance of Chromosomes complexes that are essential for genome integrity, but it remains the least well understood of the three SMC complexes found in eukaryotes. A preprint now reports that SMC5/6 plays a specific and previously uncharacterised role in transcriptional silencing in fission yeast (Schizosaccharomyces pombe), and that this function depends on co-operation with replication fork-protection factors including Fml1 and Mus81.\n\nUsing a combination of transcriptomics, genetic interaction mapping, and protein-protein interaction studies, the authors show that loss of SMC5/6 leads to a selective failure of transcriptional silencing at specific genomic regions. The genetic interaction data place SMC5/6 in the same functional pathway as fork-protection machinery, suggesting a mechanistic link between replication fork stability and the maintenance of silenced chromatin states.\n\nThe findings extend understanding of SMC5/6 beyond its established roles in resolving recombination intermediates and protecting stalled replication forks. For researchers studying chromosome biology, genome stability, or the regulation of gene expression in the context of DNA replication stress, the work identifies a new functional axis. The preprint has not yet undergone peer review.",
+      "tags": [
+        "smc56",
+        "genome-integrity",
+        "transcriptional-silencing",
+        "replication-fork",
+        "fission-yeast",
+        "chromosome-biology",
+        "dna-repair",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Genomic screen of 1,005 sequential malaria infections maps immune-escape variants across two Plasmodium species",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "plasmodium-immune-escape-polymorphisms-papuan-cohort",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Genomic signatures of immune escape identify shared antigenic profiles among Plasmodium antigens",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773716v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint sequencing infections in Papua New Guinean children identifies candidate immune-escape polymorphisms across 49 antigens in both P. falciparum and P. vivax, revealing shared structural features that may inform vaccine design.",
+      "summary": "Researchers have posted a preprint reporting a large-scale genomic investigation of antigenic diversity in malaria parasites. The team sequenced 1,005 sequential infections from 284 children in three Papua New Guinean cohorts, aiming to distinguish polymorphisms that enable immune escape from background genetic variation across 34 Plasmodium falciparum and 15 P. vivax antigens.\n\nThe analysis identified 80 candidate immune-escape polymorphisms (IEPs) in P. falciparum and 42 in P. vivax. In both species, these polymorphisms clustered predominantly in blood-stage antigens, particularly in exposed, antibody-relevant regions — consistent with positive selection driven by host immunity. The study also reports shared antigenic profiles between the two species at certain loci, a finding the authors suggest could have implications for cross-species immunity and for the design of broadly protective malaria vaccines.\n\nFor researchers in malaria genomics, population genetics, and vaccine development, the longitudinal sequential-infection design and the scale of the antigen survey represent a methodologically notable approach to identifying functionally relevant diversity. The findings are relevant to ongoing efforts to develop blood-stage malaria vaccines, where antigenic diversity in leading antigen candidates has been a persistent challenge. The preprint has not been peer-reviewed.",
+      "tags": [
+        "plasmodium-falciparum",
+        "plasmodium-vivax",
+        "malaria",
+        "immune-escape",
+        "antigenic-diversity",
+        "vaccine-design",
+        "population-genomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "miR-375 links nutrient status to lifespan via the circadian gene timeless in Drosophila",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "mir375-timeless-dietary-restriction-lifespan-drosophila",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "A miR-375-timeless axis links dietary restriction to lifespan and health span enhancement",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772801v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint identifies miR-375 as a conserved effector of dietary-restriction-dependent lifespan regulation in fruit flies, acting through direct targeting of the circadian gene timeless to modulate healthspan.",
+      "summary": "Researchers have posted a preprint identifying miR-375, a conserved microRNA, as a molecular link between dietary restriction and lifespan in Drosophila melanogaster. Dietary restriction is one of the most robust interventions known to extend healthspan and delay age-related disease across species, but the molecular mediators translating reduced nutrient intake into longevity remain incompletely characterised.\n\nUsing adult-specific overexpression, miRNA sponge inhibition, and loss-of-function mutants, the team showed that miR-375 levels increase with age in flies fed a standard diet, but are suppressed under dietary restriction. The microRNA exerts its pro-ageing effect by targeting the circadian gene timeless, with inhibition of miR-375 recapitulating lifespan benefits associated with dietary restriction. The finding establishes a miR-375–timeless axis as a conserved effector pathway.\n\nFor researchers in ageing biology, the work adds microRNA-mediated regulation of circadian clock components to the mechanistic landscape connecting nutrition and longevity. The connection between circadian gene function and metabolic ageing has been an active area of investigation; this study provides a specific post-transcriptional mechanism. The preprint has not yet undergone peer review.",
+      "tags": [
+        "mir-375",
+        "microrna",
+        "timeless",
+        "dietary-restriction",
+        "lifespan",
+        "drosophila",
+        "circadian-clock",
+        "ageing",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Genomic characterisation of ILRI cowpea genebank maps diversity and population structure across wild and cultivated accessions",
+      "is_preprint": true,
+      "run_date": "2026-12-15",
+      "run_iso": "2026-12-15T03:08:41Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 5,
+        "newest_iso": "2026-12-14T00:00:00Z",
+        "novelty": 6
+      },
+      "slug": "cowpea-germplasm-genetic-diversity-ilri-genebank",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-14T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Insights into the genetic diversity and population structure of cultivated and wild cowpea (Vigna unguiculata) germplasm: Implications for conservation and utilization",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773266v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint profiling approximately 80% of the International Livestock Research Institute's cowpea accessions using SNP markers reveals population structure and diversity patterns with implications for conservation and crop-breeding programmes.",
+      "summary": "Researchers have posted a preprint describing a large-scale genomic characterisation of cowpea (Vigna unguiculata) germplasm held in the International Livestock Research Institute (ILRI) forage genebank. Cowpea is an important multipurpose legume with particular value in arid and semi-arid livestock production systems; understanding the genetic diversity and population structure of conserved germplasm is considered essential for effective conservation and exploitation in breeding programmes.\n\nThe study characterised approximately 80% of the cowpea accessions in the ILRI collection using SNP marker data, applying population-genomic methods to infer genetic diversity levels, population structure, and relationships between cultivated and wild accessions. The analysis identifies distinct population clusters and areas of the diversity landscape that may be under-represented in current breeding efforts.\n\nFor researchers in plant genomics, crop improvement, and genetic resource conservation, the study provides a reference map of diversity across one of the larger publicly held cowpea collections. The findings are relevant to breeders seeking to identify donor material for traits including drought tolerance and forage quality, as well as to conservationists assessing representativeness of genebank holdings. The preprint has not yet been peer-reviewed.",
+      "tags": [
+        "cowpea",
+        "vigna-unguiculata",
+        "plant-genomics",
+        "genetic-diversity",
+        "genebank",
+        "crop-breeding",
+        "population-genomics",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-13T22:33:40.372375+00:00",
+  "last_run": "2026-12-15T03:11:07.377960+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012315": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012386": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387": "2026-12-12T00:09:40.360216+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012389": "2026-11-30T19:57:20.689558+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012391": "2026-11-30T19:57:20.689558+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012395": "2026-12-10T23:45:35.873553+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012396": "2026-12-05T16:05:53.882382+00:00",
@@ -40563,11 +40918,7 @@
     "https://news.cancerresearchuk.org/2026/12/01/the-difference-within-how-organoids-are-revealing-pancreatic-cancer-diversity/": "2026-12-03T08:39:54.796077+00:00",
     "https://news.cancerresearchuk.org/2026/12/08/minding-the-gap-why-entrepreneurship-should-be-for-academics-at-every-stage/": "2026-12-08T19:19:26.985251+00:00",
     "https://news.cancerresearchuk.org/2026/12/11/folic-acid-bread-and-cancer-risk/": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.18.767703v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769237v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.25.769321v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.11.29.769912v1?rss=1": "2026-11-30T19:57:20.689558+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.30.770290v1?rss=1": "2026-12-03T08:39:54.796077+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.01.770487v1?rss=1": "2026-12-03T08:39:54.796077+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.01.770596v1?rss=1": "2026-12-03T08:39:54.796077+00:00",
@@ -40614,9 +40965,16 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772045v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772829v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772840v1?rss=1": "2026-12-12T22:55:43.107259+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772899v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772957v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.773162v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.772801v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773066v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773266v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773277v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1?rss=1": "2026-12-12T22:55:43.107259+00:00",
-    "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773418v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773716v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/": "2026-12-10T23:45:35.873553+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/": "2026-12-12T22:55:43.107259+00:00",
@@ -40624,13 +40982,10 @@
     "https://www.nature.com/articles/s41398-026-04572-8": "2026-12-03T08:39:54.796077+00:00",
     "https://www.nature.com/articles/s41439-026-00370-2": "2026-12-12T00:09:40.360216+00:00",
     "https://www.phgcambridge.org/blog/how-are-heatwaves-threatening-the-digital-infrastructure-of-healthcare/": "2026-12-03T08:39:54.796077+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261128014301.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128014310.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128193110.htm": "2026-12-03T08:39:54.796077+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128193135.htm": "2026-12-04T15:40:54.376768+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261129014732.htm": "2026-12-06T16:07:47.857915+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261130004230.htm": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261130004236.htm": "2026-11-30T19:57:20.689558+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130075014.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130075024.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130220504.htm": "2026-12-03T08:39:54.796077+00:00",
@@ -40653,16 +41008,8 @@
     "https://www.sciencedaily.com/releases/2026/12/261209060235.htm": "2026-12-12T00:09:40.360216+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261209235639.htm": "2026-12-12T22:55:43.107259+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261212075349.htm": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
-    "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261212221851.htm": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261214013840.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/": "2026-12-03T08:39:54.796077+00:00",
@@ -40771,8 +41118,25 @@
     "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/": "2026-12-13T22:33:40.372375+00:00",
     "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/": "2026-12-13T22:33:40.372375+00:00",
     "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/": "2026-12-13T22:33:40.372375+00:00",
+    "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss": "2026-11-30T19:57:20.689558+00:00",
+    "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/bristol-myers-squibb-facing-big-year-cristian-massacesi/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
@@ -40786,7 +41150,8 @@
     "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss": "2026-12-10T23:45:35.873553+00:00",
     "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00"
   },
   "takedowns": []
 }
