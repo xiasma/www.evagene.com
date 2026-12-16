@@ -41143,9 +41143,185 @@
         "crop-genomics",
         "plant-genomics"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "DW-IRF algorithm uncovers hidden symmetry of long-range inverted repeats across primate genomes",
+      "is_preprint": true,
+      "run_date": "2026-12-16",
+      "run_iso": "2026-12-16T17:46:06Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-16T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "long-range-inverted-repeats-primate-genome-symmetry",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-16T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Long-range inverted repeats reveal an underappreciated layer of symmetry across primate genomes",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773954v1?rss=1"
+        }
+      ],
+      "standfirst": "A scalable new algorithm detects inverted repeats spanning millions of bases in primate genomes, revealing a previously underappreciated layer of large-scale genomic architecture.",
+      "summary": "Inverted repeats (IRs) — pairs of DNA sequences in reverse-complementary orientation, separated by a spacer — are well studied when their spacers are short, because such structures can fold into hairpins and cruciforms that contribute to genomic instability. However, IRs with spacers stretching to millions of bases have remained poorly characterised, largely because conventional detection algorithms scale poorly with increasing separation between repeat arms.\n\nA preprint posted to bioRxiv on 16 December 2026 by researchers at Cold Spring Harbor Laboratory describes DW-IRF, a scalable, parallelisable algorithm designed to overcome this computational barrier. Applied to primate genome assemblies, DW-IRF identifies a substantial population of long-range IRs that expose a previously underappreciated layer of large-scale symmetry distributed across primate chromosomes.\n\nThe findings extend understanding of repetitive DNA beyond the well-catalogued short-range categories and raise questions about how these architectural features arose and are maintained. Long-range IRs could plausibly influence chromosome folding, replication timing, and large-scale structural variation, though the authors note that functional implications remain to be investigated.\n\nAs a preprint, this work has not yet been peer-reviewed. The DW-IRF algorithm is described as open and parallelisable, making it a potentially useful addition to computational genomics toolkits for comparative and evolutionary studies.",
+      "tags": [
+        "inverted-repeats",
+        "primate-genomes",
+        "repetitive-dna",
+        "genome-architecture",
+        "computational-genomics",
+        "structural-variation",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint dissects cis and trans regulatory variation underlying sexual dimorphism in Drosophila serrata",
+      "is_preprint": true,
+      "run_date": "2026-12-16",
+      "run_iso": "2026-12-16T17:46:06Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-16T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "cis-trans-gene-expression-sexual-dimorphism-drosophila-serrata",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-16T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Exploring Gene Expression Regulation Through cis and trans Variations in Drosophila serrata Males and Females",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774058v1?rss=1"
+        }
+      ],
+      "standfirst": "Analysis of gene expression in male and female Drosophila serrata finds that trans-acting regulatory variation contributes substantially to sex-specific gene expression differences, complicating a simple cis-dominance model of sexual dimorphism.",
+      "summary": "Males and females of the same species can differ dramatically in morphology, physiology, and behaviour despite sharing a genome. Understanding how regulatory architecture — particularly the relative contributions of local cis-acting changes versus more broadly influential trans-acting factors — produces this dimorphism is a central question in evolutionary genetics.\n\nA preprint posted to bioRxiv on 16 December 2026 reports an analysis of cis and trans regulatory variation in gene expression across male and female Drosophila serrata. The study examines intraspecific regulatory diversity, contrasting the prediction — derived from long-term evolutionary theory — that cis-regulatory changes should dominate due to their lower pleiotropic constraints, with earlier empirical observations suggesting trans-acting variation may be more prevalent at the intraspecific level.\n\nBy dissecting the regulatory architecture of sex-biased gene expression in this Drosophila species, the authors aim to clarify how the genetic basis of sexual dimorphism is organised and how it may evolve. The work contributes to a growing body of research using non-model Drosophila species to test general principles of gene regulation and sex-specific evolution.\n\nThis is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "sexual-dimorphism",
+        "cis-regulation",
+        "trans-regulation",
+        "drosophila",
+        "gene-expression",
+        "evolutionary-genetics",
+        "sex-biased-gene-expression",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint combines logistic factor analysis with Jackstraw resampling to test population structure at individual loci",
+      "is_preprint": true,
+      "run_date": "2026-12-16",
+      "run_iso": "2026-12-16T17:46:06Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 6,
+        "newest_iso": "2026-12-16T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "logistic-factor-analysis-jackstraw-population-structure-loci",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-16T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Statistical tests of arbitrary genetic structure at individual loci",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773890v1?rss=1"
+        }
+      ],
+      "standfirst": "A new statistical method provides calibrated p-values for detecting genetic population structure at single loci without requiring predefined discrete subpopulations, addressing a known gap in population genomics toolkits.",
+      "summary": "Detecting whether a particular genetic locus shows evidence of population structure — that is, whether its allele frequencies differ across population groups in ways that go beyond genome-wide background — is a methodologically challenging task. Existing approaches either require users to specify known, discrete subpopulations in advance, or rely on continuous methods such as principal components regression that can overfit and produce miscalibrated p-values.\n\nA preprint posted to bioRxiv on 16 December 2026 describes a method that combines Logistic Factor Analysis (LFA) with the Jackstraw resampling framework to produce calibrated and high-powered tests for population structure at individual loci, without requiring pre-specified subpopulations. The approach is evaluated using simulations assessing p-value calibration, binary classification performance, and estimation of the proportion of unstructured loci.\n\nThe method is relevant to population genetics studies aiming to identify loci with unusual differentiation across ancestry groups — a step in localising candidate loci under selection or identifying confounding in association studies. The authors report improved calibration relative to existing continuous alternatives.\n\nThis work has not yet been peer-reviewed and should be treated accordingly.",
+      "tags": [
+        "population-structure",
+        "logistic-factor-analysis",
+        "jackstraw",
+        "statistical-genetics",
+        "population-genetics",
+        "gwas",
+        "calibration",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "genealogists"
+      ],
+      "for_patients": null,
+      "headline": "Genome-wide study of 4,586 Gambians maps fine-scale population structure across seven ethnolinguistic groups",
+      "is_preprint": true,
+      "run_date": "2026-12-16",
+      "run_iso": "2026-12-16T17:46:06Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-16T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "gambia-ethnolinguistic-fine-scale-population-structure-selection",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-16T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Haplotype-based analyses reveal fine-scale population structure and candidate signatures of selection among ethnolinguistic groups in The Gambia",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773704v1?rss=1"
+        }
+      ],
+      "standfirst": "Analysis of genotype data from The Gambia's major ethnolinguistic groups reveals fine-scale genetic structure broadly tracking self-identified identity, alongside candidate signatures of natural selection, in one of Africa's most studied infectious-disease research populations.",
+      "summary": "The Gambia has been the site of some of the largest population-based studies of infectious disease in sub-Saharan Africa, yet the fine-scale genetic architecture and adaptive history of its constituent ethnolinguistic groups have remained incompletely described.\n\nA preprint posted to bioRxiv on 16 December 2026 reports genome-wide genotype data from 4,586 individuals drawn from seven ethnolinguistic groups in The Gambia — Fula, Jola, Wollof, Serere, Mandinka, and others — using haplotype-based analytical methods to characterise population structure and identify candidate signatures of natural selection.\n\nDespite extensive shared ancestry across the groups, the analysis reveals fine-scale structure that broadly corresponds to self-identified ethnolinguistic identity. The greatest genetic differentiation is observed between the Fula and Jola groups, while the Wollof and Serere show close co-ancestry. Mandinka individuals show the greatest apparent connectivity to surrounding West African populations.\n\nCandidate loci bearing signatures of positive selection are reported, with particular attention to variants plausibly linked to adaptations relevant to infectious disease — a natural focus given the broader research context in which this population has been studied. The haplotype-based approach used here provides finer resolution than earlier SNP-frequency methods.\n\nThis is a preprint and has not yet been peer-reviewed.",
+      "tags": [
+        "population-genomics",
+        "west-africa",
+        "gambia",
+        "ethnolinguistic-groups",
+        "haplotype-analysis",
+        "natural-selection",
+        "fine-scale-structure",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-16T02:48:44.381842+00:00",
+  "last_run": "2026-12-16T17:47:16.128043+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
@@ -41220,8 +41396,12 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.11.773418v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.12.773461v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.12.773577v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773704v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773716v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773890v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.774023v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.774058v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.773954v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/": "2026-12-10T23:45:35.873553+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/": "2026-12-16T02:48:44.381842+00:00",
@@ -41261,6 +41441,7 @@
     "https://www.sciencedaily.com/releases/2026/12/261213004652.htm": "2026-12-16T02:48:44.381842+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214013840.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214203101.htm": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261214215244.htm": "2026-12-16T17:47:16.128043+00:00",
     "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/": "2026-12-03T08:39:54.796077+00:00",
@@ -41402,6 +41583,14 @@
     "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/": "2026-12-16T17:47:16.128043+00:00",
     "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/": "2026-12-03T08:39:54.796077+00:00",
     "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
@@ -41418,7 +41607,10 @@
     "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
     "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/": "2026-12-16T17:47:16.128043+00:00"
   },
   "takedowns": []
 }
