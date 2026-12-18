@@ -41659,12 +41659,373 @@
         "quantitative-genetics",
         "error-rate-control"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Scientists have published a study in the journal Nature Genetics looking at how well a type of computer programme can help identify rare genetic conditions using facial photographs. The programme, called GestaltMatcher, has been trained to spot patterns in faces that are associated with specific genetic syndromes. The new research examines whether the programme works equally well for people from different parts of the world, which is an important question because many such tools have historically been tested mostly on people of European ancestry. Researchers found that checking how fairly these tools perform across different populations is an important step in making sure rare-disease diagnosis is equitable worldwide. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "AI facial-phenotyping tool assessed across global populations in rare-disease study",
+      "is_preprint": false,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 6,
+        "importance": 7,
+        "newest_iso": "2026-12-18T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "gestaltmatcher-rare-disease-phenotyping-global-populations",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-18T00:00:00Z",
+          "publisher": "Springer Nature",
+          "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
+          "url": "https://www.nature.com/articles/s41588-026-02868-5"
+        }
+      ],
+      "standfirst": "A Nature Genetics analysis of the GestaltMatcher Database evaluates how well next-generation phenotyping performs for rare diseases across diverse ancestral backgrounds.",
+      "summary": "Researchers publishing in Nature Genetics have reported an analysis of next-generation phenotyping (NGP) performance for rare diseases using the GestaltMatcher Database, one of the largest repositories of standardised facial images linked to genetic diagnoses. The study evaluates how well NGP tools — which use deep-learning models trained on facial gestalt patterns — perform across individuals from different global populations, a question of increasing practical importance as genomic medicine expands beyond the European-ancestry cohorts on which many diagnostic algorithms were originally developed.\n\nThe GestaltMatcher Database aggregates facial photographs and clinical data from individuals with rare dysmorphic syndromes worldwide. The analysis examined whether diagnostic accuracy varied systematically by ancestry or geographic origin, findings relevant to researchers developing or validating NGP tools and to genetic counsellors who may encounter these platforms in specialist clinical settings.\n\nThe paper does not report specific performance figures in the feed lede, but the focus on cross-population equity in an AI-assisted rare-disease tool reflects a broader concern in genomic medicine about algorithmic bias. Educators and researchers working on rare-disease genomics and computational phenotyping will find the methodology and equity framing of particular relevance. The article is published in Nature Genetics (Springer Nature, 2026).",
+      "tags": [
+        "gestaltmatcher",
+        "rare-disease",
+        "next-generation-phenotyping",
+        "facial-gestalt",
+        "population-diversity",
+        "deep-learning",
+        "computational-genomics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "MEF2C-related disorder is a rare genetic condition that affects brain development. It is caused by changes (called variants) in a gene called MEF2C, and leads to intellectual disability and difficulties with speech and movement. Scientists have been trying to understand exactly how these genetic changes cause the disorder, because the answer affects how potential future treatments might be designed. This new study, which has not yet been fully reviewed by other scientists (it is a preprint), looked at 34 people with MEF2C variants and found that the gene changes work by simply reducing how much working MEF2C protein is made, rather than by producing a harmful version that blocks normal function. This matters because it suggests that therapies aiming to boost the amount of healthy MEF2C protein could be a viable approach for future research. No treatments have been approved for this condition. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Preprint: MEF2C-related disorder variants show loss of function rather than dominant-negative effect",
+      "is_preprint": true,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 7,
+        "newest_iso": "2026-12-17T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "mef2c-disorder-loss-of-function-not-dominant-negative",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-17T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Missense and Truncating Variants in MEF2C-Related Disorder Show Loss of Function Rather Than Dominant-Negative Interference",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774441v1?rss=1"
+        }
+      ],
+      "standfirst": "A bioRxiv preprint analysing 34 individuals with MEF2C variants finds the disorder is driven by haploinsufficiency, not dominant-negative interference — a distinction with implications for gene-augmentation therapy design.",
+      "summary": "A preprint posted to bioRxiv by researchers investigating MEF2C-related disorder — a severe neurodevelopmental condition characterised by intellectual disability, absent or limited speech, and motor difficulties — reports that both missense and truncating variants in the gene produce loss-of-function effects rather than acting through a dominant-negative mechanism.\n\nThe distinction matters therapeutically. MEF2C-related disorder has no approved disease-modifying treatments, and gene-augmentation strategies that increase expression from the wild-type allele have been proposed. A dominant-negative mechanism, previously suggested for the L35P missense variant, would complicate such approaches because a mutant protein could potentially interfere with any additional wild-type MEF2C produced. The authors analysed standardised language and motor assessments from 34 individuals with MEF2C variants and used modelling of age-equivalent scores to compare functional outcomes across variant classes, finding no evidence supporting dominant-negative interference.\n\nThe findings, if confirmed in peer review, would support the rationale for therapies aimed at boosting MEF2C expression. The preprint has not yet been peer-reviewed. Researchers in neurogenetics, rare-disease drug development, and genetic counsellors working with families affected by MEF2C-related disorder will find the mechanistic analysis and clinical phenotyping data of interest.",
+      "tags": [
+        "mef2c",
+        "neurodevelopmental-disorder",
+        "haploinsufficiency",
+        "dominant-negative",
+        "gene-therapy",
+        "rare-disease",
+        "variant-interpretation",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: CRISPR zebrafish model established for EYS-associated inherited retinal degeneration",
+      "is_preprint": true,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 6,
+        "newest_iso": "2026-12-17T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "eys-retinal-degeneration-zebrafish-crispr-model",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-17T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Modeling EYS-Associated Retinal Degeneration in Zebrafish",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774656v1?rss=1"
+        }
+      ],
+      "standfirst": "Researchers have created a zebrafish knockout model of EYS-associated retinal degeneration, addressing a long-standing gap caused by the gene's large size and the absence of a rodent orthologue.",
+      "summary": "A preprint posted to bioRxiv describes the establishment of a zebrafish (Danio rerio) model for EYS-associated inherited retinal degeneration (IRD), one of the more common causes of autosomal recessive IRD in humans. Mutations in EYS — encoding Eyes Shut homolog, a large extracellular scaffolding protein — are a frequent genetic cause of retinitis pigmentosa, yet progress in understanding the disease mechanism and developing gene therapies has been hindered by two practical obstacles: the gene's unusually large coding sequence and the absence of a usable rodent orthologue.\n\nUsing CRISPR/Cas9-mediated genome editing, the authors generated an eys mutant zebrafish line carrying a frameshift variant (c.3482_3509del) that leads to reduced transcript levels and loss of detectable protein. The preprint reports characterisation of the resulting retinal pathophysiology in the knockout line, with the zebrafish model intended to serve as a platform for future mechanistic study and preclinical evaluation of potential therapies.\n\nThe work has not yet been peer-reviewed. Researchers in retinal genetics, inherited eye disease, and gene-therapy development — as well as genetic counsellors and educators working in the IRD space — will find the model characterisation data of interest.",
+      "tags": [
+        "eys",
+        "inherited-retinal-degeneration",
+        "retinitis-pigmentosa",
+        "zebrafish",
+        "crispr",
+        "gene-therapy",
+        "animal-models",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint: GxE-REML offers computationally efficient framework for modelling gene–environment interactions",
+      "is_preprint": true,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-17T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "gxe-reml-gene-environment-interaction-modelling",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-17T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "GxE-REML: Modelling quantitative gene-environment interactions with multiple moderators in unrelated individuals",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774150v1?rss=1"
+        }
+      ],
+      "standfirst": "A new statistical method combines Haseman-Elston regression with restricted maximum likelihood to estimate how genetic influences on traits vary across environmental contexts using genome-wide SNP data.",
+      "summary": "A preprint on bioRxiv introduces GxE-REML, a computational framework designed to estimate quantitative gene–environment (GxE) interactions using genome-wide SNP data from unrelated individuals. Gene–environment interactions arise when the magnitude of genetic influence on a trait depends on environmental context — for example, when a heritable predisposition to a metabolic trait is amplified or attenuated by diet, socioeconomic status, or other environmental factors.\n\nExisting methods for quantitative GxE estimation are computationally demanding because of nonlinear constraints in the modelling. The authors report that GxE-REML addresses this by combining Haseman-Elston regression with restricted maximum likelihood estimation, enabling analysis with multiple environmental moderators simultaneously and at scale. The framework targets absolute and relative (heritability-based) measures of genetic variance heterogeneity across environments.\n\nThe work is relevant to statistical and quantitative geneticists developing or applying GxE methods, as well as researchers interested in gene–environment interplay in complex traits such as psychiatric conditions, metabolic phenotypes, and developmental outcomes. The preprint has not been peer-reviewed. Educators covering quantitative genetics methodology will also find the framework conceptually instructive.",
+      "tags": [
+        "gene-environment-interaction",
+        "statistical-genetics",
+        "reml",
+        "heritability",
+        "quantitative-genetics",
+        "snp",
+        "complex-traits",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "genealogists"
+      ],
+      "for_patients": null,
+      "headline": "PLOS Genetics: dog cognitive and behavioural traits are broadly polygenic with conserved links to human psychology",
+      "is_preprint": false,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 6,
+        "newest_iso": "2026-12-17T14:00:00Z",
+        "novelty": 7
+      },
+      "slug": "dog-cognition-behaviour-gwas-human-trait-conservation",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-17T14:00:00Z",
+          "publisher": "Public Library of Science",
+          "title": "Genetic architecture of cognitive and behavioral traits in dogs reveals broad polygenicity and conserved links to human psychological traits",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012368"
+        }
+      ],
+      "standfirst": "A genome-wide association study of domestic dogs maps the genetic architecture of cognition and behaviour, finding wide polygenicity and overlapping genetic signals with human psychological traits.",
+      "summary": "Researchers led by Gitanjali E. Gnanadesikan, Evan L. MacLean, and colleagues have published a study in PLOS Genetics examining the genetic architecture underlying cognitive and behavioural variation in domestic dogs. The paper exploits the fact that dogs share complex social and temperament traits with humans and live closely with them, making them a distinctive comparative model for studying the genetics of behaviour.\n\nUsing genome-wide association methods, the team characterised variation across a range of cognitive and behavioural phenotypes, finding broad polygenicity — meaning that many genetic variants each of small effect collectively explain the heritable component of these traits, rather than a small number of large-effect loci. The study also identified conserved genetic signals shared between dogs and humans for analogous psychological traits, contributing to the cross-species understanding of the biology underpinning social cognition and temperament.\n\nThe findings are relevant to researchers in behavioural genetics, comparative genomics, and evolutionary genetics. Educators teaching the genetics of complex traits and students exploring how animal models inform understanding of human phenotypes will find the cross-species framing informative. Genealogists and others with an interest in the inheritance of behavioural characteristics may also find the results of conceptual interest.",
+      "tags": [
+        "dog-genetics",
+        "behavioural-genetics",
+        "gwas",
+        "polygenicity",
+        "comparative-genomics",
+        "cognition",
+        "complex-traits",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "PLOS Genetics study quantifies how tobacco smoke reshapes somatic selection in lung adenocarcinoma",
+      "is_preprint": false,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-17T14:00:00Z",
+        "novelty": 8
+      },
+      "slug": "tobacco-smoke-somatic-selection-lung-adenocarcinoma",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-17T14:00:00Z",
+          "publisher": "Public Library of Science",
+          "title": "Tobacco smoke alters the trajectory of lung adenocarcinoma evolution via effects on somatic selection and epistasis",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012354"
+        }
+      ],
+      "standfirst": "Beyond inducing mutations, tobacco smoke alters the selective pressures acting on driver genes during lung cancer evolution — a distinction with potential implications for modelling therapy efficacy.",
+      "summary": "A study published in PLOS Genetics by Krishna Dasari, Jorge A. Alfaro-Murillo, and Jeffrey P. Townsend at Yale examines how tobacco smoke influences lung adenocarcinoma evolution through two distinct mechanisms: its established mutagenic effects, and a less-studied alteration of the somatic selective pressures that determine which mutations are retained during tumour evolution.\n\nUsing background mutation rates, somatic selection estimates, and selective epistasis modelling across 21 driver genes, the authors compared ever-smoker and never-smoker lung adenocarcinoma cohorts. They report that tobacco smoke modifies both the landscape of somatic mutation and the selective environment in which those mutations arise — meaning that the evolutionary trajectories of tumours differ between smokers and non-smokers beyond what mutagenesis alone would predict. The authors suggest this distinction is relevant for predicting targeted-therapy efficacy as a function of smoking exposure history.\n\nThe work is relevant to cancer genomics researchers, oncologists with a research interest in somatic evolution, and educators teaching cancer biology and evolutionary oncology. It is published in PLOS Genetics.",
+      "tags": [
+        "lung-adenocarcinoma",
+        "somatic-selection",
+        "tobacco-smoke",
+        "cancer-genomics",
+        "driver-genes",
+        "mutational-signatures",
+        "epistasis",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "PLOS Genetics maps mutational sources and somatic selection across 1,205 cholangiocarcinoma tumours",
+      "is_preprint": false,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-17T14:00:00Z",
+        "novelty": 7
+      },
+      "slug": "cholangiocarcinoma-mutational-sources-somatic-selection",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-17T14:00:00Z",
+          "publisher": "Public Library of Science",
+          "title": "From mutagens to mechanisms: Mapping mutational sources and selective pressures in intrahepatic and other cholangiocarcinomas",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349"
+        }
+      ],
+      "standfirst": "A large-scale study models driver gene selection in intrahepatic and other bile-duct cancers, finding high-effect mutations in canonical driver pathways and estimating their relative contributions to tumour development.",
+      "summary": "Jeffrey D. Mandell, Jeffrey P. Townsend, and colleagues publishing in PLOS Genetics report a systematic analysis of mutational sources and somatic selective pressures across 1,205 cholangiocarcinoma tumours, covering intrahepatic, perihilar, and distal biliary-tract subtypes. Cholangiocarcinomas are treatment-resistant cancers of the bile ducts; sequencing studies have previously catalogued recurrent somatic mutations, but quantifying how much each driver mutation contributes to tumour development has remained unclear.\n\nThe authors estimated somatic mutation rates and modelled selection at the levels of individual variants, genes, and pathway-embedded gene sets. They identified high-effect mutations in canonical driver pathways and characterised differences in mutational aetiology across anatomical subtypes. The approach builds on the Townsend laboratory's established framework for decomposing mutation rates from selection, applied here to one of the rarer and more genomically heterogeneous cancers.\n\nThe findings are of interest to cancer genomics researchers studying biliary-tract malignancies and to oncologists with a research focus on cholangiocarcinoma genomics. The work was published in PLOS Genetics.",
+      "tags": [
+        "cholangiocarcinoma",
+        "biliary-tract-cancer",
+        "somatic-selection",
+        "cancer-genomics",
+        "mutational-signatures",
+        "driver-genes",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "PLOS Genetics: horizontal gene transfer gives a Synechocystis lineage a functional nitrogen-fixation cluster",
+      "is_preprint": false,
+      "run_date": "2026-12-18",
+      "run_iso": "2026-12-18T13:36:57Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-17T14:00:00Z",
+        "novelty": 8
+      },
+      "slug": "synechocystis-horizontal-nif-gene-cluster-nitrogen-fixation",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-17T14:00:00Z",
+          "publisher": "Public Library of Science",
+          "title": "Evidence for horizontal acquisition of a nif gene cluster in a unicellular Synechocystis lineage",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012376"
+        }
+      ],
+      "standfirst": "Researchers report that Synechocystis LKSZ1 — a cyanobacterium previously regarded as incapable of nitrogen fixation — has acquired a functional nif gene cluster through horizontal gene transfer.",
+      "summary": "Leonardo Ken Okumura, Yuichi Fujita, Shinji Masuda, and colleagues publishing in PLOS Genetics report the discovery of a functional nitrogen fixation (nif) gene cluster in Synechocystis LKSZ1, a unicellular cyanobacterium whose genus has long been considered strictly non-diazotrophic — that is, incapable of fixing atmospheric nitrogen.\n\nThe authors provide evidence that the nif cluster was acquired by horizontal gene transfer rather than by vertical inheritance, representing an unusual example of nitrogen-fixation capacity arising in an oxygenic phototrophic lineage. Biological nitrogen fixation is both energetically costly and highly sensitive to oxygen, which creates a fundamental tension in organisms that produce oxygen through photosynthesis; the acquisition of a nif cluster by Synechocystis therefore poses mechanistic questions about how the organism manages this incompatibility.\n\nThe finding has implications for understanding the distribution and evolution of nitrogen-fixation capability across cyanobacteria, with relevance to aquatic ecosystem nitrogen cycling. Researchers in microbial genetics, evolutionary genomics, and biogeochemistry will find the phylogenetic and functional evidence of interest. Educators and students covering horizontal gene transfer, nitrogen cycling, or cyanobacterial biology will find the case study instructive.",
+      "tags": [
+        "horizontal-gene-transfer",
+        "nitrogen-fixation",
+        "cyanobacteria",
+        "synechocystis",
+        "microbial-genetics",
+        "evolutionary-genomics",
+        "plos-genetics"
+      ]
     }
   ],
-  "last_run": "2026-12-17T14:00:03.839624+00:00",
+  "last_run": "2026-12-18T13:39:16.318017+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072": "2026-12-04T15:40:54.376768+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113": "2026-12-18T13:39:16.318017+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349": "2026-12-18T13:39:16.318017+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012354": "2026-12-18T13:39:16.318017+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012368": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012376": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387": "2026-12-12T00:09:40.360216+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012394": "2026-12-04T15:40:54.376768+00:00",
@@ -41673,10 +42034,12 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012397": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012398": "2026-12-10T23:45:35.873553+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012399": "2026-12-16T02:48:44.381842+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012401": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012402": "2026-12-17T14:00:03.839624+00:00",
     "https://news.cancerresearchuk.org/2026/12/08/minding-the-gap-why-entrepreneurship-should-be-for-academics-at-every-stage/": "2026-12-08T19:19:26.985251+00:00",
     "https://news.cancerresearchuk.org/2026/12/11/folic-acid-bread-and-cancer-risk/": "2026-12-12T00:09:40.360216+00:00",
     "https://news.cancerresearchuk.org/2026/12/15/collateral-benefit-how-radionuclide-therapy-could-tackle-cancer-heterogeneity/": "2026-12-16T02:48:44.381842+00:00",
+    "https://news.cancerresearchuk.org/2026/12/17/7-reasons-2026-was-a-landmark-year-for-cancer-policy/": "2026-12-18T13:39:16.318017+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769237v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.02.769845v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.02.770301v1?rss=1": "2026-12-04T15:40:54.376768+00:00",
@@ -41741,11 +42104,14 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.15.770991v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.773884v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.773954v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774150v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774256v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774266v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774441v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.767018v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774198v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774488v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774656v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
     "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/": "2026-12-04T15:40:54.376768+00:00",
     "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/": "2026-12-10T23:45:35.873553+00:00",
@@ -41754,6 +42120,7 @@
     "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.nature.com/articles/s41439-026-00370-2": "2026-12-12T00:09:40.360216+00:00",
+    "https://www.nature.com/articles/s41588-026-02868-5": "2026-12-18T13:39:16.318017+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261128193135.htm": "2026-12-04T15:40:54.376768+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261129014732.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130075014.htm": "2026-12-06T16:07:47.857915+00:00",
@@ -41776,6 +42143,7 @@
     "https://www.sciencedaily.com/releases/2026/12/261212075349.htm": "2026-12-13T22:33:40.372375+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261212221851.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261213004652.htm": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261213004709.htm": "2026-12-18T13:39:16.318017+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214013840.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214203101.htm": "2026-12-16T02:48:44.381842+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214215244.htm": "2026-12-16T17:47:16.128043+00:00",
@@ -41916,12 +42284,30 @@
     "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
     "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss": "2026-12-04T15:40:54.376768+00:00",
@@ -41940,6 +42326,8 @@
     "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss": "2026-12-18T13:39:16.318017+00:00",
     "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/": "2026-12-17T14:00:03.839624+00:00"
   },
   "takedowns": []
