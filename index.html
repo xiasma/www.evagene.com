@@ -1555,8 +1555,8 @@ END TESTIMONIALS -->
     <div class="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10 reveal">
             <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-clinical-100 dark:bg-clinical-500/20 text-clinical-600 dark:text-clinical-400 text-sm font-semibold rounded-full mb-4"><span class="w-2 h-2 bg-clinical-500 rounded-full animate-pulse-slow"></span>Alpha Access</div>
-            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Join the Alpha waiting list</h2>
-            <p class="text-lg text-gray-600 dark:text-gray-400 max-w-xl mx-auto">Be among the first to use Evagene. Alpha members receive early access, direct input on the roadmap, and priority support from the development team.</p>
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Join the Evagene alpha</h2>
+            <p class="text-lg text-gray-600 dark:text-gray-400 max-w-xl mx-auto">Sign up and your free Evagene account is created straight away: we email you a link to choose your password, then you sign in at evagene.net. Alpha members get direct input on the roadmap and priority support from the development team.</p>
         </div>
         <div class="bg-white dark:bg-brand-900/60 rounded-2xl shadow-xl border border-gray-100 dark:border-brand-800 p-8 sm:p-10 reveal">
             <!--
@@ -1594,18 +1594,27 @@ END TESTIMONIALS -->
                 <div><label for="wl-country" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">Country <span class="text-gray-400 font-normal">(optional)</span></label><input type="text" id="wl-country" name="country" placeholder="e.g., United Kingdom, Australia..." class="w-full px-4 py-3 rounded-lg border border-gray-200 dark:border-brand-700 bg-white dark:bg-brand-900 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-600 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors text-sm"></div>
                 <div class="flex items-start gap-3">
                     <input type="checkbox" id="wl-consent" name="consent" required class="mt-1 h-4 w-4 rounded border-gray-300 dark:border-brand-700 text-brand-600 focus:ring-brand-500 shrink-0">
-                    <label for="wl-consent" class="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">I agree to the <a href="privacy-policy.html" class="text-brand-600 dark:text-brand-400 hover:underline">Privacy Policy</a> and consent to Evagene storing my information to contact me about the alpha programme. <span class="text-accent-500">*</span></label>
+                    <label for="wl-consent" class="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">I agree to the <a href="privacy-policy.html" class="text-brand-600 dark:text-brand-400 hover:underline">Privacy Policy</a> and consent to Evagene creating an account for me at evagene.net, storing my information and contacting me about the alpha programme. <span class="text-accent-500">*</span></label>
                 </div>
+                <div aria-hidden="true" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;"><label for="wl-hp">Leave this field empty</label><input type="text" id="wl-hp" name="wl_hp" tabindex="-1" autocomplete="off"></div>
                 <button type="submit" id="wl-submit-btn" class="w-full py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-lg transition-all duration-200 text-base cta-glow flex items-center justify-center gap-2">
-                    <span id="wl-submit-text">Join the Waiting List</span>
+                    <span id="wl-submit-text">Create my free account</span>
                     <svg id="wl-spinner" class="w-5 h-5 spinner hidden" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>
                 </button>
                 <p class="text-xs text-center text-gray-400 dark:text-gray-600">We will never share your information. Unsubscribe at any time.</p>
             </form>
             <div id="waitlist-success" class="hidden text-center py-8">
                 <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-clinical-100 dark:bg-clinical-500/20 flex items-center justify-center"><svg class="w-8 h-8 text-clinical-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div>
-                <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">You're on the list!</h3>
-                <p class="text-gray-600 dark:text-gray-400 mb-6">We'll notify you as soon as alpha access opens. In the meantime, share Evagene with colleagues who work with pedigrees.</p>
+                <div id="wl-success-account" class="hidden">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Check your inbox</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Your Evagene account is ready. We've emailed you a link to choose your password; then sign in at evagene.net. If you already have an account, simply sign in.</p>
+                    <p class="mb-6"><a href="https://evagene.net/login" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-lg transition-colors">Go to evagene.net</a></p>
+                </div>
+                <div id="wl-success-list" class="hidden">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Thank you for signing up!</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">We'll email you shortly with your Evagene account details.</p>
+                </div>
+                <p class="text-gray-600 dark:text-gray-400 mb-6">Know colleagues who work with pedigrees? Share Evagene with them.</p>
                 <div class="flex items-center justify-center gap-3"><span class="text-sm text-gray-500 dark:text-gray-400">Share:</span><button onclick="navigator.clipboard.writeText(window.location.href);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy Link',2000)" class="px-4 py-2 text-sm font-medium bg-brand-100 dark:bg-brand-800 text-brand-700 dark:text-brand-300 rounded-lg hover:bg-brand-200 dark:hover:bg-brand-700 transition-colors">Copy Link</button></div>
             </div>
         </div>
@@ -1771,21 +1780,55 @@ END TESTIMONIALS -->
             page_url: window.location.href
         });
 
-        fetch('https://app.engagebay.com/jsapi/rest/add-subscriber', {
+        // 1. Add the contact to the CRM (EngageBay), as before.
+        var crmDone = fetch('https://app.engagebay.com/jsapi/rest/add-subscriber', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' },
             body: params.toString()
         })
-        .then(function(r) {
+        .then(function(r) { if (!r.ok) console.warn('EngageBay response:', r.status); })
+        .catch(function(err) { console.error('EngageBay error:', err); });
+
+        // 2. Create their evagene.net account. Evagene emails them a link to
+        //    choose a password and sends the sign-up record to info@evagene.com.
+        //    One retry on a network or server error.
+        var account = {
+            name: name,
+            email: email,
+            professional_role: roleLabel,
+            excites_about_evagene: usecase,
+            institution: org,
+            country: country,
+            consent: true,
+            website: (document.getElementById('wl-hp') || {}).value || ''
+        };
+        function createAccount(attempt) {
+            function retry() {
+                return new Promise(function(done) { setTimeout(done, 2000); })
+                    .then(function() { return createAccount(attempt + 1); });
+            }
+            return fetch('https://evagene.net/api/auth/website-signup', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(account)
+            })
+            .then(function(r) {
+                if (r.status >= 500 && attempt < 2) return retry();
+                if (!r.ok) console.warn('Evagene sign-up response:', r.status);
+                return r.ok;
+            })
+            .catch(function(err) {
+                if (attempt < 2) return retry();
+                console.error('Evagene sign-up error:', err);
+                return false;
+            });
+        }
+
+        // Show success once both are done; don't punish the user for a hiccup.
+        Promise.all([crmDone, createAccount(1)]).then(function(results) {
+            document.getElementById(results[1] ? 'wl-success-account' : 'wl-success-list').classList.remove('hidden');
             form.classList.add('hidden');
             successDiv.classList.remove('hidden');
-            if (!r.ok) console.warn('EngageBay response:', r.status);
-        })
-        .catch(function(err) {
-            // Show success anyway — don't punish user for API hiccup
-            form.classList.add('hidden');
-            successDiv.classList.remove('hidden');
-            console.error('EngageBay error:', err);
         });
     });
 
