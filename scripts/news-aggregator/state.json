@@ -42149,9 +42149,141 @@
         "ancestry",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Daisy-chain gene drive invades cage populations of urban malaria vector Anopheles stephensi",
+      "is_preprint": true,
+      "run_date": "2026-12-20",
+      "run_iso": "2026-12-20T13:00:52Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-20T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "daisy-chain-gene-drive-anopheles-stephensi-cage",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-20T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "A daisy-chain gene drive successfully invades cage populations of the urban malaria vector Anopheles stephensi",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774504v1?rss=1"
+        }
+      ],
+      "standfirst": "A self-exhausting gene drive variant successfully spread through caged populations of Anopheles stephensi, the mosquito species now threatening malaria control across urban Africa, according to a new preprint.",
+      "summary": "Researchers have posted a preprint to bioRxiv reporting that a daisy-chain gene drive (DCD) successfully invaded cage populations of Anopheles stephensi, the principal urban malaria vector that has expanded aggressively across sub-Saharan Africa in recent years. The finding is notable because A. stephensi's African invasion has raised urgent concerns about the resilience of existing malaria-control programmes, which were largely designed around rural Anopheles gambiae.\n\nDaisy-chain drives are a spatially self-limiting variant of classic autonomous homing gene drives. In a DCD architecture, drive components are split across multiple genomic loci arranged in a hierarchical dependency chain: each tier provides the CRISPR machinery needed by the tier below, but the topmost element has no driving force and is therefore lost from the population over successive generations. This tuneable persistence distinguishes DCDs from fully autonomous drives, which spread indefinitely once released and have attracted considerable regulatory and environmental concern.\n\nThe preprint authors report that their DCD construct achieved the population invasion predicted by modelling, demonstrating proof-of-concept under controlled cage conditions. They note that the drive's self-exhausting nature is designed to confine spread geographically and temporally, an important property for field assessments and for engaging with regulatory frameworks that remain cautious about open releases of autonomous gene-drive organisms.\n\nThe work is a preprint posted to bioRxiv and has not yet been peer-reviewed. Results from cage trials do not directly predict field performance, and any progression towards open-environment release would require extensive regulatory, ecological, and community-engagement processes.",
+      "tags": [
+        "gene-drive",
+        "daisy-chain-drive",
+        "anopheles-stephensi",
+        "malaria",
+        "crispr",
+        "vector-control",
+        "population-genomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint tests landscape genomics methods on 25 local chicken breeds to identify adaptive loci",
+      "is_preprint": true,
+      "run_date": "2026-12-20",
+      "run_iso": "2026-12-20T13:00:52Z",
+      "scores": {
+        "audience_breadth": 2,
+        "importance": 5,
+        "newest_iso": "2026-12-20T00:00:00Z",
+        "novelty": 6
+      },
+      "slug": "landscape-genomics-local-chicken-breeds-adaptive-loci",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-20T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Landscape genomics applied to local breeds: disentangling population structure and environmental effects in the search for adaptive loci.",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.772809v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint using 455 individuals from 25 local chicken breeds demonstrates how population-structure controls affect the detection of environment-associated genomic loci, offering methodological guidance for conservation and breed-improvement research.",
+      "summary": "A preprint posted to bioRxiv applies landscape genomics approaches to a dataset of 455 individuals drawn from 25 local chicken breeds, genotyped across 45,212 single-nucleotide polymorphisms (SNPs). The study addresses a recognised methodological difficulty: local breeds typically show strong population structure and restricted geographic distributions, both of which can generate spurious genotype–environment associations and obscure genuine adaptive signals.\n\nThe authors compare three representations of population structure — principal component analysis (PCA), ancestry coefficients, and latent factor methods — to assess how the choice of correction approach influences the identification of candidate loci associated with environmental variables. The work is part of a broader effort to make landscape genomics, a discipline that seeks to link genomic variation to ecological gradients, more reliable when applied to domesticated or locally adapted populations rather than the wild, panmictic species for which many methods were originally developed.\n\nFindings from the comparison are intended to guide researchers working with livestock diversity datasets, where population structure is almost always confounded with geography. The study also has implications for conservation genomics programmes that use genotype–environment associations to identify populations with locally adapted alleles worth preserving.\n\nThis is a preprint and has not yet been peer-reviewed. The conclusions regarding specific candidate loci and the preferred population-structure method should be treated as preliminary pending independent replication and formal review.",
+      "tags": [
+        "landscape-genomics",
+        "local-breeds",
+        "chicken",
+        "population-structure",
+        "genotype-environment-association",
+        "adaptive-loci",
+        "snp",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint quantifies how gene–environment interactions limit polygenic score transferability across populations",
+      "is_preprint": true,
+      "run_date": "2026-12-20",
+      "run_iso": "2026-12-20T13:00:52Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-19T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "gene-environment-interactions-polygenic-score-generalisability",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-19T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Quantifying the impact of gene-environment interactions on the generalizability of polygenic scores",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774997v1?rss=1"
+        }
+      ],
+      "standfirst": "A new statistical framework shows that unmodelled gene–environment interactions systematically distort GWAS summary statistics and reduce polygenic score accuracy when scores are applied outside the discovery population.",
+      "summary": "A preprint posted to bioRxiv presents a generative statistical model designed to quantify the contribution of gene–environment (GxE) interactions to the well-documented problem of polygenic score (PGS) transferability across populations. While previous work has emphasised differences in allele frequencies and linkage disequilibrium (LD) patterns as the primary drivers of reduced PGS accuracy in non-discovery populations, the authors argue that GxE interactions represent an additional, undercharacterised source of bias that has lacked a formal quantitative treatment.\n\nThe model considers two populations that differ in their environmental exposures. By analysing how unmodelled GxE interactions propagate through genome-wide association study (GWAS) summary statistics, the authors derive expectations for the magnitude and direction of PGS bias introduced when a score trained in one population is applied to another with a different environmental context. The framework generates testable predictions that can, in principle, be compared against empirical PGS performance data.\n\nThis work is relevant to the ongoing scientific debate about equitable deployment of polygenic scores in research settings, particularly as scores are increasingly applied across ancestry groups and geographic regions where environmental exposures — diet, air quality, healthcare access, socioeconomic context — may differ substantially from those prevalent in the discovery cohort. The preprint adds a formal theoretical layer to the existing literature on PGS portability.\n\nThe study is a preprint and has not undergone peer review. The model's empirical predictions await validation in large multi-ancestry cohorts. Polygenic scores remain research tools; their application in any clinical or population-screening context is governed by separately published guidance from relevant bodies.",
+      "tags": [
+        "polygenic-scores",
+        "gene-environment-interaction",
+        "gwas",
+        "pgs-transferability",
+        "statistical-genetics",
+        "population-genomics",
+        "linkage-disequilibrium",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-19T12:56:51.679217+00:00",
+  "last_run": "2026-12-20T13:01:42.971057+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349": "2026-12-18T13:39:16.318017+00:00",
@@ -42159,11 +42291,8 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012368": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012376": "2026-12-18T13:39:16.318017+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012383": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387": "2026-12-12T00:09:40.360216+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012395": "2026-12-10T23:45:35.873553+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012396": "2026-12-05T16:05:53.882382+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012397": "2026-12-05T16:05:53.882382+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012398": "2026-12-10T23:45:35.873553+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012399": "2026-12-16T02:48:44.381842+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012401": "2026-12-18T13:39:16.318017+00:00",
@@ -42172,9 +42301,6 @@
     "https://news.cancerresearchuk.org/2026/12/11/folic-acid-bread-and-cancer-risk/": "2026-12-12T00:09:40.360216+00:00",
     "https://news.cancerresearchuk.org/2026/12/15/collateral-benefit-how-radionuclide-therapy-could-tackle-cancer-heterogeneity/": "2026-12-16T02:48:44.381842+00:00",
     "https://news.cancerresearchuk.org/2026/12/17/7-reasons-2026-was-a-landmark-year-for-cancer-policy/": "2026-12-18T13:39:16.318017+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.02.770919v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.03.770843v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.03.770916v1?rss=1": "2026-12-05T16:05:53.882382+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1": "2026-12-07T20:29:36.371162+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771236v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.770935v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
@@ -42219,6 +42345,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.11.773418v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.12.773461v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.12.773577v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.772809v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773625v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773704v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773716v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
@@ -42236,8 +42363,10 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.16.767018v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774198v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774488v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774504v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774656v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774997v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/": "2026-12-19T12:56:51.679217+00:00",
     "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/": "2026-12-10T23:45:35.873553+00:00",
@@ -42249,13 +42378,11 @@
     "https://www.nature.com/articles/s41588-026-02868-5": "2026-12-18T13:39:16.318017+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261129014732.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/11/261130075014.htm": "2026-12-06T16:07:47.857915+00:00",
-    "https://www.sciencedaily.com/releases/2026/11/261130075024.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201005914.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261201200718.htm": "2026-12-07T20:29:36.371162+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040707.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202080902.htm": "2026-12-06T16:07:47.857915+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202080923.htm": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261203012316.htm": "2026-12-05T16:05:53.882382+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261203013104.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261207182451.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261208005144.htm": "2026-12-09T22:02:04.624299+00:00",
@@ -42274,11 +42401,6 @@
     "https://www.sciencedaily.com/releases/2026/12/261214215244.htm": "2026-12-16T17:47:16.128043+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261217005629.htm": "2026-12-17T14:00:03.839624+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261217005639.htm": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
-    "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss": "2026-12-05T16:05:53.882382+00:00",
     "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/": "2026-12-08T19:19:26.985251+00:00",
