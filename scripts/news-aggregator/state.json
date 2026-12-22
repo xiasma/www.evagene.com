@@ -42461,13 +42461,201 @@
         "crop-breeding",
         "snp"
       ]
+    },
+    {
+      "audiences": [
+        "oncologists",
+        "researchers",
+        "patients"
+      ],
+      "for_patients": "The US medicines regulator, the FDA, has approved a new cancer treatment called Zenddmya (also known as anito-cel) made by Gilead Sciences. It is a type of treatment called CAR-T cell therapy, which is used for a blood cancer called multiple myeloma. In CAR-T therapy, doctors take some of a patient's own immune cells, change them in a laboratory so they can find and attack cancer cells, and then give them back to the patient.\n\nThis approval means the treatment can now be prescribed in the United States for people whose multiple myeloma has come back or stopped responding to other treatments. It joins a small number of similar therapies already available for this cancer.\n\nResearchers and doctors will study how it compares with existing options. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "FDA approves Gilead's CAR-T therapy Zenddmya for multiple myeloma",
+      "is_preprint": false,
+      "run_date": "2026-12-22",
+      "run_iso": "2026-12-22T14:46:34Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 7,
+        "newest_iso": "2026-12-22T14:06:02Z",
+        "novelty": 8
+      },
+      "slug": "gilead-anito-cel-zenddmya-fda-approval-multiple-myeloma",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-1211427624-1024x576.jpg",
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-22T12:20:56Z",
+          "publisher": "Stat News",
+          "title": "STAT+: FDA approves Gilead's multiple myeloma cell therapy Zenddmya",
+          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/"
+        },
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
+          "is_preprint": false,
+          "is_primary": false,
+          "published_iso": "2026-12-22T14:06:02Z",
+          "publisher": "Stat News",
+          "title": "STAT+: Pharmalittle: We're reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/"
+        }
+      ],
+      "standfirst": "Anito-cel (Zenddmya) becomes the latest BCMA-targeting cell therapy to reach US patients, intensifying competition in the relapsed or refractory multiple myeloma treatment landscape.",
+      "summary": "The US Food and Drug Administration has approved Gilead Sciences' CAR-T cell therapy anito-cel, marketed as Zenddmya, for the treatment of relapsed or refractory multiple myeloma. The approval, reported by STAT News on 22 December 2026, positions Zenddmya in direct competition with existing BCMA-directed cell therapies in what has become a rapidly crowded segment of haematological oncology.\n\nCAR-T therapies for multiple myeloma work by engineering a patient's own T-cells to recognise and destroy myeloma cells expressing the B-cell maturation antigen (BCMA). Anito-cel uses an autologous manufacturing approach; full efficacy and safety data from the pivotal trial that supported the approval had not been detailed in the feed items available at the time of publication.\n\nThe approval adds to a series of cell-therapy regulatory decisions in blood cancers over the past two years. Clinicians and health systems will need to consider patient selection, manufacturing logistics, and site certification requirements when evaluating how Zenddmya fits alongside established options. Published prescribing information and the FDA approval letter are the authoritative sources for clinical detail.",
+      "tags": [
+        "car-t",
+        "multiple-myeloma",
+        "fda-approval",
+        "anito-cel",
+        "zenddmya",
+        "gilead",
+        "haematology",
+        "bcma"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "oncologists",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "PTK7 identified as direct Wnt/β-catenin target in colorectal cancer organoids",
+      "is_preprint": false,
+      "run_date": "2026-12-22",
+      "run_iso": "2026-12-22T14:46:34Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 7,
+        "newest_iso": "2026-12-21T14:00:00Z",
+        "novelty": 8
+      },
+      "slug": "plos-genetics-ptk7-wnt-target-colorectal-cancer-organoids",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "mixed",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-21T14:00:00Z",
+          "publisher": "Public Library of Science",
+          "title": "β-catenin CUT&RUN-sequencing identifies PTK7 as a direct Wnt target gene in patient-derived colorectal cancer organoids",
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012360"
+        }
+      ],
+      "standfirst": "CUT&RUN sequencing in patient-derived organoids has pinpointed PTK7 as a gene directly activated by aberrant Wnt signalling downstream of APC mutation, opening a potential new avenue for therapeutic targeting in colorectal cancer.",
+      "summary": "A study published in PLOS Genetics by Werner and colleagues, from teams including those of Matthias Ebert, Tianzuo Zhan, and Michael Boutros, has used CUT&RUN sequencing to map β-catenin binding across patient-derived colorectal cancer organoids. The work identifies PTK7 — encoding protein tyrosine kinase 7 — as a direct transcriptional target of the Wnt/β-catenin signalling pathway in the context of APC-mutant colorectal cancer (CRC).\n\nAberrant activation of the Wnt/β-catenin pathway, most commonly through loss-of-function mutations in the APC tumour suppressor gene, is one of the earliest and most prevalent events in colorectal carcinogenesis. Despite this, therapeutic targeting of the pathway has remained elusive. CUT&RUN (Cleavage Under Targets and Release Using Nuclease) is a chromatin-profiling technique that maps where specific proteins — here, β-catenin — bind to DNA across the genome, with high sensitivity and low background compared with classical ChIP-seq approaches.\n\nBy deploying CUT&RUN in patient-derived organoid models, which better preserve the molecular architecture of primary tumours than established cell lines, the authors identified PTK7 among a set of genes whose regulatory regions are occupied by β-catenin specifically under APC-mutant conditions. PTK7 is a receptor tyrosine kinase implicated in cell polarity and migration, and the finding positions it as a candidate target for future therapeutic and biomarker studies in APC-driven CRC. The study was published on 21 December 2026.",
+      "tags": [
+        "wnt-signalling",
+        "apc",
+        "colorectal-cancer",
+        "ptk7",
+        "cut-and-run",
+        "patient-derived-organoids",
+        "cancer-genomics",
+        "plos-genetics"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint proposes evidence-tiered variant taxonomy for CWH43 in normal pressure hydrocephalus",
+      "is_preprint": true,
+      "run_date": "2026-12-22",
+      "run_iso": "2026-12-22T14:46:34Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-21T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "cwh43-variant-taxonomy-normal-pressure-hydrocephalus",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-21T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Variant effect taxonomy for CWH43 variation in normal pressure hydrocephalus",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774748v1?rss=1"
+        }
+      ],
+      "standfirst": "A new preprint develops a structured framework for classifying CWH43 variants reported in normal pressure hydrocephalus, organising heterogeneous genetic and functional evidence into three mechanistically distinct categories.",
+      "summary": "A preprint posted to bioRxiv on 21 December 2026 addresses the longstanding interpretive challenge posed by CWH43 variants reported in association with normal pressure hydrocephalus (NPH), a condition characterised by abnormal accumulation of cerebrospinal fluid and associated with gait disturbance, cognitive decline, and urinary incontinence in older adults.\n\nThe authors developed an evidence-tiered variant-effect taxonomy that organises reported CWH43 variants into three route-specific categories based on the molecular mechanism by which each is proposed to cause dysfunction. The first category covers an internal D3 architecture-disruption route, exemplified by the truncating variant L533Ter. The second captures a C-terminal trafficking-perturbation route, exemplified by the frameshift variant K696fs/Lys696AsnfsTer23. The third encompasses missense comparators — including A626V, A469S, and I292T — whose evidence profiles differ from the two primary pathogenic routes.\n\nThe framework draws on ClinVar and gnomAD data alongside computational, structural, and functional evidence. For genetic counsellors and clinical geneticists working with NPH families, the taxonomy aims to provide a more principled basis for variant interpretation than case-by-case assessment against heterogeneous published evidence. Because this is a preprint that has not yet undergone peer review, the classification scheme and its supporting evidence should be treated as preliminary.",
+      "tags": [
+        "cwh43",
+        "normal-pressure-hydrocephalus",
+        "variant-interpretation",
+        "vus",
+        "variant-taxonomy",
+        "clinvar",
+        "gnomad",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Preprint revisits the sequentially Markovian coalescent to show why length-biased recombination models matter",
+      "is_preprint": true,
+      "run_date": "2026-12-22",
+      "run_iso": "2026-12-22T14:46:34Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-21T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "length-biased-coalescent-tree-sequence-recombination",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-21T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "All you always wanted to know about the tree sequence and why the length-biased coalescent matters",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775292v1?rss=1"
+        }
+      ],
+      "standfirst": "A theoretical preprint argues that the standard sequentially Markovian coalescent approximation introduces systematic distortions into population-genetic inference by ignoring length-biased sampling of non-recombined segments.",
+      "summary": "A preprint posted to bioRxiv on 21 December 2026 examines the mathematical foundations of the sequentially Markovian coalescent (SMC), a widely used approximation that underlies many population-genetic inference tools — including methods for estimating effective population size, detecting natural selection, and reconstructing demographic history from genome sequences.\n\nThe SMC simplifies the full ancestral recombination graph by assuming that the genealogy at any genomic position depends only on the genealogy at the immediately preceding position, treating the succession of gene genealogies along a chromosome as a Markov process. The preprint argues that this approximation fails to account for what the authors term the length-biased coalescent: because non-recombined segments (intervals between successive recombination breakpoints) vary continuously in length, and because longer segments are sampled with higher probability in any finite genome window, the distribution of genealogical outcomes is systematically distorted relative to the SMC's predictions.\n\nThe authors develop a corrected theoretical framework and characterise how the bias propagates through downstream inference, with implications for recombination-rate estimation and demographic modelling from whole-genome sequence data. The work is relevant primarily to researchers developing or applying SMC-based tools, and to educators teaching population-genetics methodology. This is a preprint and has not yet been peer reviewed.",
+      "tags": [
+        "coalescent-theory",
+        "sequentially-markovian-coalescent",
+        "ancestral-recombination-graph",
+        "population-genetics",
+        "recombination",
+        "demographic-inference",
+        "tree-sequence",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-21T16:35:54.868669+00:00",
+  "last_run": "2026-12-22T14:47:55.339580+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012354": "2026-12-18T13:39:16.318017+00:00",
+    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012360": "2026-12-22T14:47:55.339580+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012368": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370": "2026-12-08T19:19:26.985251+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012376": "2026-12-18T13:39:16.318017+00:00",
@@ -42482,7 +42670,6 @@
     "https://news.cancerresearchuk.org/2026/12/15/collateral-benefit-how-radionuclide-therapy-could-tackle-cancer-heterogeneity/": "2026-12-16T02:48:44.381842+00:00",
     "https://news.cancerresearchuk.org/2026/12/17/7-reasons-2026-was-a-landmark-year-for-cancer-policy/": "2026-12-18T13:39:16.318017+00:00",
     "https://news.cancerresearchuk.org/2026/12/21/cancer-waiting-times-latest-updates-and-analysis/": "2026-12-21T16:35:54.868669+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1": "2026-12-07T20:29:36.371162+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.03.771236v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.770935v1?rss=1": "2026-12-09T22:02:04.624299+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771279v1?rss=1": "2026-12-08T19:19:26.985251+00:00",
@@ -42531,6 +42718,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773716v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.772951v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.773890v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773987v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.774011v1?rss=1": "2026-12-21T16:35:54.868669+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.774023v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.774058v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
@@ -42546,8 +42734,10 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774488v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774504v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774656v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774748v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774997v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775292v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/": "2026-12-19T12:56:51.679217+00:00",
     "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/": "2026-12-10T23:45:35.873553+00:00",
@@ -42557,7 +42747,6 @@
     "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.nature.com/articles/s41439-026-00370-2": "2026-12-12T00:09:40.360216+00:00",
     "https://www.nature.com/articles/s41588-026-02868-5": "2026-12-18T13:39:16.318017+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261201200718.htm": "2026-12-07T20:29:36.371162+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202040707.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261202080923.htm": "2026-12-08T19:19:26.985251+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261203013104.htm": "2026-12-08T19:19:26.985251+00:00",
@@ -42584,17 +42773,12 @@
     "https://www.sciencedaily.com/releases/2026/12/261218015837.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261219011213.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261220203223.htm": "2026-12-21T16:35:54.868669+00:00",
-    "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/": "2026-12-07T20:29:36.371162+00:00",
-    "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/": "2026-12-08T19:19:26.985251+00:00",
-    "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/": "2026-12-07T20:29:36.371162+00:00",
     "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/": "2026-12-08T19:19:26.985251+00:00",
@@ -42736,9 +42920,20 @@
     "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
+    "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/": "2026-12-22T14:47:55.339580+00:00",
     "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
+    "https://www.statnews.com/2026/12/22/democrats-2027-health-care-agenda-3-fights-to-watch/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/meha-summit-lobbying-rfk-jr-make-everyone-healthy-again/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/": "2026-12-22T14:47:55.339580+00:00",
     "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/": "2026-12-08T19:19:26.985251+00:00",
     "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss": "2026-12-09T22:02:04.624299+00:00",
     "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/": "2026-12-08T19:19:26.985251+00:00",
@@ -42758,7 +42953,8 @@
     "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
     "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00"
+    "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
+    "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/": "2026-12-22T14:47:55.339580+00:00"
   },
   "takedowns": []
 }
