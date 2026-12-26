@@ -42797,9 +42797,96 @@
         "respiratory-disease",
         "drug-development"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Molecular signatures of insecticide resistance mapped in Central American malaria mosquito",
+      "is_preprint": true,
+      "run_date": "2026-12-26",
+      "run_iso": "2026-12-26T13:57:05Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-25T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "insecticide-resistance-anopheles-albimanus-central-america",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-25T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Molecular signatures of insecticide resistance in Anopheles albimanus populations across Central America, a target for malaria elimination",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776099v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint characterises the genetic and biochemical mechanisms driving insecticide resistance in Anopheles albimanus populations across Central America, a region targeted for malaria elimination.",
+      "summary": "Researchers have posted a preprint to bioRxiv describing a systematic genomic and biochemical characterisation of insecticide resistance in Anopheles albimanus, a principal malaria vector across the Americas. While resistance mechanisms in the African Anopheles gambiae complex are well documented, far less is known about equivalent processes in New World vector species.\n\nThe study examined A. albimanus populations sampled across Central America — a region where malaria elimination programmes are active — and identified molecular signatures associated with resistance to insecticide classes used in vector control. Resistance mechanisms in the Anopheles gambiae complex typically include target-site mutations (such as knockdown resistance variants in voltage-gated sodium channels) and metabolic resistance mediated by cytochrome P450 upregulation; the preprint investigates whether analogous or distinct pathways operate in A. albimanus.\n\nUnderstanding the intensity and mechanistic basis of resistance in this species is of practical relevance to vector-control programmes that rely on insecticide-treated nets and indoor residual spraying. The findings could inform resistance monitoring strategies in Central American settings, though the work is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "insecticide-resistance",
+        "anopheles-albimanus",
+        "malaria",
+        "vector-control",
+        "population-genomics",
+        "central-america",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Population-genetic model shows colonisation and assortative mating can generate genome-wide genotype–social-trait associations without any genetic causation",
+      "is_preprint": true,
+      "run_date": "2026-12-26",
+      "run_iso": "2026-12-26T13:57:05Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2026-12-25T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "colonisation-assortative-mating-spurious-genotype-social-trait-associations",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-25T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Colonization, assortative mating, elite over-reproduction, discrimination and non-causal genotype associations with social traits",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint demonstrates that historical colonisation events and assortative mating alone can produce statistical associations between genetic markers and social outcomes such as wealth or educational attainment, with no genetic effect on those traits required.",
+      "summary": "A preprint posted to bioRxiv presents a population-genetic model examining how genome-wide associations between genotype and social outcomes — such as wealth, educational attainment, and occupational status — can arise entirely through demographic and social processes, without any direct genetic influence on those traits.\n\nThe authors model a scenario in which two genetically differentiated populations merge through a colonisation event that installs one group as an economic elite. Under this model, with the addition of assortative mating — the tendency of individuals to partner with those of similar social status — associations between social outcomes and genetic markers across the entire genome emerge, with magnitude scaling approximately with the square root of the baseline FST between the two founding groups. The model further incorporates discrimination and elite over-reproduction as additional processes capable of generating or amplifying such spurious correlations.\n\nThe work has direct methodological implications for human heritability research. Studies that report SNP-based or polygenic associations with socioeconomic traits are typically designed with the assumption that standard population-stratification controls are sufficient. This preprint suggests that in post-colonial or socially stratified populations, residual confounding may be larger than previously appreciated, and that non-causal genotype–phenotype associations for social traits could survive conventional analytical corrections.\n\nThe paper is a preprint and has not undergone peer review. Its conclusions will be of interest to statistical geneticists, population geneticists, and researchers in the social genomics field.",
+      "tags": [
+        "population-genetics",
+        "social-genomics",
+        "heritability",
+        "gwas",
+        "assortative-mating",
+        "colonisation",
+        "statistical-genetics",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-25T14:30:06.021846+00:00",
+  "last_run": "2026-12-26T13:57:36.859599+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349": "2026-12-18T13:39:16.318017+00:00",
@@ -42807,22 +42894,15 @@
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012360": "2026-12-22T14:47:55.339580+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012368": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012376": "2026-12-18T13:39:16.318017+00:00",
-    "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387": "2026-12-12T00:09:40.360216+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012399": "2026-12-16T02:48:44.381842+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012400": "2026-12-24T14:38:34.857404+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012401": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012402": "2026-12-17T14:00:03.839624+00:00",
-    "https://news.cancerresearchuk.org/2026/12/11/folic-acid-bread-and-cancer-risk/": "2026-12-12T00:09:40.360216+00:00",
     "https://news.cancerresearchuk.org/2026/12/15/collateral-benefit-how-radionuclide-therapy-could-tackle-cancer-heterogeneity/": "2026-12-16T02:48:44.381842+00:00",
     "https://news.cancerresearchuk.org/2026/12/17/7-reasons-2026-was-a-landmark-year-for-cancer-policy/": "2026-12-18T13:39:16.318017+00:00",
     "https://news.cancerresearchuk.org/2026/12/21/cancer-waiting-times-latest-updates-and-analysis/": "2026-12-21T16:35:54.868669+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.07.771844v1?rss=1": "2026-12-12T22:55:43.107259+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.09.772698v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772713v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.09.772776v1?rss=1": "2026-12-12T00:09:40.360216+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772782v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772045v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772829v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
@@ -42865,16 +42945,17 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774748v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774997v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.774453v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.18.775292v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776099v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/": "2026-12-19T12:56:51.679217+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/": "2026-12-16T02:48:44.381842+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-gears-up-to-send-more-patients-home-for-christmas/": "2026-12-24T14:38:34.857404+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/": "2026-12-12T22:55:43.107259+00:00",
     "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/": "2026-12-17T14:00:03.839624+00:00",
-    "https://www.nature.com/articles/s41439-026-00370-2": "2026-12-12T00:09:40.360216+00:00",
     "https://www.nature.com/articles/s41588-026-02868-5": "2026-12-18T13:39:16.318017+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261209060235.htm": "2026-12-12T00:09:40.360216+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261209235639.htm": "2026-12-12T22:55:43.107259+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261211205703.htm": "2026-12-16T02:48:44.381842+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261212075349.htm": "2026-12-13T22:33:40.372375+00:00",
@@ -42893,18 +42974,7 @@
     "https://www.sciencedaily.com/releases/2026/12/261219011213.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261220203223.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm": "2026-12-23T14:39:13.423014+00:00",
-    "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
     "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
     "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/": "2026-12-13T22:33:40.372375+00:00",
     "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/": "2026-12-13T22:33:40.372375+00:00",
     "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/": "2026-12-13T22:33:40.372375+00:00",
@@ -43032,8 +43102,6 @@
     "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss": "2026-12-25T14:30:06.021846+00:00",
     "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss": "2026-12-24T14:38:34.857404+00:00",
     "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss": "2026-12-24T14:38:34.857404+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss": "2026-12-12T00:09:40.360216+00:00",
     "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
