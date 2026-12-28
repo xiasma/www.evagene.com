@@ -42884,9 +42884,183 @@
         "statistical-genetics",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "patients",
+        "educators"
+      ],
+      "for_patients": "A new law in California, the Safeguarding Genetic Information Act, comes into force on 1 January 2027. It means that life insurance and disability insurance companies operating in California will generally not be allowed to use the results of genetic tests when deciding whether to offer cover or how much to charge. Under existing US federal rules, this kind of protection already exists for health insurance, but life and disability insurance were left out. California is now one of a small number of states to close that gap independently.\n\nThis is a news report about a law change. It does not apply outside California and does not change federal rules. If you have questions about how genetic testing might affect your insurance — wherever you live — a genetic counsellor or legal adviser would be the right person to speak with.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "California extends genetic privacy protections to life and disability insurers from January 2027",
+      "is_preprint": false,
+      "run_date": "2026-12-28",
+      "run_iso": "2026-12-28T17:28:44Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 7,
+        "newest_iso": "2026-12-28T09:30:00Z",
+        "novelty": 9
+      },
+      "slug": "california-genetic-privacy-life-disability-insurance-2027",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "all_rights",
+          "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_188538682-1024x576.jpeg",
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-28T09:30:00Z",
+          "publisher": "Stat News",
+          "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+          "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/"
+        }
+      ],
+      "standfirst": "A new California law closing federal gaps in genetic anti-discrimination protection takes effect on 1 January 2027, making California the second US state to restrict life and disability insurers from using genetic information.",
+      "summary": "A California statute reported by STAT News — the Safeguarding Genetic Information Act — will come into force on 1 January 2027, extending anti-discrimination protections to life insurance and disability insurance underwriting. Under existing federal law (GINA, the Genetic Information Nondiscrimination Act of 2008), insurers offering health coverage are prohibited from using genetic test results in underwriting decisions, but life and disability insurers were explicitly excluded from that federal framework. California's new law closes that gap within the state, joining at least one other US state that has enacted comparable measures.\n\nThe development is relevant to researchers, genetic counsellors, and patients who may weigh the implications of genetic testing against potential insurance consequences. For years, clinicians and counsellors have documented that concerns about life and disability insurance discrimination deter some individuals from pursuing genetic testing that might otherwise benefit their families. The California measure does not alter federal law and applies only within the state; its impact on testing uptake and counselling conversations in California will be of interest to researchers studying barriers to genomic medicine adoption.\n\nThe STAT News report notes that the law positions California alongside a small number of states that have independently legislated beyond the federal floor. Researchers and policy analysts may wish to track how the measure influences insurance practice and whether other states follow.",
+      "tags": [
+        "genetic-privacy",
+        "genetic-discrimination",
+        "gina",
+        "insurance",
+        "california",
+        "policy",
+        "genetic-counselling"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Researchers studying mice have found that many different genetic mutations linked to autism — a condition that can have hundreds of distinct genetic causes — appear to disrupt many of the same processes in the developing brain. This is notable because it suggests that despite the many different genes involved, there may be shared biological pathways worth investigating further.\n\nThe researchers also found that some of these disruptions appeared to be temporary delays in development rather than permanent changes in the mice studied. The original press release does not specify which research group produced the work or where it was published, so further details are not yet available here.\n\nThis research was conducted in mice, and findings in animals do not automatically translate to humans. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Diverse autism-linked mutations converge on shared developmental delays in mouse brain study",
+      "is_preprint": false,
+      "run_date": "2026-12-28",
+      "run_iso": "2026-12-28T17:28:44Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 6,
+        "newest_iso": "2026-12-27T00:46:06Z",
+        "novelty": 7
+      },
+      "slug": "autism-shared-developmental-delay-pathways-mouse-study",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "press_release",
+          "image_url": null,
+          "is_preprint": false,
+          "is_primary": true,
+          "published_iso": "2026-12-27T00:46:06Z",
+          "publisher": "ScienceDaily",
+          "title": "Autism's many genetic causes may share a surprising biological connection",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm"
+        }
+      ],
+      "standfirst": "Researchers studying mice carrying different autism-associated mutations found that many disrupt the same cellular processes during early brain development, with some effects appearing to be transient rather than permanent.",
+      "summary": "A study reported by ScienceDaily describes findings in which scientists examined mouse models carrying a range of distinct autism-linked genetic mutations. Despite the genetic heterogeneity — autism spectrum conditions are associated with hundreds of different variants across numerous genes — many of the mutations were found to disrupt overlapping biological processes during early brain development.\n\nNotably, the researchers report that a proportion of the developmental disruptions observed appeared to be temporary delays rather than permanent alterations, a finding that the authors suggest may point towards windows during development where the trajectory of these processes could be studied. The press release does not name the institution, lead researchers, or the journal in which the work appears; without those details this summary draws solely on the ScienceDaily lede.\n\nAutism genetics research has long grappled with the question of how hundreds of rare variants — many individually conferring high risk — can all lead to broadly similar neurodevelopmental presentations. Studies identifying common downstream pathways are of interest to researchers in neurodevelopmental genetics and to educators teaching the architecture of complex genetic conditions. The finding that some disruptions may be transient adds a mechanistic dimension that developmental biologists and translational researchers are likely to follow up.",
+      "tags": [
+        "autism",
+        "neurodevelopmental-genetics",
+        "developmental-delay",
+        "mouse-models",
+        "shared-pathways",
+        "genetic-heterogeneity"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Preprint identifies incorrect statistical tests as a driver of false-positive Mendelian randomisation findings",
+      "is_preprint": true,
+      "run_date": "2026-12-28",
+      "run_iso": "2026-12-28T17:28:44Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 8,
+        "newest_iso": "2026-12-28T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "mendelian-randomisation-false-positives-statistical-methods-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-28T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Contribution of incorrect statistical methods to the excess of false-positive results in Mendelian randomization analyses",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775479v1?rss=1"
+        }
+      ],
+      "standfirst": "An analysis of 40 published two-sample Mendelian randomisation studies finds that widespread misuse of weighted-median and mode-based sensitivity tests inflates the apparent rate of positive causal findings.",
+      "summary": "A preprint posted to bioRxiv by researchers at Cold Spring Harbor Laboratory examines the statistical practices behind a reported excess of positive causal findings in two-sample Mendelian randomisation (2SMR) studies. The authors sampled 40 published 2SMR papers and inspected the code used to compute their statistical tests.\n\nOf the 30 studies that reported support for a causal relationship, 27 had used the weighted median or mode-based estimators as sensitivity tests, and the authors identify implementation errors — including in a widely used software package — that cause these tests to report inflated significance. The preprint suggests that incorrect application of these methods, rather than publication bias alone, helps explain the \"deluge\" of positive 2SMR findings noted in recent commentaries. The authors argue that these errors led to incorrect p-values being reported and that some published causal conclusions may not hold under correct analysis.\n\nMendelian randomisation uses genetic variants as instrumental variables to infer causal relationships between exposures and outcomes from observational data, and 2SMR specifically draws on genome-wide association study summary statistics from two separate samples. The method has become widely used across epidemiology and clinical research. This preprint has not yet undergone peer review, and its conclusions about specific published studies should be treated accordingly. Researchers using 2SMR methods, editors and peer reviewers of such studies, and research methodologists are the primary audience for this work.",
+      "tags": [
+        "mendelian-randomisation",
+        "statistical-genetics",
+        "false-positives",
+        "causal-inference",
+        "research-methods",
+        "gwas",
+        "epidemiology",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Massively parallel reporter assay maps regulatory variants to candidate genes in COPD",
+      "is_preprint": true,
+      "run_date": "2026-12-28",
+      "run_iso": "2026-12-28T17:28:44Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-27T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "copd-noncoding-variants-mpra-candidate-genes-preprint",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-27T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773522v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint using high-throughput functional assays identifies hundreds of enhancer and promoter variants associated with 50 protein-coding genes potentially relevant to chronic obstructive pulmonary disease.",
+      "summary": "A preprint posted to bioRxiv describes the use of massively parallel reporter assays (MPRA) to functionally characterise noncoding variants associated with chronic obstructive pulmonary disease (COPD). COPD is a leading cause of death worldwide, responsible for approximately 3.4 million deaths in 2023 according to the authors, and genome-wide association studies have identified numerous associated variants — the majority in noncoding regions whose functional consequences have been poorly understood.\n\nThe authors report identifying 310 enhancer variants and 53 promoter variants with significant regulatory activity, mapping these to 50 protein-coding candidate genes. MPRA is a high-throughput approach that tests the transcriptional activity of large numbers of sequence variants simultaneously in cell-based systems, allowing researchers to distinguish functional regulatory variants from those with no measurable effect on gene expression.\n\nThe study represents a step towards prioritising which GWAS-identified noncoding variants are likely to have genuine biological effects, a longstanding challenge in complex disease genomics. The authors note that characterising these variants may help refine understanding of COPD biology, though the preprint makes clear that the clinical implications require further investigation. This work has not yet undergone peer review. Researchers in respiratory genomics, complex disease genetics, and functional genomics methodology are the primary audience.",
+      "tags": [
+        "copd",
+        "noncoding-variants",
+        "mpra",
+        "regulatory-genomics",
+        "gwas",
+        "functional-genomics",
+        "respiratory-disease",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-26T13:57:36.859599+00:00",
+  "last_run": "2026-12-28T17:30:00.234358+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349": "2026-12-18T13:39:16.318017+00:00",
@@ -42901,12 +43075,9 @@
     "https://news.cancerresearchuk.org/2026/12/15/collateral-benefit-how-radionuclide-therapy-could-tackle-cancer-heterogeneity/": "2026-12-16T02:48:44.381842+00:00",
     "https://news.cancerresearchuk.org/2026/12/17/7-reasons-2026-was-a-landmark-year-for-cancer-policy/": "2026-12-18T13:39:16.318017+00:00",
     "https://news.cancerresearchuk.org/2026/12/21/cancer-waiting-times-latest-updates-and-analysis/": "2026-12-21T16:35:54.868669+00:00",
+    "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772713v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.09.772782v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.10.772045v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.10.772829v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772899v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.10.772957v1?rss=1": "2026-12-13T22:33:40.372375+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.10.773162v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.11.772801v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.11.773066v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
@@ -42939,13 +43110,17 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774488v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774504v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774656v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.773522v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774748v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774997v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.18.774453v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.18.775292v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.775479v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.776099v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.27.777014v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.27.777041v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/": "2026-12-19T12:56:51.679217+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/": "2026-12-16T02:48:44.381842+00:00",
@@ -42953,7 +43128,6 @@
     "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.nature.com/articles/s41588-026-02868-5": "2026-12-18T13:39:16.318017+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261211205703.htm": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261212075349.htm": "2026-12-13T22:33:40.372375+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261212221851.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261213004652.htm": "2026-12-16T02:48:44.381842+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261213004709.htm": "2026-12-18T13:39:16.318017+00:00",
@@ -42967,15 +43141,11 @@
     "https://www.sciencedaily.com/releases/2026/12/261217005702.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261218015837.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261219011213.htm": "2026-12-21T16:35:54.868669+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261220024143.htm": "2026-12-28T17:30:00.234358+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261220203223.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm": "2026-12-23T14:39:13.423014+00:00",
-    "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/": "2026-12-13T22:33:40.372375+00:00",
-    "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/": "2026-12-13T22:33:40.372375+00:00",
+    "https://www.sciencedaily.com/releases/2026/12/261222065119.htm": "2026-12-28T17:30:00.234358+00:00",
     "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/": "2026-12-13T22:33:40.372375+00:00",
     "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
@@ -43097,6 +43267,11 @@
     "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss": "2026-12-25T14:30:06.021846+00:00",
     "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss": "2026-12-24T14:38:34.857404+00:00",
     "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss": "2026-12-24T14:38:34.857404+00:00",
+    "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
     "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
