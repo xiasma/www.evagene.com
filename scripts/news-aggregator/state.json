@@ -43058,9 +43058,227 @@
         "respiratory-disease",
         "preprint"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Friedreich's ataxia is a rare inherited condition caused by a faulty change — called a repeat expansion — in a gene called FXN. The gene normally makes a protein called frataxin, which cells need to handle iron properly. When frataxin is missing or reduced, nerve cells and heart muscle cells are gradually damaged.\n\nResearchers have posted an early-stage study (called a preprint, which has not yet been checked by independent scientists) looking at what happens inside cells at the FXN gene. They used a special type of laboratory cell, grown from reprogrammed human skin or blood cells, to study the molecular structures that form around the faulty gene region. The findings suggest that unusual RNA and DNA structures called R-loops, together with changes in how DNA is physically folded in the cell nucleus, may play a role in switching the FXN gene off.\n\nThe researchers say understanding these mechanisms could help scientists identify new targets for future treatments, but this remains early laboratory research.\n\nThis is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "R-loops and chromatin architecture studied at the FXN locus in Friedreich's ataxia iPSC model",
+      "is_preprint": true,
+      "run_date": "2026-12-29",
+      "run_iso": "2026-12-29T15:36:10Z",
+      "scores": {
+        "audience_breadth": 4,
+        "importance": 5,
+        "newest_iso": "2026-12-29T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "friedreichs-ataxia-r-loops-chromatin-ipsc-fxn",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-29T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776486v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint from bioRxiv examines how RNA:DNA hybrids and long-range chromatin loops interact with the GAA repeat expansion that causes Friedreich's ataxia.",
+      "summary": "Friedreich's ataxia (FRDA) is an autosomal recessive neurological and cardiac disease caused by an unstable GAA short tandem repeat (STR) expansion in the first intron of the FXN gene, which encodes frataxin. Loss of frataxin disrupts mitochondrial iron handling and leads to progressive neurodegeneration and cardiomyopathy.\n\nA new preprint posted to bioRxiv investigates the molecular architecture of the FXN locus using an induced pluripotent stem cell (iPSC) model of FRDA. The authors characterise R-loops — structures formed when nascent RNA hybridises back to template DNA, displacing the non-template strand — and long-range chromatin loops at the disease locus. Prior work has linked R-loop accumulation to transcriptional silencing in repeat-expansion disorders; this study uses the iPSC system to probe how GAA STR tract length relates to both R-loop formation and three-dimensional chromatin organisation.\n\nThe preprint adds to a growing body of work suggesting that the pathological silencing of FXN involves not only conventional heterochromatin marks but also co-transcriptional RNA:DNA hybrid formation and altered topological domain structure. The authors note that clarifying these interactions may help prioritise molecular targets for future research into FRDA therapeutics, though the work remains at the mechanistic characterisation stage.\n\nThis is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "friedreichs-ataxia",
+        "fxn",
+        "r-loops",
+        "chromatin",
+        "ipsc",
+        "repeat-expansion",
+        "rare-disease",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Circular RNAs show region-specific dysregulation across eight brain areas in alcohol use disorder",
+      "is_preprint": true,
+      "run_date": "2026-12-29",
+      "run_iso": "2026-12-29T15:36:10Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-28T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "circrna-brain-regions-alcohol-use-disorder",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-28T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Altered circRNA expression and regulatory networks across eight human brain regions in alcohol use disorder",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774260v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint profiles circular RNA expression across eight reward- and motor-related brain regions in post-mortem tissue from individuals with alcohol use disorder, revealing hundreds of differentially expressed transcripts.",
+      "summary": "Circular RNAs (circRNAs) are a class of non-coding RNA produced by back-splicing of pre-mRNA. They are particularly abundant in the brain, where they are thought to regulate neuronal function, synaptic plasticity, and gene expression. Their role in alcohol use disorder (AUD) has not been systematically characterised across multiple brain regions.\n\nA preprint posted to bioRxiv reports ribosomal RNA-depleted RNA sequencing of post-mortem tissue from twelve individuals with AUD and twelve sex- and ancestry-matched controls, examining eight brain regions including the amygdala, caudate nucleus, and cerebellum. Using the DCC quantification pipeline and limma-voom statistical modelling, the authors identified hundreds of differentially expressed circRNAs — for example, 99 in the amygdala and 115 in the caudate nucleus — at a nominal threshold of P < 0.05 and fold change ≥ 2.\n\nThe study provides one of the more spatially resolved maps of circRNA dysregulation in AUD to date and will be of interest to researchers studying the molecular neuroscience of addiction. The authors identify putative regulatory networks linking these circRNAs to genes involved in synaptic signalling and neuroinflammation.\n\nThe work is a preprint and has not yet been peer reviewed. The sample size is modest, and the nominal significance threshold means replication will be important before the specific findings are interpreted as robust.",
+      "tags": [
+        "circrna",
+        "alcohol-use-disorder",
+        "brain-regions",
+        "noncoding-rna",
+        "transcriptomics",
+        "neurogenomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Cytonuclear interactions shape grain macronutrient composition in a barley multi-parent mapping population",
+      "is_preprint": true,
+      "run_date": "2026-12-29",
+      "run_iso": "2026-12-29T15:36:10Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 4,
+        "newest_iso": "2026-12-28T00:00:00Z",
+        "novelty": 6
+      },
+      "slug": "cytonuclear-barley-grain-macronutrient-composition",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-28T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Cytonuclear effects on grain morphology and macronutrient composition in a barley multi-parent mapping population",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776520v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint extends the barley Cytonuclear Multi-Parent Mapping Population to show that organellar–nuclear genome interactions influence not only grain morphology but also protein, lipid, and starch composition.",
+      "summary": "Interactions between the nuclear genome and the organellar genomes housed in mitochondria and chloroplasts — collectively termed cytonuclear interactions — are a relatively understudied source of phenotypic variation in crop plants. Because most breeding programmes select on nuclear variation alone, cytonuclear effects can remain cryptic even when they contribute meaningfully to trait differences.\n\nA preprint posted to bioRxiv examines cytonuclear effects on grain macronutrient composition in barley (Hordeum vulgare) using a validation subset of the Cytonuclear Multi-Parent Mapping Population (CMPP). The CMPP was constructed via reciprocal crosses between ten wild H. spontaneum accessions and the cultivar Noga, creating lines that differ in cytonuclear background while sharing much of their nuclear genome. Earlier work from the same population identified cytonuclear contributions to grain morphology and weight; this study adds macronutrient traits — protein, lipid, and starch content — to the phenotypic inventory.\n\nThe authors find that cytonuclear background accounts for a detectable proportion of variance in several composition traits, with effects that differ across the wild accession panels examined. The findings are of interest to crop genomics researchers and plant breeders investigating the genetic architecture of grain quality, and add to evidence that organellar genomes deserve explicit consideration in quantitative genetic models.\n\nThis is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "barley",
+        "cytonuclear-interactions",
+        "grain-quality",
+        "crop-genomics",
+        "organellar-genome",
+        "plant-genomics",
+        "quantitative-genetics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Parasite transcriptional networks characterised in severe malarial anaemia in Kenyan children",
+      "is_preprint": true,
+      "run_date": "2026-12-29",
+      "run_iso": "2026-12-29T15:36:10Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 6,
+        "newest_iso": "2026-12-28T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "plasmodium-falciparum-transcriptional-networks-severe-malarial-anaemia",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-28T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Integrated Transcriptomics Reveals the Functional Architecture of Plasmodium falciparum Transcriptional Networks in Severe Malarial Anemia",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777147v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint combines host and parasite transcriptomics in the same cohort of Kenyan children to map the functional architecture of Plasmodium falciparum gene regulatory networks during severe malarial anaemia.",
+      "summary": "Severe malarial anaemia (SMA) — defined by haemoglobin below 6.0 g/dL in the context of Plasmodium falciparum infection — is a leading cause of childhood mortality in sub-Saharan Africa. How the parasite's own transcriptional programmes relate to disease severity has remained incompletely characterised, particularly in natural infection settings rather than laboratory culture.\n\nA preprint posted to bioRxiv reports integrated transcriptomic profiling of P. falciparum parasites in the same cohort of Kenyan children under five years of age in whom the same group had previously characterised host transcriptional responses to SMA. By profiling both host and parasite in matched samples, the authors aim to map the functional organisation of parasite transcriptional networks active during life-threatening disease, including modules associated with specific parasite lifecycle stages and processes such as cytoadherence and immune evasion.\n\nThe study is of interest to malaria genomics researchers, particularly in the context of ongoing work to identify parasite-side correlates of disease severity that might inform vaccine and therapeutic target prioritisation. This work is distinct from, and complementary to, the population-genomic immune-escape variant study published in Genetic Current on 15 December 2026, which focused on antigenic diversity across infections rather than within-host transcriptomics.\n\nThis is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "plasmodium-falciparum",
+        "malaria",
+        "transcriptomics",
+        "severe-malarial-anaemia",
+        "parasite-genomics",
+        "infectious-disease-genomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "SODA offers browser-based visualisation and analysis of large spatial omics datasets",
+      "is_preprint": true,
+      "run_date": "2026-12-29",
+      "run_iso": "2026-12-29T15:36:10Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 5,
+        "newest_iso": "2026-12-29T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "soda-browser-spatial-omics-visualisation-platform",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2026-12-29T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "SODA: Spatial Omics Data Annex, a browser-based platform for multimodal visualization of spatial omics data",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.770282v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint describes the Spatial Omics Data Annex, a browser-based platform designed to make large multimodal spatial omics datasets accessible to researchers without specialist computational infrastructure.",
+      "summary": "Spatial omics technologies — including spatial transcriptomics and multiplexed imaging — generate datasets that map gene expression and protein abundance to their physical location within tissue sections. These datasets can span tens of gigabytes, and working with them typically requires substantial computational resource and expertise, creating a bottleneck for data sharing and secondary analysis.\n\nA preprint posted to bioRxiv introduces the Spatial Omics Data Annex (SODA), a browser-based tool designed to lower the barrier to exploring and reanalysing published spatial omics data. SODA supports display and analysis of tissue images — including multiplexed immunofluorescence — without requiring users to install specialised software or manage large local data transfers. The platform is intended to accompany publications, allowing readers to interact with the underlying datasets directly rather than relying solely on static figures.\n\nThe tool is relevant to researchers generating or consuming spatial omics data across a range of biological systems, including cancer biology, developmental genomics, and neuroscience. It will also be of interest to educators and students seeking accessible routes into spatial data analysis. SODA does not itself perform primary analysis; it is a visualisation and exploration layer designed to make existing processed datasets more accessible.\n\nThis is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "spatial-omics",
+        "data-visualisation",
+        "multimodal-genomics",
+        "research-tools",
+        "open-data",
+        "computational-genomics",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2026-12-28T17:30:00.234358+00:00",
+  "last_run": "2026-12-29T15:37:30.251875+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113": "2026-12-18T13:39:16.318017+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012349": "2026-12-18T13:39:16.318017+00:00",
@@ -43077,20 +43295,12 @@
     "https://news.cancerresearchuk.org/2026/12/21/cancer-waiting-times-latest-updates-and-analysis/": "2026-12-21T16:35:54.868669+00:00",
     "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772713v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.10.772899v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.10.773162v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.11.772801v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.11.773066v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.11.773097v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.11.773266v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.11.773277v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.11.773418v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.12.773461v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.12.773577v1?rss=1": "2026-12-16T02:48:44.381842+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.772809v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773625v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773704v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.13.773716v1?rss=1": "2026-12-15T03:11:07.377960+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.772951v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.773890v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.773987v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
@@ -43102,6 +43312,7 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.15.773954v1?rss=1": "2026-12-16T17:47:16.128043+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774150v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774256v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774260v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774266v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774441v1?rss=1": "2026-12-18T13:39:16.318017+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.16.767018v1?rss=1": "2026-12-17T14:00:03.839624+00:00",
@@ -43119,19 +43330,22 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.22.775479v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.776099v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.770282v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776486v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776520v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.27.777014v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.27.777041v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.28.777147v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
     "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/": "2026-12-19T12:56:51.679217+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/": "2026-12-16T02:48:44.381842+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-gears-up-to-send-more-patients-home-for-christmas/": "2026-12-24T14:38:34.857404+00:00",
+    "https://www.england.nhs.uk/2026/12/nhs-urges-spot-the-early-signs-of-heart-attack-ahead-of-expected-end-of-year-spike/": "2026-12-29T15:37:30.251875+00:00",
     "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/": "2026-12-17T14:00:03.839624+00:00",
     "https://www.nature.com/articles/s41588-026-02868-5": "2026-12-18T13:39:16.318017+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261211205703.htm": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261212221851.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261213004652.htm": "2026-12-16T02:48:44.381842+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261213004709.htm": "2026-12-18T13:39:16.318017+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261214013840.htm": "2026-12-15T03:11:07.377960+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214203101.htm": "2026-12-16T02:48:44.381842+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261214215244.htm": "2026-12-16T17:47:16.128043+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261215225744.htm": "2026-12-21T16:35:54.868669+00:00",
@@ -43145,25 +43359,7 @@
     "https://www.sciencedaily.com/releases/2026/12/261220203223.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm": "2026-12-23T14:39:13.423014+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261222065119.htm": "2026-12-28T17:30:00.234358+00:00",
-    "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/bristol-myers-squibb-facing-big-year-cristian-massacesi/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
-    "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
-    "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
     "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
@@ -43269,10 +43465,14 @@
     "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss": "2026-12-24T14:38:34.857404+00:00",
     "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
     "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss": "2026-12-29T15:37:30.251875+00:00",
     "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
     "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
     "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss": "2026-12-28T17:30:00.234358+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss": "2026-12-15T03:11:07.377960+00:00",
+    "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss": "2026-12-29T15:37:30.251875+00:00",
+    "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss": "2026-12-29T15:37:30.251875+00:00",
+    "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss": "2026-12-29T15:37:30.251875+00:00",
+    "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss": "2026-12-29T15:37:30.251875+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss": "2026-12-16T02:48:44.381842+00:00",
     "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/": "2026-12-17T14:00:03.839624+00:00",
