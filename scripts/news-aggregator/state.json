@@ -43678,9 +43678,187 @@
         "public-health",
         "cancer-genomics"
       ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students",
+        "genealogists"
+      ],
+      "for_patients": "Researchers have analysed the DNA of more than 340 people who died during the Black Death — the devastating plague epidemic that swept Europe between 1346 and 1353 — using remains from mass graves in Austria. By comparing the genetic make-up of those victims with people living in Europe today, they found one notable difference: a gene called TLR1, which helps the immune system detect harmful bacteria, appears to have changed in frequency since the plague. This suggests that the epidemic may have shaped human immunity over generations. The work is a preprint, meaning it has not yet been checked by independent scientific reviewers. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Black Death mass graves in Austria reveal genome-wide selection signal at immune gene TLR1",
+      "is_preprint": true,
+      "run_date": "2027-01-02",
+      "run_iso": "2027-01-02T14:14:28Z",
+      "scores": {
+        "audience_breadth": 5,
+        "importance": 8,
+        "newest_iso": "2027-01-01T00:00:00Z",
+        "novelty": 9
+      },
+      "slug": "black-death-mass-graves-tlr1-selection-signal",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2027-01-01T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Human Genomes from Black Death Mass Graves in St. Poelten Reveal a Signal of Selection on TLR1",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776111v1?rss=1"
+        }
+      ],
+      "standfirst": "Whole-genome sequencing of 346 plague victims from St. Pölten burial sites identifies a significant shift in allele frequencies at TLR1, suggesting natural selection during the 14th-century epidemic.",
+      "summary": "A preprint posted to bioRxiv presents genome-wide data from 381 individuals recovered from three mass graves in St. Pölten, Austria, confirmed as Black Death burials through reconstruction of Yersinia pestis genomes from the skeletal remains. Researchers whole-genome sequenced 346 of those individuals and compared their allele frequencies against three independent present-day European cohorts.\n\nThe analysis identified a single genome-wide significant selection signal, consistently replicated across all three modern comparisons, at the TLR1 locus — a gene encoding Toll-like receptor 1, a component of innate immune pathogen recognition. The finding adds molecular detail to longstanding questions about whether historical plague epidemics left detectable imprints on the human genome.\n\nThe study is notable for its sample size: 346 ancient whole genomes from a single, well-dated catastrophic event is substantially larger than most previous ancient-DNA selection studies. The authors note that TLR1 variants have previously been associated with susceptibility to bacterial infections, lending biological plausibility to the signal, though the preprint does not establish a causal mechanism.\n\nThe work has not yet undergone peer review. Methodological scrutiny of ancient-DNA studies — particularly around post-mortem DNA damage, population stratification, and the multiple-testing framework used — will be important when this work enters formal review.",
+      "tags": [
+        "ancient-dna",
+        "black-death",
+        "tlr1",
+        "natural-selection",
+        "innate-immunity",
+        "yersinia-pestis",
+        "population-genomics",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "genetic-counsellors",
+        "educators",
+        "students",
+        "patients"
+      ],
+      "for_patients": "Inherited cardiomyopathies — heart muscle conditions that can run in families — are often caused by faults in a gene called MYH7. The problem for gene therapy researchers is that hundreds of different faults in this gene can each cause disease, making it hard to design a single treatment. This preprint describes a new strategy, called MATCH, that targets a broader stretch of DNA shared by many disease-causing versions of the gene, rather than each individual fault. The researchers tested the approach in cell models and found it could selectively disable the faulty gene copy while leaving the working copy intact. The work is at an early stage and has not yet been independently reviewed. This is an educational summary, not medical advice. If anything here raises questions for you, please speak with your GP or a clinical professional.",
+      "headline": "Haplotype-targeted gene editing strategy addresses mutational diversity in MYH7 cardiomyopathy",
+      "is_preprint": true,
+      "run_date": "2027-01-02",
+      "run_iso": "2027-01-02T14:14:28Z",
+      "scores": {
+        "audience_breadth": 6,
+        "importance": 8,
+        "newest_iso": "2027-01-01T00:00:00Z",
+        "novelty": 8
+      },
+      "slug": "match-haplotype-gene-therapy-myh7-cardiomyopathy",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2027-01-01T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Mutation-Agnostic Targeting of Common Haplotypes (MATCH) using SpCas9 and ABE8e in MYH7 Cardiomyopathy",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776898v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint describes a CRISPR-based approach that targets common haplotypes rather than individual mutations in MYH7, potentially enabling a single therapy to cover hundreds of pathogenic variants associated with inherited cardiomyopathy.",
+      "summary": "A preprint posted to bioRxiv introduces a strategy the authors term Mutation-Agnostic Targeting of Common Haplotypes (MATCH), applying SpCas9 and the base editor ABE8e to selectively inactivate the disease allele in MYH7-associated cardiomyopathy.\n\nMYH7 encodes the beta-myosin heavy chain protein. Pathogenic variants in MYH7 are a leading cause of hypertrophic and dilated cardiomyopathies, but the sheer number of distinct causative variants — numbering in the hundreds — makes mutation-by-mutation gene therapy impractical. The MATCH approach sidesteps this by targeting DNA sequence features (haplotypes) that are common across many disease-bearing chromosomes, irrespective of which specific variant causes disease in a given individual.\n\nThe strategy exploits a property shared by a broader class the authors call Dominant and Dispensable (D&D) genes: the pathogenic variant acts dominantly, yet one functional gene copy is sufficient for normal cellular function. Selective inactivation of the disease allele on the relevant haplotype is therefore potentially therapeutic without requiring correction of the variant itself.\n\nThe preprint reports experimental validation of the approach in cell-based models. Work in clinically relevant systems and assessment of off-target editing will be important next steps. The work has not yet been peer-reviewed.",
+      "tags": [
+        "myh7",
+        "cardiomyopathy",
+        "crispr",
+        "base-editing",
+        "haplotype",
+        "gene-therapy",
+        "dominant-negative",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators"
+      ],
+      "for_patients": null,
+      "headline": "Chromatin accessibility QTLs and 3D genome maps link non-coding osteoarthritis risk variants to target genes",
+      "is_preprint": true,
+      "run_date": "2027-01-02",
+      "run_iso": "2027-01-02T14:14:28Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 7,
+        "newest_iso": "2027-01-01T00:00:00Z",
+        "novelty": 7
+      },
+      "slug": "caqtls-chromatin-3d-osteoarthritis-gwas",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2027-01-01T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Multimodal response QTLs, 3D chromatin structure, and deep learning reveal regulatory mechanisms underlying osteoarthritis risk",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776940v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint maps nearly 20,000 chromatin accessibility QTLs in human chondrocytes under resting and inflammatory conditions, integrating 3D chromatin structure and deep learning to interpret non-coding GWAS signals for osteoarthritis.",
+      "summary": "A preprint posted to bioRxiv reports the mapping of chromatin accessibility quantitative trait loci (caQTLs) in primary human chondrocytes derived from 21 donors, studied both at rest and after stimulation with fibronectin fragments — a molecular trigger associated with osteoarthritis (OA) pathology. The study identified 19,866 caQTLs across 15,857 accessible chromatin regions, with 54% of caQTLs detectable in only one of the two conditions, highlighting the importance of disease-relevant cellular state in regulatory genomics.\n\nTo link these regulatory elements to their target genes, the researchers integrated Hi-C-derived 3D chromatin contact maps and applied deep learning models trained on the chromatin accessibility data. The integrated approach was then used to interpret 339 genome-wide significant risk signals from a recent OA genome-wide association study (GWAS), the majority of which fall in non-coding regions where causal mechanisms have been unclear.\n\nThe authors describe this multimodal framework — combining condition-specific caQTLs, chromatin conformation, and sequence-based deep learning — as a route towards prioritising regulatory variants and their downstream gene targets for functional follow-up. The work is positioned as a research resource for the OA genomics community rather than a clinical application.\n\nThe preprint has not yet undergone peer review, and the sample size of 21 donors for caQTL mapping is relatively modest; replication in larger cohorts will be informative.",
+      "tags": [
+        "osteoarthritis",
+        "caqtl",
+        "chromatin-accessibility",
+        "3d-genome",
+        "gwas",
+        "chondrocytes",
+        "deep-learning",
+        "preprint"
+      ]
+    },
+    {
+      "audiences": [
+        "researchers",
+        "educators",
+        "students"
+      ],
+      "for_patients": null,
+      "headline": "Optimised PCR screening protocol improves isolation of small CRISPR edits in C. elegans",
+      "is_preprint": true,
+      "run_date": "2027-01-02",
+      "run_iso": "2027-01-02T14:14:28Z",
+      "scores": {
+        "audience_breadth": 3,
+        "importance": 4,
+        "newest_iso": "2027-01-01T00:00:00Z",
+        "novelty": 4
+      },
+      "slug": "crispr-small-edit-screening-c-elegans-protocol",
+      "sources": [
+        {
+          "image_alt": null,
+          "image_licence_class": "cc_by",
+          "image_url": null,
+          "is_preprint": true,
+          "is_primary": true,
+          "published_iso": "2027-01-01T00:00:00Z",
+          "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "Optimised protocol to facilitate PCR-based identification of small edits generated with CRISPR-Cas9 in Caenorhabditis elegans",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775763v1?rss=1"
+        }
+      ],
+      "standfirst": "A preprint from a C. elegans laboratory describes workflow refinements — including F1 batching, ssODN-derived positive controls, and a comparative screening assessment — that reduce the effort required to recover missense and nonsense CRISPR edits.",
+      "summary": "A preprint posted to bioRxiv presents a series of protocol optimisations for detecting and isolating small CRISPR-Cas9-generated edits — such as missense and nonsense mutations — in the nematode Caenorhabditis elegans, a widely used model organism in genetics research.\n\nThe authors describe a PCR-based screening strategy for F1 progeny, the design of single-stranded oligodeoxynucleotide (ssODN) repair templates that double as positive controls for the screening assay, and a batching approach that allows multiple alleles to be generated within a single experiment. A direct comparison of two F1 screening approaches finds that incremental screening of individual F1 worms requires fewer overall resources than bulk approaches under typical laboratory conditions.\n\nAlthough C. elegans CRISPR editing is well established, isolating animals carrying small precise edits — as opposed to larger indels — remains technically demanding. The protocols described are intended to lower that barrier for laboratories working with this organism.\n\nThe work is a methods preprint aimed at experimental geneticists and will be of primary interest to researchers using C. elegans as a model system. It has not yet undergone peer review.",
+      "tags": [
+        "c-elegans",
+        "crispr",
+        "genome-editing",
+        "screening-methods",
+        "pcr",
+        "model-organisms",
+        "research-methods",
+        "preprint"
+      ]
     }
   ],
-  "last_run": "2027-01-01T15:34:18.342420+00:00",
+  "last_run": "2027-01-02T14:15:35.436688+00:00",
   "seen_urls": {
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012360": "2026-12-22T14:47:55.339580+00:00",
     "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012400": "2026-12-24T14:38:34.857404+00:00",
@@ -43688,9 +43866,7 @@
     "https://news.cancerresearchuk.org/2026/12/21/cancer-waiting-times-latest-updates-and-analysis/": "2026-12-21T16:35:54.868669+00:00",
     "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/": "2026-12-28T17:30:00.234358+00:00",
     "https://news.cancerresearchuk.org/2027/01/01/uk-begins-phasing-out-legal-sale-of-tobacco/": "2027-01-01T15:34:18.342420+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.11.773097v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.13.772809v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.13.773625v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.773987v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.14.774011v1?rss=1": "2026-12-21T16:35:54.868669+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.15.774260v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
@@ -43698,28 +43874,31 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.16.774504v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.773522v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774748v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
-    "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1?rss=1": "2026-12-19T12:56:51.679217+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.17.774997v1?rss=1": "2026-12-20T13:01:42.971057+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.18.774453v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.18.775292v1?rss=1": "2026-12-22T14:47:55.339580+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.18.775367v1?rss=1": "2026-12-31T15:03:22.908316+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.775479v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.775763v1?rss=1": "2027-01-02T14:15:35.436688+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.776099v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776176v1?rss=1": "2027-01-02T14:15:35.436688+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1?rss=1": "2026-12-26T13:57:36.859599+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.23.770282v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.23.776486v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.23.776520v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.24.776111v1?rss=1": "2027-01-02T14:15:35.436688+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.24.776663v1?rss=1": "2026-12-30T14:53:07.343346+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.24.776706v1?rss=1": "2026-12-30T14:53:07.343346+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.27.776940v1?rss=1": "2027-01-02T14:15:35.436688+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.27.777014v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.27.777041v1?rss=1": "2026-12-28T17:30:00.234358+00:00",
+    "https://www.biorxiv.org/content/10.64898/2026.12.28.776898v1?rss=1": "2027-01-02T14:15:35.436688+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.28.777114v1?rss=1": "2026-12-31T15:03:22.908316+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.28.777147v1?rss=1": "2026-12-29T15:37:30.251875+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.29.777306v1?rss=1": "2026-12-31T15:03:22.908316+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.29.777431v1?rss=1": "2026-12-31T15:03:22.908316+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.29.777443v1?rss=1": "2026-12-31T15:03:22.908316+00:00",
     "https://www.biorxiv.org/content/10.64898/2026.12.30.776295v1?rss=1": "2027-01-01T15:34:18.342420+00:00",
-    "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/": "2026-12-19T12:56:51.679217+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-gears-up-to-send-more-patients-home-for-christmas/": "2026-12-24T14:38:34.857404+00:00",
     "https://www.england.nhs.uk/2026/12/nhs-urges-spot-the-early-signs-of-heart-attack-ahead-of-expected-end-of-year-spike/": "2026-12-29T15:37:30.251875+00:00",
     "https://www.england.nhs.uk/2026/12/surge-in-hospital-care-for-alcohol-related-liver-disease-among-baby-boomers/": "2026-12-30T14:53:07.343346+00:00",
@@ -43728,7 +43907,6 @@
     "https://www.sciencedaily.com/releases/2026/12/261212075354.htm": "2027-01-01T15:34:18.342420+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261215225744.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261216062030.htm": "2026-12-21T16:35:54.868669+00:00",
-    "https://www.sciencedaily.com/releases/2026/12/261217005639.htm": "2026-12-19T12:56:51.679217+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261217005702.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261218015837.htm": "2026-12-21T16:35:54.868669+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261219011213.htm": "2026-12-21T16:35:54.868669+00:00",
@@ -43738,12 +43916,6 @@
     "https://www.sciencedaily.com/releases/2026/12/261221080228.htm": "2027-01-01T15:34:18.342420+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261222011751.htm": "2027-01-01T15:34:18.342420+00:00",
     "https://www.sciencedaily.com/releases/2026/12/261222065119.htm": "2026-12-28T17:30:00.234358+00:00",
-    "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
     "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
@@ -43809,8 +43981,6 @@
     "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss": "2026-12-31T15:03:22.908316+00:00",
     "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss": "2026-12-31T15:03:22.908316+00:00",
     "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss": "2026-12-31T15:03:22.908316+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
-    "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss": "2026-12-19T12:56:51.679217+00:00",
     "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss": "2026-12-21T16:35:54.868669+00:00",
     "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/": "2026-12-22T14:47:55.339580+00:00",
     "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss": "2026-12-23T14:39:13.423014+00:00",
